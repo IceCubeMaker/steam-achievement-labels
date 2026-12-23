@@ -1,0 +1,341 @@
+{
+ "achievements": {
+  "ACE_WINCHESTER_MULTI": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "BEAT_ADVANCED_DRAGUN": {
+   "confidence": 0.6,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "BEAT_A_JAMMED_BOSS": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "BEAT_FLOOR_FIVE": {
+   "confidence": 0.9,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "BEAT_FLOOR_FIVE_MULTI": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "BEAT_FLOOR_FOUR_MULTI": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "BEAT_FLOOR_ONE_MULTI": {
+   "confidence": 0.9,
+   "labels": [
+    "grind",
+    "chapter"
+   ]
+  },
+  "BEAT_FLOOR_SIX": {
+   "confidence": 0.8,
+   "labels": [
+    "finish",
+    "story",
+    "chapter"
+   ]
+  },
+  "BEAT_FLOOR_THREE_MULTI": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "BEAT_FLOOR_TWO_MULTI": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "BEAT_MANFREDS_RIVAL": {
+   "confidence": 0.6,
+   "labels": [
+    "story"
+   ]
+  },
+  "BEAT_METAL_GEAR_RAT": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "BEAT_PAST_ALL": {
+   "confidence": 0.7,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "BEAT_PAST_BULLET": {
+   "confidence": 0.6,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "BEAT_PAST_CONVICT": {
+   "confidence": 0.6,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "BEAT_PAST_GUIDE": {
+   "confidence": 0.6,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "BEAT_PAST_MARINE": {
+   "confidence": 0.6,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "BEAT_PAST_ROBOT": {
+   "confidence": 0.6,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "BEAT_PAST_ROGUE": {
+   "confidence": 0.6,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "BEAT_TUTORIAL": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "BUILD_BULLET": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "COLLECT_FIVE_MASTERY_TOKENS": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "COMPLETE_FRIFLE_MULTI": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "COMPLETE_GAME_WITH_BEAST_MODE": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "COMPLETE_GAME_WITH_CHALLENGE_MODE": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "COMPLETE_GAME_WITH_ENCHANTED_GUN": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "COMPLETE_GAME_WITH_TURBO_MODE": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "COMPLETE_GOLEM_ARM": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "COMPLETE_GUNSLING_MULTI": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "DIE_IN_PAST": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "FALL_IN_END_TIMES": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "FLIP_TABLES_MULTI": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "HAVE_MANY_COINS": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "HAVE_MAX_CURSE": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "KILL_BOSS_WITH_GLITTER": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "KILL_FROZEN_ENEMY_WITH_ROLL": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "KILL_IN_MINE_CART_MULTI": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "KILL_WITH_CHANDELIER_MULTI": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "KILL_WITH_PITS_MULTI": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "MAP_MAIN_FLOORS": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "POPULATE_BREACH": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "PREFIRE_ON_MIMIC": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "PUSH_TABLE_INTO_PIT": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "REACH_BLACK_MARKET": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "REACH_CATHEDRAL": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "REACH_SEWERS": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "SPEND_META_CURRENCY": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "STEAL_MULTI": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "UNLOCK_BULLET": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "UNLOCK_FLOOR_FIVE_SHORTCUT": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "UNLOCK_FLOOR_FOUR_SHORTCUT": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "UNLOCK_FLOOR_THREE_SHORTCUT": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "UNLOCK_FLOOR_TWO_SHORTCUT": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "UNLOCK_ROBOT": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  }
+ },
+ "appid": 311690,
+ "finish": [
+  "BEAT_FLOOR_SIX"
+ ],
+ "has_story": true,
+ "labelled": 1797985783,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

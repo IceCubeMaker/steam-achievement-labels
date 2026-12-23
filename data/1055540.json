@@ -1,0 +1,87 @@
+{
+ "achievements": {
+  "AllFeathers": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible",
+    "completionist"
+   ]
+  },
+  "AllFish": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "AllPlants": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "AllRaces": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "AteToast": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "BeachstickballChamp": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ExtinguishCampfires": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "FastBoat": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "FinishedGame": {
+   "confidence": 0.9,
+   "labels": [
+    "finish",
+    "story"
+   ]
+  },
+  "PhotoTaken": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ReachedSummit": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "TenFeathers": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  }
+ },
+ "appid": 1055540,
+ "finish": [
+  "FinishedGame"
+ ],
+ "has_story": true,
+ "labelled": 1797985783,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

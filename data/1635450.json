@@ -1,0 +1,317 @@
+{
+ "achievements": {
+  "BUILD_FARMPLOT_1": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "BUILD_FENCE_1": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "BUILD_MINING_RIG": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "BUILD_TENT": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "BUILD_WINDMILL": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "CATCH_FISH_1": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "COMEBACK_1": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "COMPLETE_25_QUESTS": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "CONSTRUCTOR_1": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "CONSTRUCTOR_2": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "COOK_FOOD": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "CRAFT_ITEM": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "CROSSBOW_KILL_1": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "DEATH_DROWNING_1": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "DRIVE_BOAT_1": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "ENTER_CAVE_1": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "EQUIP_GPS_1": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "EQUIP_HAT_1": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "EQUIP_WEAPON_1": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "FARMING_MASTER_COMPENDIUM": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible",
+    "completionist"
+   ]
+  },
+  "FEATHER_MASTER_COMPENDIUM": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible",
+    "completionist"
+   ]
+  },
+  "FINISH_TUTORIAL": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "FISH_MASTER_COMPENDIUM": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible",
+    "completionist"
+   ]
+  },
+  "GAMBLE_CASINO_1": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "GET_KILL_1": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "GET_KILL_2": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "GET_KILL_3": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "HOUSE_UPGRADE_2": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "JOIN_HARDCORE_SERVER": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "JOIN_MODDED_SERVER": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "KILL_BIRD_1": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "KILL_BOSS_1": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "MILLIONAIRE_1": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "MINE_ORE_1": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "MONEY_1": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "MONEY_2": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "MONEY_3": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "MOUNT_RIDE_1": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "PLANT_BERRY_1": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "PLANT_WHEAT_SEED_1": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "PLAYER_DEAD_1": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "PRESTIGE_UPGRADE_1": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "SHOOTING_RANGE_MASTER": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SNOWBALL_KILL_1": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "START_GAME_1": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "STEAL_WOOD_HC": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "TRADER_INTERACT_1": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "WALK_IN_SNOW_1": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "WOOD_CUTTER_1": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "WOOD_INVENTORY_1": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  }
+ },
+ "appid": 1635450,
+ "finish": [],
+ "has_story": false,
+ "labelled": 1797986026,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

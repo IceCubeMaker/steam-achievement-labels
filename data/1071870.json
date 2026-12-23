@@ -1,0 +1,113 @@
+{
+ "achievements": {
+  "Achievement_1": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "multiplayer"
+   ]
+  },
+  "Achievement_10": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty",
+    "multiplayer"
+   ]
+  },
+  "Achievement_11": {
+   "confidence": 0.7,
+   "labels": [
+    "grind",
+    "multiplayer"
+   ]
+  },
+  "Achievement_12": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Achievement_13": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "Achievement_14": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist",
+    "difficulty"
+   ]
+  },
+  "Achievement_15": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "Achievement_2": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "multiplayer"
+   ]
+  },
+  "Achievement_3": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "multiplayer"
+   ]
+  },
+  "Achievement_4": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "multiplayer"
+   ]
+  },
+  "Achievement_5": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "multiplayer"
+   ]
+  },
+  "Achievement_6": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "multiplayer"
+   ]
+  },
+  "Achievement_7": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "multiplayer"
+   ]
+  },
+  "Achievement_8": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "multiplayer"
+   ]
+  },
+  "Achievement_9": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty",
+    "multiplayer"
+   ]
+  }
+ },
+ "appid": 1071870,
+ "finish": [],
+ "has_story": false,
+ "labelled": 1797986026,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

@@ -1,0 +1,146 @@
+{
+ "achievements": {
+  "ACH_ANY_VOTE_SURVIVETIE_20": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "ACH_CRW_TASKS_10": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "ACH_CRW_TASKS_100": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "ACH_CRW_TASKS_500": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "ACH_CRW_WIN_1": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "ACH_CRW_WIN_100": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "ACH_CRW_WIN_20": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "ACH_CRW_WIN_ALLTASK_10": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "difficulty"
+   ]
+  },
+  "ACH_CRW_WIN_PERFECTVOTE_5": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "difficulty"
+   ]
+  },
+  "ACH_CRW_WIN_SURVIVE_10": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "ACH_IMP_KILL_1": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "ACH_IMP_KILL_150": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "ACH_IMP_KILL_5": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "ACH_IMP_KILL_50": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "ACH_IMP_KILL_NOLIGHTS_20": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "ACH_IMP_KILL_SPREE": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "difficulty"
+   ]
+  },
+  "ACH_IMP_WIN_1": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "ACH_IMP_WIN_25": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "ACH_IMP_WIN_5": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "ACH_IMP_WIN_SAB_3": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer"
+   ]
+  }
+ },
+ "appid": 1849900,
+ "finish": [],
+ "has_story": false,
+ "labelled": 1797986026,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

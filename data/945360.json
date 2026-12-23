@@ -1,0 +1,229 @@
+{
+ "achievements": {
+  "block_kill_as_guardian": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "card_first_try": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "difficulty"
+   ]
+  },
+  "die_during_medscan": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "fix_own_sabotage": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "hns_complete_all_tasks": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "hns_crewmate_wins_easy": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "hns_crewmate_wins_hard": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "hns_impostor_kill_all": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "hns_impostor_kills_easy": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "hns_impostor_kills_hard": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "hns_survive_crewmate": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "kill_during_lights": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "kill_while_shifted": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "kills_easy": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "kills_first": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "kills_hard": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "kills_medium": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "no_vents_impostor_win": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "difficulty"
+   ]
+  },
+  "survive_crewmate": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "survive_two_impostors": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "difficulty"
+   ]
+  },
+  "task_complete_easy": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "task_complete_hard": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "task_complete_medium": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "three_kills_before_meeting": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "difficulty"
+   ]
+  },
+  "win_all_tasks": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "win_always_correct_votes": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "difficulty"
+   ]
+  },
+  "win_impostor_vote": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "win_kills": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "win_sabotage": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "wins_airship": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "wins_mira": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "wins_polus": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "wins_skeld": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  }
+ },
+ "appid": 945360,
+ "finish": [],
+ "has_story": false,
+ "labelled": 1797985783,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

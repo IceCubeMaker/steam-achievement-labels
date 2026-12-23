@@ -1,0 +1,358 @@
+{
+ "achievements": {
+  "ALL_CHARACTERS": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ALL_MONOCO_SKILLS": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ALL_SONGS": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ANCIENT_SANCTUARY": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "story"
+   ]
+  },
+  "BACK_TO_LUMIERE": {
+   "confidence": 0.6,
+   "labels": [
+    "story"
+   ]
+  },
+  "BREAK": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "CLEA": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "ENDLESS_TOWER": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "ESQUIES_NEST": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "story"
+   ]
+  },
+  "ESQUIE_RELATIONSHIP": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ESQUIE_UNLOCK": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "ESQUIE_UPGRADES": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "FIRST_AXON": {
+   "confidence": 0.6,
+   "labels": [
+    "story"
+   ]
+  },
+  "FIRST_LUMINA_POINT": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "FLYING_WATERS": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "story"
+   ]
+  },
+  "FORGOTTEN_BATTLEFIELD": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "story"
+   ]
+  },
+  "GESTRAL_BEACH": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "GESTRAL_VILLAGE": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "story"
+   ]
+  },
+  "GRANDIS_STATION": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "story"
+   ]
+  },
+  "GUSTAVE_OVERCHARGE": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "JOURNALS": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "LEVEL_33": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "LEVEL_66": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "LEVEL_99": {
+   "confidence": 0.9,
+   "labels": [
+    "grind",
+    "completionist"
+   ]
+  },
+  "LOST_GESTRALS": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "LUMIERE": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "LUMIERE_MIME": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "LUNE_RELATIONSHIP": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "LUNE_STAINS": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "LVL3_GRADIENT_ATTACK": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "MAELLE_RELATIONSHIP": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "MAELLE_STANCES": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "MONOCO_RELATIONSHIP": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "MONOCO_WHEEL": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "MONOLITH": {
+   "confidence": 0.6,
+   "labels": [
+    "chapter",
+    "story"
+   ]
+  },
+  "NEVRON_QUESTS": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NO_DAMAGE_BOSS": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "OLD_LUMIERE": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "story"
+   ]
+  },
+  "OPTIONAL_CAMP": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible",
+    "missable"
+   ]
+  },
+  "PAINTING_WORKSHOP": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible",
+    "missable"
+   ]
+  },
+  "PAINTRESS": {
+   "confidence": 0.6,
+   "labels": [
+    "story"
+   ]
+  },
+  "PAINT_CAGE": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "PETANK_ALPHA": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SCIEL_FORETELL": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "SCIEL_RELATIONSHIP": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "SECOND_AXON": {
+   "confidence": 0.6,
+   "labels": [
+    "story"
+   ]
+  },
+  "SERPENPHARE": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SIMON": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPRING_MEADOWS": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "story"
+   ]
+  },
+  "SPRONG": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "STONE_WAVE_CLIFFS": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "story"
+   ]
+  },
+  "THE_END": {
+   "confidence": 0.8,
+   "labels": [
+    "finish",
+    "ending",
+    "story"
+   ]
+  },
+  "VERSO_PERFECTION": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "WEAPON_FIRST_UPGRADE": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "WEAPON_FULL_UPGRADE": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  }
+ },
+ "appid": 1903340,
+ "finish": [
+  "THE_END"
+ ],
+ "has_story": true,
+ "labelled": 1797985783,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

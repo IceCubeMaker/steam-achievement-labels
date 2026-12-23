@@ -1,0 +1,179 @@
+{
+ "achievements": {
+  "allMoles_achievement": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "allMusic_achievement": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "allPlatinum_achievement": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty",
+    "completionist",
+    "missable"
+   ]
+  },
+  "allSkinsSingle_achievement": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "allTrials_achievement": {
+   "confidence": 0.7,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "bff_achievement": {
+   "confidence": 0.9,
+   "labels": [
+    "finish",
+    "story"
+   ]
+  },
+  "computerPrecision_achievement": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "dontForgetYourJacket_achievement": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "emperorPenguins_achievement": {
+   "confidence": 0.9,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "everything_achievement": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "extrovert_achievement": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "goodNeightbour_achievements": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "graduation_achievement": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "iCantHoldLonger_achievement": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "jugglers_achievement": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "kobe_achievement": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter",
+    "missable"
+   ]
+  },
+  "lostSouls_achievement": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter",
+    "missable"
+   ]
+  },
+  "memories_achievement": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "muse_achievement": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter",
+    "missable"
+   ]
+  },
+  "ouch_achievement": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "procastination_achievement": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "reunion_achievement": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter",
+    "missable"
+   ]
+  },
+  "somethingSmellsFishy_achievement": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "speedrun2_achievement": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "weDidIt_achievement": {
+   "confidence": 0.8,
+   "labels": [
+    "finish",
+    "multiplayer"
+   ]
+  },
+  "whatApair_achievement": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty",
+    "multiplayer"
+   ]
+  }
+ },
+ "appid": 1607680,
+ "finish": [
+  "bff_achievement",
+  "weDidIt_achievement"
+ ],
+ "has_story": true,
+ "labelled": 1797986026,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

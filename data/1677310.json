@@ -1,0 +1,305 @@
+{
+ "achievements": {
+  "1000waystodie": {
+   "confidence": 0.7,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "act1": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "act2": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "act3": {
+   "confidence": 0.85,
+   "labels": [
+    "finish",
+    "story"
+   ]
+  },
+  "bonniequest_listen": {
+   "confidence": 0.7,
+   "labels": [
+    "story",
+    "missable"
+   ]
+  },
+  "bonniequest_main": {
+   "confidence": 0.6,
+   "labels": [
+    "story",
+    "missable"
+   ]
+  },
+  "bonniequest_snacks": {
+   "confidence": 0.7,
+   "labels": [
+    "story",
+    "missable"
+   ]
+  },
+  "daggerconvo": {
+   "confidence": 0.7,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "epilogue": {
+   "confidence": 0.6,
+   "labels": [
+    "ending",
+    "story"
+   ]
+  },
+  "friendquest1": {
+   "confidence": 0.6,
+   "labels": [
+    "story",
+    "ending",
+    "missable"
+   ]
+  },
+  "friendquest3": {
+   "confidence": 0.7,
+   "labels": [
+    "completionist",
+    "missable"
+   ]
+  },
+  "hhm5times": {
+   "confidence": 0.8,
+   "labels": [
+    "grind",
+    "completionist"
+   ]
+  },
+  "isaquest_confession": {
+   "confidence": 0.7,
+   "labels": [
+    "story",
+    "missable"
+   ]
+  },
+  "isaquest_joke": {
+   "confidence": 0.7,
+   "labels": [
+    "story",
+    "missable"
+   ]
+  },
+  "isaquest_kiss": {
+   "confidence": 0.7,
+   "labels": [
+    "story",
+    "missable"
+   ]
+  },
+  "isaquest_main": {
+   "confidence": 0.6,
+   "labels": [
+    "story",
+    "missable"
+   ]
+  },
+  "jackpot": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "kingdeath": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "kingquest": {
+   "confidence": 0.7,
+   "labels": [
+    "story",
+    "missable"
+   ]
+  },
+  "kingvictory": {
+   "confidence": 0.8,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "loop10": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "loop100": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "loop50": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "loopconvo": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible",
+    "completionist"
+   ]
+  },
+  "loopending": {
+   "confidence": 0.7,
+   "labels": [
+    "ending",
+    "story",
+    "missable"
+   ]
+  },
+  "loopquest": {
+   "confidence": 0.7,
+   "labels": [
+    "story",
+    "missable"
+   ]
+  },
+  "loopsilvercoin": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible",
+    "missable"
+   ]
+  },
+  "loopsouvenir": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible",
+    "missable"
+   ]
+  },
+  "maxaccessory": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible",
+    "completionist"
+   ]
+  },
+  "maxlvl": {
+   "confidence": 0.7,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "maxmemory": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible",
+    "completionist"
+   ]
+  },
+  "maxweapon": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible",
+    "completionist"
+   ]
+  },
+  "miraquest_changegod": {
+   "confidence": 0.7,
+   "labels": [
+    "story",
+    "missable"
+   ]
+  },
+  "miraquest_main": {
+   "confidence": 0.6,
+   "labels": [
+    "story",
+    "missable"
+   ]
+  },
+  "miraquest_teach": {
+   "confidence": 0.7,
+   "labels": [
+    "story",
+    "missable"
+   ]
+  },
+  "ngplus": {
+   "confidence": 0.6,
+   "labels": [
+    "completionist",
+    "ending"
+   ]
+  },
+  "odilequest_firststrike": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "odilequest_main": {
+   "confidence": 0.6,
+   "labels": [
+    "story",
+    "missable"
+   ]
+  },
+  "odilequest_sus": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "pineappledeath": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "sifghost1": {
+   "confidence": 0.7,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "sifghost3": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible",
+    "missable"
+   ]
+  },
+  "silvercoin_secret": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible",
+    "missable"
+   ]
+  }
+ },
+ "appid": 1677310,
+ "finish": [
+  "act3"
+ ],
+ "has_story": true,
+ "labelled": 1797986026,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

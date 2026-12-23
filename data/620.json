@@ -1,0 +1,333 @@
+{
+ "achievements": {
+  "ACH.A3_DOORS": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACH.ADDICTED_TO_SPUDS": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH.BLUE_GEL": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACH.BOX_HOLE_IN_ONE": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH.BREAK_MONITORS": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACH.BREAK_OUT": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH.BRIDGE": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACH.CATCH_CRAZY_BOX": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH.CLEAN_UP": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACH.COMPLIANT": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH.DEFIANT": {
+   "confidence": 0.7,
+   "labels": [
+    "missable",
+    "other"
+   ]
+  },
+  "ACH.EXCURSION_FUNNELS": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "chapter"
+   ]
+  },
+  "ACH.FOUR_PORTALS": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "ACH.HI_FIVE_YOUR_PARTNER": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "ACH.HUG_NAME": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "chapter"
+   ]
+  },
+  "ACH.LASER": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACH.LAUNCH_TURRET": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH.LIMITED_PORTALS": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "difficulty"
+   ]
+  },
+  "ACH.MASS_AND_VELOCITY": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "chapter"
+   ]
+  },
+  "ACH.NEW_BLOOD": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "completionist"
+   ]
+  },
+  "ACH.NICE_CATCH": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "difficulty"
+   ]
+  },
+  "ACH.NOT_THE_DROID": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH.NO_BOAT": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACH.ORANGE_GEL": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACH.PARTNER_DROP": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "ACH.PARTY_OF_THREE": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "collectible"
+   ]
+  },
+  "ACH.PORTAL_TAUNT": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "ACH.PORTRAIT": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACH.REENTER_TEST_CHAMBERS": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH.ROCK_CRUSHES_ROBOT": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "ACH.SAVE_CUBE": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH.SAVE_REDEMPTION_TURRET": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH.SHOOT_THE_MOON": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH.SPEED_RUN_COOP": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "difficulty"
+   ]
+  },
+  "ACH.SPEED_RUN_LEVEL": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ACH.SPREAD_THE_LOVE": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "ACH.STALEMATE_ASSOCIATE": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH.STAYING_ALIVE": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "difficulty"
+   ]
+  },
+  "ACH.SUMMER_SALE": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "difficulty"
+   ]
+  },
+  "ACH.SURVIVE_CONTAINER_RIDE": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACH.TAUNTS": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "ACH.TAUNT_CAMERA": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "ACH.TEACHER": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "ACH.TEAM_BUILDING": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "chapter"
+   ]
+  },
+  "ACH.TRACTOR_BEAM": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACH.TRIVIAL_TEST": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH.WAKE_UP": {
+   "confidence": 0.6,
+   "labels": [
+    "finish",
+    "ending",
+    "story"
+   ]
+  },
+  "ACH.WHEATLEY_TRIES_TO": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH.WHITE_GEL": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACH.WITH_STYLE": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "ACH.YOU_MONSTER": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  }
+ },
+ "appid": 620,
+ "finish": [
+  "ACH.WAKE_UP"
+ ],
+ "has_story": true,
+ "labelled": 1797985783,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

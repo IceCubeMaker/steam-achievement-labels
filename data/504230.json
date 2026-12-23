@@ -1,0 +1,223 @@
+{
+ "achievements": {
+  "BSIDE1": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "completionist"
+   ]
+  },
+  "BSIDE2": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "completionist"
+   ]
+  },
+  "BSIDE3": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "completionist"
+   ]
+  },
+  "BSIDE4": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "completionist"
+   ]
+  },
+  "BSIDE5": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "completionist"
+   ]
+  },
+  "BSIDE6": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "completionist"
+   ]
+  },
+  "BSIDE7": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "completionist"
+   ]
+  },
+  "BSIDE8": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "completionist"
+   ]
+  },
+  "CASS": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "CH1": {
+   "confidence": 0.95,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "CH2": {
+   "confidence": 0.95,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "CH3": {
+   "confidence": 0.95,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "CH4": {
+   "confidence": 0.95,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "CH5": {
+   "confidence": 0.95,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "CH6": {
+   "confidence": 0.95,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "CH7": {
+   "confidence": 0.95,
+   "labels": [
+    "finish",
+    "story",
+    "chapter"
+   ]
+  },
+  "CSIDES": {
+   "confidence": 0.9,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "FAREWELL": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter",
+    "completionist"
+   ]
+  },
+  "HEART1": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "HEART2": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "HEART3": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "HEART4": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "HEART5": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "HEART6": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "HEART7": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "HEART8": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ONEUP": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "PICO8": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "STRB1": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "STRB2": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "STRB3": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible",
+    "completionist"
+   ]
+  },
+  "WOW": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  }
+ },
+ "appid": 504230,
+ "finish": [
+  "CH7"
+ ],
+ "has_story": true,
+ "labelled": 1797985783,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

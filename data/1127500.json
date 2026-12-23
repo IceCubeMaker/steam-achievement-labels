@@ -1,0 +1,1090 @@
+{
+ "achievements": {
+  "beijing_challenge_score600": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "beijing_expert_score500": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty",
+    "grind"
+   ]
+  },
+  "beijing_score1000": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "beijing_score200": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "beijing_score2000": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "busan_challenge_score600": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "busan_expert_score500": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty",
+    "grind"
+   ]
+  },
+  "busan_score1000": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "busan_score2000": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "busan_score400": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "cairns_challenge_score600": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "cairns_expert_score500": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty",
+    "grind"
+   ]
+  },
+  "cairns_score1000": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "cairns_score2000": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "cairns_score400": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "capetown_challenge_score600": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "capetown_expert_score500": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty",
+    "grind"
+   ]
+  },
+  "capetown_score1000": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "capetown_score2000": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "capetown_score400": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "chiangmai_challenge_score600": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "chiangmai_expert_score500": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty",
+    "grind"
+   ]
+  },
+  "chiangmai_score1000": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "chiangmai_score2000": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "chiangmai_score400": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "copenhagen_challenge_score600": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "copenhagen_expert_score500": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty",
+    "grind"
+   ]
+  },
+  "copenhagen_score1000": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "copenhagen_score2000": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "copenhagen_score400": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "dailychallenge.submitscore": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "dailychallenge.submitscore14": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "dailychallenge.submitscore7": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "daressalaam_challenge_score600": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "daressalaam_expert_score500": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty",
+    "grind"
+   ]
+  },
+  "daressalaam_score1000": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "daressalaam_score2000": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "daressalaam_score300": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "demand_bigpin_clear1": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "dubai_challenge_score600": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "dubai_expert_score500": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty",
+    "grind"
+   ]
+  },
+  "dubai_score1000": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "dubai_score2000": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "dubai_score400": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "endless_milestones_1": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "env_tree_destroy1": {
+   "confidence": 0.8,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "hongkong_challenge_score600": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "hongkong_expert_score500": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty",
+    "grind"
+   ]
+  },
+  "hongkong_score1000": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "hongkong_score2000": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "hongkong_score400": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "istanbul_challenge_score600": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "istanbul_expert_score500": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty",
+    "grind"
+   ]
+  },
+  "istanbul_score1000": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "istanbul_score2000": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "istanbul_score400": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "lisbon_challenge_score600": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "lisbon_expert_score500": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty",
+    "grind"
+   ]
+  },
+  "lisbon_score1000": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "lisbon_score2000": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "lisbon_score400": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "london_challenge_score600": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "london_expert_score500": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty",
+    "grind"
+   ]
+  },
+  "london_score1000": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "london_score2000": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "london_score300": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "losangeles_challenge_score600": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "losangeles_expert_score500": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty",
+    "grind"
+   ]
+  },
+  "losangeles_score1000": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "losangeles_score200": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "losangeles_score2000": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "manila_challenge_score600": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "manila_expert_score500": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty",
+    "grind"
+   ]
+  },
+  "manila_score1000": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "manila_score2000": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "manila_score400": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "map_score_50k": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "mexicocity_challenge_score600": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "mexicocity_expert_score500": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty",
+    "grind"
+   ]
+  },
+  "mexicocity_score1000": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "mexicocity_score2000": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "mexicocity_score400": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "moscow_challenge_score600": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "moscow_expert_score500": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty",
+    "grind"
+   ]
+  },
+  "moscow_score1000": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "moscow_score2000": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "moscow_score300": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "mumbai_challenge_score600": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "mumbai_expert_score500": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty",
+    "grind"
+   ]
+  },
+  "mumbai_score1000": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "mumbai_score2000": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "mumbai_score400": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "munich_challenge_score600": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "munich_expert_score500": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty",
+    "grind"
+   ]
+  },
+  "munich_score1000": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "munich_score2000": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "munich_score300": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "newyorkcity_challenge_score600": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "newyorkcity_expert_score500": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty",
+    "grind"
+   ]
+  },
+  "newyorkcity_score1000": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "newyorkcity_score2000": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "newyorkcity_score400": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "reykjavik_challenge_score600": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "reykjavik_expert_score500": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty",
+    "grind"
+   ]
+  },
+  "reykjavik_score1000": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "reykjavik_score2000": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "reykjavik_score400": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "riodejaneiro_challenge_score600": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "riodejaneiro_expert_score500": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty",
+    "grind"
+   ]
+  },
+  "riodejaneiro_score1000": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "riodejaneiro_score2000": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "riodejaneiro_score400": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "rome_challenge_score600": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "rome_expert_score500": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty",
+    "grind"
+   ]
+  },
+  "rome_score1000": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "rome_score2000": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "rome_score400": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "singapore_challenge_score600": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "singapore_expert_score500": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty",
+    "grind"
+   ]
+  },
+  "singapore_score1000": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "singapore_score2000": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "singapore_score400": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "tokyo_challenge_score600": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "tokyo_expert_score500": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty",
+    "grind"
+   ]
+  },
+  "tokyo_score1000": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "tokyo_score200": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "tokyo_score2000": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "tutorial.steamworksFTUX": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "upgrade_all_use1": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "upgrade_bridge_length10": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "upgrade_bridge_use100": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "upgrade_bridge_use25": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "upgrade_bridge_use50": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "upgrade_motorway_length25": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "upgrade_motorway_use100": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "upgrade_motorway_use25": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "upgrade_motorway_use50": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "upgrade_motorway_usemax": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "upgrade_roadtiles_delete250": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "upgrade_roadtiles_deleted500": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "upgrade_roadtiles_use100": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "upgrade_roadtiles_use1200": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "upgrade_roadtiles_use666": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "upgrade_roundabout_use100": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "upgrade_roundabout_use25": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "upgrade_roundabout_use50": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "upgrade_trafficlight_use100": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "upgrade_trafficlight_use25": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "upgrade_trafficlight_use50": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "upgrade_tunnel_length10": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "upgrade_tunnel_use100": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "upgrade_tunnel_use25": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "upgrade_tunnel_use50": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "vancouver_challenge_score600": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "vancouver_expert_score500": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty",
+    "grind"
+   ]
+  },
+  "vancouver_score1000": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "vancouver_score2000": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "vancouver_score400": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "warsaw_challenge_score600": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "warsaw_expert_score500": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty",
+    "grind"
+   ]
+  },
+  "warsaw_score1000": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "warsaw_score2000": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "warsaw_score400": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "weeklychallenge.submitscore": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "weeklychallenge.submitscore4": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "wellington_challenge_score600": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "wellington_expert_score500": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty",
+    "grind"
+   ]
+  },
+  "wellington_score1000": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "wellington_score2000": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "wellington_score400": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "zurich_challenge_score600": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "zurich_expert_score500": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty",
+    "grind"
+   ]
+  },
+  "zurich_score1000": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "zurich_score2000": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "zurich_score300": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  }
+ },
+ "appid": 1127500,
+ "finish": [],
+ "has_story": false,
+ "labelled": 1797986026,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

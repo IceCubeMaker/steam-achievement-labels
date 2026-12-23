@@ -1,0 +1,9 @@
+# Raw collected data holds Valve's achievement names/descriptions: never published
+raw/
+# Local planning notes (personal; not part of the public repo)
+plans/
+# Python bytecode (holds local paths)
+__pycache__/
+# Classifier scratch output and logs
+work/
+*.log

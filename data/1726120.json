@@ -1,0 +1,97 @@
+{
+ "achievements": {
+  "ACE": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "B01_Boss": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "story"
+   ]
+  },
+  "B02_Boss": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "story"
+   ]
+  },
+  "B03_Boss": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "story"
+   ]
+  },
+  "B04_Boss": {
+   "confidence": 0.6,
+   "labels": [
+    "finish",
+    "chapter",
+    "story"
+   ]
+  },
+  "Back9": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "completionist"
+   ]
+  },
+  "Birdie": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "DoneWithTutorial": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "Eagle": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "Front9": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "GOLD": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "HoleInOne": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "Thunderstruck": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  }
+ },
+ "appid": 1726120,
+ "finish": [
+  "B04_Boss"
+ ],
+ "has_story": true,
+ "labelled": 1797986026,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

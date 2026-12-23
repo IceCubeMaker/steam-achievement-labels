@@ -1,0 +1,164 @@
+{
+ "achievements": {
+  "ACH_001": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH_002": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH_003": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_004": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_005": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty",
+    "missable"
+   ]
+  },
+  "ACH_006": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty",
+    "missable"
+   ]
+  },
+  "ACH_007": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH_008": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_009": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty",
+    "missable"
+   ]
+  },
+  "ACH_010": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ACH_011": {
+   "confidence": 0.6,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "ACH_012": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACH_013": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACH_014": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACH_015": {
+   "confidence": 0.6,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACH_016": {
+   "confidence": 0.9,
+   "labels": [
+    "finish",
+    "story"
+   ]
+  },
+  "ACH_017": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACH_018": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_019": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_020": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_021": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible",
+    "missable"
+   ]
+  },
+  "ACH_022": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACH_023": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible",
+    "completionist"
+   ]
+  },
+  "ACH_024": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  }
+ },
+ "appid": 1332010,
+ "finish": [
+  "ACH_016"
+ ],
+ "has_story": true,
+ "labelled": 1797985783,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

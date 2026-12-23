@@ -1,0 +1,291 @@
+{
+ "achievements": {
+  "ACHIEVEMENT_1": {
+   "confidence": 0.9,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "ACHIEVEMENT_10": {
+   "confidence": 0.8,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "ACHIEVEMENT_11": {
+   "confidence": 0.5,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "ACHIEVEMENT_12": {
+   "confidence": 0.5,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "ACHIEVEMENT_13": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACHIEVEMENT_14": {
+   "confidence": 0.6,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACHIEVEMENT_15": {
+   "confidence": 0.6,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACHIEVEMENT_16": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACHIEVEMENT_17": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACHIEVEMENT_18": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACHIEVEMENT_19": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACHIEVEMENT_2": {
+   "confidence": 0.9,
+   "labels": [
+    "finish",
+    "ending",
+    "story"
+   ]
+  },
+  "ACHIEVEMENT_20": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACHIEVEMENT_21": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACHIEVEMENT_22": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACHIEVEMENT_23": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACHIEVEMENT_24": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACHIEVEMENT_25": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ACHIEVEMENT_26": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACHIEVEMENT_27": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACHIEVEMENT_28": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACHIEVEMENT_29": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACHIEVEMENT_3": {
+   "confidence": 0.8,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "ACHIEVEMENT_30": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible",
+    "completionist"
+   ]
+  },
+  "ACHIEVEMENT_31": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACHIEVEMENT_32": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "ACHIEVEMENT_33": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACHIEVEMENT_34": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACHIEVEMENT_35": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACHIEVEMENT_36": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACHIEVEMENT_37": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible",
+    "missable"
+   ]
+  },
+  "ACHIEVEMENT_38": {
+   "confidence": 0.6,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "ACHIEVEMENT_39": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ACHIEVEMENT_4": {
+   "confidence": 0.8,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "ACHIEVEMENT_40": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACHIEVEMENT_41": {
+   "confidence": 0.6,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "ACHIEVEMENT_42": {
+   "confidence": 0.6,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACHIEVEMENT_43": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ACHIEVEMENT_44": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACHIEVEMENT_5": {
+   "confidence": 0.8,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "ACHIEVEMENT_6": {
+   "confidence": 0.8,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "ACHIEVEMENT_7": {
+   "confidence": 0.8,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "ACHIEVEMENT_8": {
+   "confidence": 0.8,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "ACHIEVEMENT_9": {
+   "confidence": 0.8,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  }
+ },
+ "appid": 2679460,
+ "finish": [
+  "ACHIEVEMENT_2"
+ ],
+ "has_story": true,
+ "labelled": 1797985783,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

@@ -1,0 +1,833 @@
+{
+ "achievements": {
+  "ALL_TOWN_SLIMES": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ARCHAEOLOGIST": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "BALEFUL_HARVEST": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "BEGONE_EVIL": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "BENCHED": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "BIG_BOOTY": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "BLOODBATH": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "BONED": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "BOOK_WORM": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "BOULDER_LORD": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "BUCKETS_OF_BOLTS": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "BULLDOZER": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "CHAMPION_OF_TERRARIA": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "COMPLETELY_AWESOME": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "CONSERVATIONIST": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "DECEIVER_OF_FOOLS": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "DEFEAT_DEERCLOPS": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "DEFEAT_DREADNAUTILUS": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "DEFEAT_EMPRESS_OF_LIGHT": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "DEFEAT_OLD_ONES_ARMY_TIER3": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "DEFEAT_QUEEN_SLIME": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "DIE_TO_DEAD_MANS_CHEST": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "DO_YOU_WANT_TO_SLAY_A_SNOWMAN": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "DRAX_ATTAX": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "DRINK_BOTTLED_WATER_WHILE_DROWNING": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "DUNGEON_HEIST": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "DYE_HARD": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "EXTRA_LIFE": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "EXTRA_SHINY": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "EYE_ON_YOU": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "FASHION_STATEMENT": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "FAST_AND_FISHIOUS": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "FEAR_THE_SUN": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "FIND_A_FAIRY": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "FISH_OUT_OF_WATER": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "FLY_A_KITE_ON_A_WINDY_DAY": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "FORTUNE_FAVORS_THE_BOULD": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "FOUND_GRAVEYARD": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "FREQUENT_FLYER": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "FUNKYTOWN": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "GAIN_TORCH_GODS_FAVOR": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "GELATIN_WORLD_TOUR": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "GET_ANKH_SHIELD": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "GET_A_LIFE": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "GET_CELL_PHONE": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "GET_GOLDEN_DELIGHT": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "GET_TERRASPARK_BOOTS": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "GET_ZENITH": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "GLORIOUS_GOLDEN_POLE": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "GOBLIN_PUNTER": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "GOING_OLDSCHOOL": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "GOOD_LITTLE_SLAVE": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GO_LAVA_FISHING": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "GRAVE_MISTAKE": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "HEAD_IN_THE_CLOUDS": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "HEART_BREAKER": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "HEAVY_METAL": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "HOLD_ON_TIGHT": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "ICE_SCREAM": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "INTERDIMENSIONAL_RECYCLING": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "INTO_ORBIT": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "ITS_GETTING_HOT_IN_HERE": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "ITS_HARD": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ITS_SHALING_OUTSIDE": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "IT_CAN_TALK": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "I_AM_LOOT": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "JEEPERS_CREEPERS": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "KILL_THE_SUN": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "LIHZAHRDIAN_IDOL": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "LIKE_A_BOSS": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "LUCKY_BREAK": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "MARATHON_MEDALIST": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "MASTERMIND": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "MATCHING_ATTIRE": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "MECHA_MAYHEM": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "MINER_FOR_FIRE": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "MINI_ME": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "MY_PEOPLE_NEED_ME": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_DIGS": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "NOT_THE_BEES": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "NO_HOBO": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "OBSESSIVE_DEVOTION": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "OBTAIN_HAMMER": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "ON_FLEEK": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "OOO_SHINY": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "ORGANIZED_CHAOS": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "PET_THE_PET": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "PHOTOSYNTHESIS": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "PLAY_ON_A_SPECIAL_SEED": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "PRETTY_IN_PINK": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "PRISMANCER": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "PURIFY_ENTIRE_WORLD": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "QUEEN_MACHINE": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "RAINBOWS_AND_UNICORNS": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "REAL_ESTATE_AGENT": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "ROBBING_THE_GRAVE": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "ROCK_BOTTOM": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "ROLLIN_IN_YOUR_GRAVE": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "SEA_YOU_LATER": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "SERVANT_IN_TRAINING": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "SICK_THROW": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "SLAYER_OF_WORLDS": {
+   "confidence": 0.9,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "SLIPPERY_SHINOBI": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "SMASHING_POPPET": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPICY_LICKS": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "STAR_DESTROYER": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "STAR_POWER": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "STICKY_SITUATION": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "STILL_HUNGRY": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "STING_OPERATION": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "SUPREME_HELPER_MINION": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "SWORD_OF_THE_HERO": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "TALK_TO_NPC_AT_MAX_HAPPINESS": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "TEMPLE_RAIDER": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "TERRARIST": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "THERE_ARE_SOME_WHO_CALL_HIM": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "THE_CAVALRY": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "THE_GREAT_SOUTHERN_PLANTKILL": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "THROWING_LINES": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "THROW_A_PARTY": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "TIL_DEATH": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "TIMBER": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "TIN_FOIL_HATTER": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "TOPPED_OFF": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "TO_INFINITY_AND_BEYOND": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "TRAINING_DAY": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "TRANSMUTE_ITEM": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "TRASH_COMPACTOR": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "TROUT_MONKEY": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "TURN_GNOME_TO_STATUE": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "VEHICULAR_MANSLAUGHTER": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "WALK_THE_PLANK": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "WATCH_YOUR_STEP": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "WHERES_MY_HONEY": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "WORM_FODDER": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "YOU_AND_WHAT_ARMY": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "YOU_CAN_DO_IT": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  }
+ },
+ "appid": 105600,
+ "finish": [],
+ "has_story": false,
+ "labelled": 1797985783,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

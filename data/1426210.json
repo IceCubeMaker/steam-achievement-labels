@@ -1,0 +1,138 @@
+{
+ "achievements": {
+  "Achievement_GOSCC_1": {
+   "confidence": 0.9,
+   "labels": [
+    "finish",
+    "story",
+    "multiplayer"
+   ]
+  },
+  "Achievement_GOSCC_10": {
+   "confidence": 0.6,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "Achievement_GOSCC_11": {
+   "confidence": 0.6,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "Achievement_GOSCC_12": {
+   "confidence": 0.6,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "Achievement_GOSCC_13": {
+   "confidence": 0.6,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "Achievement_GOSCC_14": {
+   "confidence": 0.5,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "Achievement_GOSCC_15": {
+   "confidence": 0.5,
+   "labels": [
+    "multiplayer",
+    "missable"
+   ]
+  },
+  "Achievement_GOSCC_16": {
+   "confidence": 0.6,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "Achievement_GOSCC_17": {
+   "confidence": 0.6,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "Achievement_GOSCC_18": {
+   "confidence": 0.6,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "Achievement_GOSCC_19": {
+   "confidence": 0.6,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "Achievement_GOSCC_2": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible",
+    "multiplayer"
+   ]
+  },
+  "Achievement_GOSCC_20": {
+   "confidence": 0.6,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "Achievement_GOSCC_3": {
+   "confidence": 0.6,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "Achievement_GOSCC_4": {
+   "confidence": 0.6,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "Achievement_GOSCC_5": {
+   "confidence": 0.5,
+   "labels": [
+    "multiplayer",
+    "missable"
+   ]
+  },
+  "Achievement_GOSCC_6": {
+   "confidence": 0.5,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "Achievement_GOSCC_7": {
+   "confidence": 0.6,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "Achievement_GOSCC_8": {
+   "confidence": 0.6,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "Achievement_GOSCC_9": {
+   "confidence": 0.6,
+   "labels": [
+    "multiplayer"
+   ]
+  }
+ },
+ "appid": 1426210,
+ "finish": [
+  "Achievement_GOSCC_1"
+ ],
+ "has_story": true,
+ "labelled": 1797985783,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

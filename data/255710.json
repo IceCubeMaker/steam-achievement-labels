@@ -1,0 +1,821 @@
+{
+ "achievements": {
+  "1001Nights": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "AHugeHadron": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "AcademicScholar": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "AirfieldExpertise": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Airlifter": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "AirlineTycoon": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "AirportArchitect": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "AllIn": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Ambulare": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Aquaculture": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "AreTheyNakedInThere": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "BeamMeUp": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "BlimpBlimp": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Brrr": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "CablesGalore": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "CantBuyMeLove": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "CashFlow": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Centurion": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "CityInMotion": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "CityInMotion2": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "CityPlanner": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ClarkCable": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ClimbingTheSocialLadder": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "CoasterTycoon": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ComboBreaker": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ComeFlyWithMe": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Creator": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Decorator": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "DistinguishedAcademics": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Distroy": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "DoesMyBumLookBigInThis": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "DropTheBase": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "EarthlovingCity": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "EternalCity": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "FerryFaerie": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "FireWatch": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "FisherKing": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "FoggyWeather": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "FootTraffic": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ForForProfitEducation": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "FreneticPlayer": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "FriendlyTeaching": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "FullCapacity": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "FullyBooked": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "GarbageCollection": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "GetYourSnowshoesReady": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "GraduationNation": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "GrandCircuitPro": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "GrandeParade": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "GreenEnergy": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "GreenestCity": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "HappyTown": {
+   "confidence": 0.6,
+   "labels": [
+    "grind"
+   ]
+  },
+  "HeDidWhatInThisCup": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "HeavenlyCity": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "HeresATram": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "HighCostCarrier": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "HigherEducation": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "HigherLearning": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ILoveTrams": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "IRunThisCity": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "IToTheT": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "IWantItAll": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "IndustryTycoon": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ItsCalledSteve": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ItsHeadingRightForUs": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ItsWintertime": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "JustTolling": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "Lawmaker": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "LeisureSuites": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "MaintainThatPark": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "MakeThemPay": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Medic": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "Metropolis": {
+   "confidence": 0.6,
+   "labels": [
+    "grind"
+   ]
+  },
+  "MultidisciplinaryTransportTycoon": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "Naturally": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "NewEden": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "NoRiskNoFun": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "NomenEstOmen": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "NotSoMono": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "OffshoreAssets": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Organistic": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ParkingNotForbidden": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "PeakSeason": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Pioneer": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "PlayingWithTheBoys": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Postman": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "PowerAtYourFingertips": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "PowerToThePeople": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "PrisonBreak": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ProfessionalDumper": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "PutSomeBlimpInYourBlimp": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "QuayKing": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "RejoiceAndBeFerry": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Reporting": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "RollingInDough": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "RunBambi": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "SIMulatedCity": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "SafeCity": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "ScalingUp": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "SerialInvestor": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ShakeItUp": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ShortFuse": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "SightsToBeSeen": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "SingingInThe": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "SoMuchCash": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Speedup": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "StartYourEngines": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "StudentHousingProject": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "SuperSelfSufficient": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Terraformer": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "TheParkToRuleAllParks": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ThePlowmaster": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "TheSafestTown": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "TheSweetestCity": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "TheUnderdog": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "TheWatersOfOurLives": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ThunderAndLightning": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "TotallyInMotion": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "ToughCity": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "TourDeMetro": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Triorail": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Trolleyface": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "TwistAndShout": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "UnpopularMayor": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "VarsitySportsPatron": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "VeryAccommodating": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "VeryFocused": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "WeHaveAWinner": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "WeNeedSnorkels": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "WellInformed": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "WhatThe": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "WhiteNight": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "WithCanalsYouCan": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "WorldOfRotorcraft": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Z00": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  }
+ },
+ "appid": 255710,
+ "finish": [],
+ "has_story": false,
+ "labelled": 1797985783,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

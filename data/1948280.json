@@ -1,0 +1,233 @@
+{
+ "achievements": {
+  "befriend_a_pirate": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "build_greenhouse": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "build_house": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "build_rowboat": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "build_sloop": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "build_smithy": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "build_stable_portal": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "buy_from_travelling_cart": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "catch_a_fish": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "cook_frittata": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "create_offspring": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "drunk_villager": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "fight_wave_six": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "fight_wicked_witch": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "find_dark_forest": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "find_goblet": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible",
+    "story"
+   ]
+  },
+  "find_treasure": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "get_a_dog": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "have_50_gold": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "kill_a_rat": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "kill_a_skeleton": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "kill_demon": {
+   "confidence": 0.8,
+   "labels": [
+    "finish",
+    "story"
+   ]
+  },
+  "kill_demon_lord": {
+   "confidence": 0.8,
+   "labels": [
+    "ending",
+    "completionist"
+   ]
+  },
+  "kill_kraken": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "make_ceviche": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "make_rum": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "pick_berrybush": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "reach_month_24": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "second_villager": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "sell_at_market": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "sell_card": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "train_archer": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "unlock_all_island_packs": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible",
+    "completionist"
+   ]
+  },
+  "unlock_all_packs": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "villager_combat_20": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "wear_bunny_hat": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  }
+ },
+ "appid": 1948280,
+ "finish": [
+  "kill_demon"
+ ],
+ "has_story": true,
+ "labelled": 1797986026,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

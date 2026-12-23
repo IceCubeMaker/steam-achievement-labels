@@ -1,0 +1,185 @@
+{
+ "achievements": {
+  "ARealHero": {
+   "confidence": 0.7,
+   "labels": [
+    "finish",
+    "story",
+    "chapter"
+   ]
+  },
+  "AllThatGlitters": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "Beallionaire": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "BeamMeUp": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "CoreBreach": {
+   "confidence": 0.7,
+   "labels": [
+    "story",
+    "chapter",
+    "missable"
+   ]
+  },
+  "DomainExpansion": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "DroneRanger": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "FarRangeFriends": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "FlyLikeABea": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "MakeAnOmelette": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "Plortonomics": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "PolestarPro": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Pop": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "RainbowExplorer": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "RainbowResearcher": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible",
+    "completionist"
+   ]
+  },
+  "RealGoalGetter": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "Recharged": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "SecretBehindTheWaterfall": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible",
+    "missable"
+   ]
+  },
+  "ShadyDeals": {
+   "confidence": 0.7,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "Tarnado": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "ThinkingWithPortals": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "TinkerTailorSlimes": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Tinkerer": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "TreasureTrove": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible",
+    "grind"
+   ]
+  },
+  "TurnTheDial": {
+   "confidence": 0.7,
+   "labels": [
+    "grind",
+    "missable"
+   ]
+  },
+  "WatchOutForMinotaurs": {
+   "confidence": 0.7,
+   "labels": [
+    "story",
+    "missable"
+   ]
+  },
+  "YouCanPetIt": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  }
+ },
+ "appid": 1657630,
+ "finish": [
+  "ARealHero"
+ ],
+ "has_story": true,
+ "labelled": 1797986026,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

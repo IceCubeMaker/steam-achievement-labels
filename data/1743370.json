@@ -1,0 +1,47 @@
+{
+ "achievements": {
+  "COMP_IFTHEN": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "COMP_ONCLICK": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "EDITOR_OPEN": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "WIDGET_FIRST": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "WIDGET_FIVE": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "WORKSHOP_SHARE": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  }
+ },
+ "appid": 1743370,
+ "finish": [],
+ "has_story": false,
+ "labelled": 1797986026,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

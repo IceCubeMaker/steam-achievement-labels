@@ -1,0 +1,809 @@
+{
+ "achievements": {
+  "ACV001": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "ACV002": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACV003": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACV004": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible",
+    "grind"
+   ]
+  },
+  "ACV005": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible",
+    "grind"
+   ]
+  },
+  "ACV006": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible",
+    "grind"
+   ]
+  },
+  "ACV007": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACV008": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACV009": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACV010": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "ACV011": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "ACV012": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACV013": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ACV014": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "ACV015": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "ACV016": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "ACV017": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "ACV018": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "ACV019": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "ACV020": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "ACV021": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "ACV022": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "difficulty"
+   ]
+  },
+  "ACV023": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "difficulty"
+   ]
+  },
+  "ACV024": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "difficulty"
+   ]
+  },
+  "ACV025": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "ACV026": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "ACV027": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACV028": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "ACV029": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "ACV030": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "ACV031": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "ACV032": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "ACV033": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "ACV034": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "ACV035": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "ACV036": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "ACV037": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "ACV038": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "ACV039": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "ACV040": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "ACV041": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "ACV042": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "ACV043": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "ACV044": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "ACV045": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "ACV046": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "ACV047": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "ACV048": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "ACV049": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "ACV050": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "ACV051": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "ACV052": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "ACV053": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "ACV054": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "ACV055": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "ACV056": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "ACV057": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "ACV058": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "ACV059": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "ACV060": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "ACV061": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "ACV062": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "ACV063": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "ACV064": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "ACV065": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "ACV066": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "ACV067": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "ACV068": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "ACV069": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "ACV070": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "ACV071": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "ACV072": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "ACV073": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "ACV074": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "ACV075": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "ACV076": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "ACV077": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "ACV078": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "ACV079": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "ACV080": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "ACV081": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "ACV082": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "ACV083": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "ACV084": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "ACV085": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "ACV086": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "ACV087": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "ACV088": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "ACV089": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "ACV090": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "ACV091": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "ACV092": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "ACV093": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "ACV094": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACV095": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACV096": {
+   "confidence": 0.6,
+   "labels": [
+    "finish",
+    "ending",
+    "story"
+   ]
+  },
+  "ACV097": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "ACV098": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ACV099": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ACV100": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACV101": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "ACV102": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACV103": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "ACV104": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "difficulty"
+   ]
+  },
+  "ACV105": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "ACV106": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "ACV107": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "ACV108": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "ACV109": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "ACV110": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "ACV111": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "ACV112": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "ACV113": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "ACV114": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "ACV115": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "ACV116": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  }
+ },
+ "appid": 1260320,
+ "finish": [
+  "ACV096"
+ ],
+ "has_story": true,
+ "labelled": 1797986026,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

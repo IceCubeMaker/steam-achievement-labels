@@ -1,0 +1,370 @@
+{
+ "achievements": {
+  "666_GOLD": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ALL_CURSES_UNLOCKED": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible",
+    "completionist"
+   ]
+  },
+  "ALL_FLOCKADE": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ALL_LEADER_FOLLOWERS": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ALL_LEGENDARY_WEAPONS": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ALL_LORE": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible",
+    "completionist"
+   ]
+  },
+  "ALL_OUTFITS": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible",
+    "completionist"
+   ]
+  },
+  "ALL_RELICS_UNLOCKED": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible",
+    "completionist"
+   ]
+  },
+  "ALL_SKINS_UNLOCKED": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible",
+    "completionist"
+   ]
+  },
+  "ALL_TAROTS_UNLOCKED": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ALL_WEAPONS_UNLOCKED": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible",
+    "completionist"
+   ]
+  },
+  "BEAT_EXECUTIONER": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "BEAT_UP_MIDAS": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "BEAT_WOLF": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "BEAT_YNGYA": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "BEAT_YNGYA_NOATTACK": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "COMPLETE_CHALLENGE_ROW": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "DEAL_WITH_THE_DEVIL": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "DELIVER_FIRST_SERMON": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "DISCIPLES_5": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "FEED_FOLLOWER_MEAT": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "FIND_ALL_LOCATIONS": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible",
+    "completionist"
+   ]
+  },
+  "FIRST_DEATH": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "FIRST_FOLLOWER": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "FIRST_RITUAL": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "FIRST_SACRIFICE": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "FISH_ALL_TYPES": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "FIX_LIGHTHOUSE": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "FULLY_UPGRADED_SHRINE": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "FULLY_UPGRADE_RANKING": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "GAIN_FIVE_FOLLOWERS": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GODHOOD": {
+   "confidence": 0.7,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "INDOCTRINATE_MIDAS": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "KILL_BOSS_1": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter",
+    "story"
+   ]
+  },
+  "KILL_BOSS_1_NODAMAGE": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "KILL_BOSS_2": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter",
+    "story"
+   ]
+  },
+  "KILL_BOSS_2_NODAMAGE": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "KILL_BOSS_3": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter",
+    "story"
+   ]
+  },
+  "KILL_BOSS_3_NODAMAGE": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "KILL_BOSS_4": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter",
+    "story"
+   ]
+  },
+  "KILL_BOSS_4_NODAMAGE": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "KILL_BOSS_5": {
+   "confidence": 0.8,
+   "labels": [
+    "finish",
+    "ending",
+    "chapter",
+    "story"
+   ]
+  },
+  "KILL_FIRST_BOSS": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "story"
+   ]
+  },
+  "MATING_5": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "RATAU_END": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "RETURN_BAAL_AYM": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "SACRIFICE_FOLLOWERS": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "SOZO_QUEST": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "TAKE_CONFESSION": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "TEN_FOLLOWERS": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "TWENTY_FOLLOWERS": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "UNLOCK_ALL_TUNICS": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "UNLOCK_TUNIC": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "UPGRADE_ALL_SERMONS": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "WIN_KNUCKLEBONES": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "WIN_KNUCKLEBONES_ALL": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "WOOLHAVEN_COMPLETE": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  }
+ },
+ "appid": 1313140,
+ "finish": [
+  "KILL_BOSS_5"
+ ],
+ "has_story": true,
+ "labelled": 1797986026,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

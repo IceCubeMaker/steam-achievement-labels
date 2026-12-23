@@ -1,0 +1,204 @@
+{
+ "achievements": {
+  "A_A_LONG_JOURNEY_TO_A_SMALL_UNKNOWN_PLANET": {
+   "confidence": 0.5,
+   "labels": [
+    "finish",
+    "ending",
+    "story"
+   ]
+  },
+  "A_BAY_VIEW": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_COMMUNIST": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_FELLOW_TRAVELLER": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible",
+    "missable"
+   ]
+  },
+  "A_FOR_A_FEW_CHITS_MORE": {
+   "confidence": 0.6,
+   "labels": [
+    "story"
+   ]
+  },
+  "A_FREE_SPIRIT": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_GOOD_ROBOT": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_GROW_VAST_AND_STRANGE": {
+   "confidence": 0.5,
+   "labels": [
+    "finish",
+    "ending",
+    "story"
+   ]
+  },
+  "A_GROW_YOUR_OWN": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_ICEBREAKER": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_INSERT_MIND": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_LEFT_BEHIND": {
+   "confidence": 0.5,
+   "labels": [
+    "finish",
+    "ending",
+    "story"
+   ]
+  },
+  "A_LOOT_BOXES": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_MINDCRAFT": {
+   "confidence": 0.5,
+   "labels": [
+    "story",
+    "collectible"
+   ]
+  },
+  "A_PAID_OFF": {
+   "confidence": 0.6,
+   "labels": [
+    "story"
+   ]
+  },
+  "A_PLANNED_OBSOLESCENCE": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_REMOTE_CONTROL": {
+   "confidence": 0.6,
+   "labels": [
+    "story"
+   ]
+  },
+  "A_SOLO_TICKET": {
+   "confidence": 0.5,
+   "labels": [
+    "finish",
+    "ending",
+    "story",
+    "missable"
+   ]
+  },
+  "A_SPORE_CATCHER": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "A_SQUATTERS_RIGHTS": {
+   "confidence": 0.6,
+   "labels": [
+    "story"
+   ]
+  },
+  "A_STARWARD_PASSAGE": {
+   "confidence": 0.5,
+   "labels": [
+    "finish",
+    "ending",
+    "story"
+   ]
+  },
+  "A_STORY_EATER": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_THE_BAD_END": {
+   "confidence": 0.5,
+   "labels": [
+    "finish",
+    "ending",
+    "story"
+   ]
+  },
+  "A_THE_FIXED_STARS": {
+   "confidence": 0.5,
+   "labels": [
+    "finish",
+    "ending",
+    "story"
+   ]
+  },
+  "A_THE_RUNNING_GAME": {
+   "confidence": 0.6,
+   "labels": [
+    "story"
+   ]
+  },
+  "A_THE_THREE_BODY_PROBLEM": {
+   "confidence": 0.5,
+   "labels": [
+    "finish",
+    "ending",
+    "story"
+   ]
+  },
+  "A_WARMTH_AND_LIGHT": {
+   "confidence": 0.5,
+   "labels": [
+    "finish",
+    "ending",
+    "story"
+   ]
+  }
+ },
+ "appid": 1578650,
+ "finish": [
+  "A_THE_BAD_END",
+  "A_GROW_VAST_AND_STRANGE",
+  "A_A_LONG_JOURNEY_TO_A_SMALL_UNKNOWN_PLANET",
+  "A_THE_THREE_BODY_PROBLEM",
+  "A_LEFT_BEHIND",
+  "A_SOLO_TICKET",
+  "A_WARMTH_AND_LIGHT",
+  "A_STARWARD_PASSAGE",
+  "A_THE_FIXED_STARS"
+ ],
+ "has_story": true,
+ "labelled": 1797985783,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

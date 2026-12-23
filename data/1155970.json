@@ -1,0 +1,298 @@
+{
+ "achievements": {
+  "achievement_anticity1": {
+   "confidence": 0.6,
+   "labels": [
+    "ending",
+    "missable"
+   ]
+  },
+  "achievement_anticity2": {
+   "confidence": 0.6,
+   "labels": [
+    "ending",
+    "missable"
+   ]
+  },
+  "achievement_armorer": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "achievement_battlecounter3": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "achievement_beenineveryvillage": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist",
+    "collectible"
+   ]
+  },
+  "achievement_bestiary": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "achievement_brokendoors": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "achievement_city1": {
+   "confidence": 0.7,
+   "labels": [
+    "finish",
+    "ending",
+    "story"
+   ]
+  },
+  "achievement_city2": {
+   "confidence": 0.6,
+   "labels": [
+    "ending",
+    "missable"
+   ]
+  },
+  "achievement_coins100": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible",
+    "grind"
+   ]
+  },
+  "achievement_coppervein": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible",
+    "missable"
+   ]
+  },
+  "achievement_crossroads": {
+   "confidence": 0.8,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "achievement_easternpath": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "achievement_eudociadeal": {
+   "confidence": 0.8,
+   "labels": [
+    "story",
+    "missable"
+   ]
+  },
+  "achievement_faith1": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "achievement_faith2": {
+   "confidence": 0.8,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "achievement_fish": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "achievement_foundasterion": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible",
+    "missable"
+   ]
+  },
+  "achievement_foundbanditshideout": {
+   "confidence": 0.8,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "achievement_fruit1": {
+   "confidence": 0.6,
+   "labels": [
+    "ending",
+    "missable"
+   ]
+  },
+  "achievement_fruit2": {
+   "confidence": 0.7,
+   "labels": [
+    "ending",
+    "missable"
+   ]
+  },
+  "achievement_glauciabravery": {
+   "confidence": 0.8,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "achievement_greenmountaintribe": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible",
+    "missable"
+   ]
+  },
+  "achievement_howlersdelltoken": {
+   "confidence": 0.8,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "achievement_lies": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "achievement_monastery": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible",
+    "missable"
+   ]
+  },
+  "achievement_murdered": {
+   "confidence": 0.8,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "achievement_nomoreundead": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "achievement_pcgoal": {
+   "confidence": 0.4,
+   "labels": [
+    "finish",
+    "ending"
+   ]
+  },
+  "achievement_potionsblock": {
+   "confidence": 0.8,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "achievement_potionsset": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "achievement_prologue": {
+   "confidence": 0.8,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "achievement_pyre": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "achievement_readyforaction": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "achievement_ruinsexplored": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible",
+    "completionist"
+   ]
+  },
+  "achievement_rumors": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "achievement_savinganimals": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "achievement_sea": {
+   "confidence": 0.6,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "achievement_shortcut": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "achievement_slepteverywhere": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "achievement_thais_allience": {
+   "confidence": 0.6,
+   "labels": [
+    "ending",
+    "missable"
+   ]
+  },
+  "achievement_thais_defeated": {
+   "confidence": 0.8,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "achievement_wildplants": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  }
+ },
+ "appid": 1155970,
+ "finish": [
+  "achievement_pcgoal",
+  "achievement_city1"
+ ],
+ "has_story": true,
+ "labelled": 1797986026,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

@@ -1,0 +1,185 @@
+{
+ "achievements": {
+  "ACH_CATACIEGA": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter",
+    "story"
+   ]
+  },
+  "ACH_COTILLA": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACH_DESPAC": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_ELEM": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACH_ERRORES": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_ESCAVANZ": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_ESQUI": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACH_EXAMVEZ": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter",
+    "story"
+   ]
+  },
+  "ACH_FALTPZ": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACH_HIJOSCASA": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter",
+    "story"
+   ]
+  },
+  "ACH_MENUCHO": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter",
+    "story"
+   ]
+  },
+  "ACH_MONTONPAP": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACH_NERVIOS": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_NIMALO": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter",
+    "story"
+   ]
+  },
+  "ACH_NOMEVES": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_NOPUEDES": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_PELOS": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_PRECAV": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_PRUEBAS": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter",
+    "story"
+   ]
+  },
+  "ACH_RATA": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_REUFAM": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter",
+    "story"
+   ]
+  },
+  "ACH_TECUIDO": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter",
+    "story"
+   ]
+  },
+  "ACH_TODOENC": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible",
+    "completionist"
+   ]
+  },
+  "ACH_TODOTERM": {
+   "confidence": 0.95,
+   "labels": [
+    "finish",
+    "story"
+   ]
+  },
+  "ACH_VIVE": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_WALKIE": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_WATSON": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  }
+ },
+ "appid": 1045840,
+ "finish": [
+  "ACH_TODOTERM"
+ ],
+ "has_story": true,
+ "labelled": 1797986026,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

@@ -1,0 +1,280 @@
+{
+ "achievements": {
+  "SB_ACHIEVEMENT_1": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "SB_ACHIEVEMENT_10": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "story"
+   ]
+  },
+  "SB_ACHIEVEMENT_11": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "story"
+   ]
+  },
+  "SB_ACHIEVEMENT_12": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "story"
+   ]
+  },
+  "SB_ACHIEVEMENT_13": {
+   "confidence": 0.6,
+   "labels": [
+    "grind"
+   ]
+  },
+  "SB_ACHIEVEMENT_14": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "SB_ACHIEVEMENT_15": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "SB_ACHIEVEMENT_16": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "SB_ACHIEVEMENT_17": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "SB_ACHIEVEMENT_18": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "SB_ACHIEVEMENT_19": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SB_ACHIEVEMENT_2": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "SB_ACHIEVEMENT_20": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SB_ACHIEVEMENT_21": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "story"
+   ]
+  },
+  "SB_ACHIEVEMENT_22": {
+   "confidence": 0.5,
+   "labels": [
+    "grind"
+   ]
+  },
+  "SB_ACHIEVEMENT_23": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "SB_ACHIEVEMENT_24": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "SB_ACHIEVEMENT_25": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "SB_ACHIEVEMENT_26": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "SB_ACHIEVEMENT_27": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "story"
+   ]
+  },
+  "SB_ACHIEVEMENT_28": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "SB_ACHIEVEMENT_29": {
+   "confidence": 0.5,
+   "labels": [
+    "grind"
+   ]
+  },
+  "SB_ACHIEVEMENT_3": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "SB_ACHIEVEMENT_30": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "SB_ACHIEVEMENT_31": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "SB_ACHIEVEMENT_32": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "SB_ACHIEVEMENT_33": {
+   "confidence": 0.6,
+   "labels": [
+    "chapter",
+    "story"
+   ]
+  },
+  "SB_ACHIEVEMENT_34": {
+   "confidence": 0.5,
+   "labels": [
+    "finish",
+    "ending",
+    "story"
+   ]
+  },
+  "SB_ACHIEVEMENT_35": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SB_ACHIEVEMENT_36": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SB_ACHIEVEMENT_37": {
+   "confidence": 0.6,
+   "labels": [
+    "story"
+   ]
+  },
+  "SB_ACHIEVEMENT_38": {
+   "confidence": 0.3,
+   "labels": [
+    "ending",
+    "finish"
+   ]
+  },
+  "SB_ACHIEVEMENT_39": {
+   "confidence": 0.6,
+   "labels": [
+    "finish",
+    "ending",
+    "story"
+   ]
+  },
+  "SB_ACHIEVEMENT_4": {
+   "confidence": 0.5,
+   "labels": [
+    "grind"
+   ]
+  },
+  "SB_ACHIEVEMENT_40": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "SB_ACHIEVEMENT_41": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist",
+    "difficulty"
+   ]
+  },
+  "SB_ACHIEVEMENT_42": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist",
+    "difficulty"
+   ]
+  },
+  "SB_ACHIEVEMENT_5": {
+   "confidence": 0.5,
+   "labels": [
+    "grind"
+   ]
+  },
+  "SB_ACHIEVEMENT_6": {
+   "confidence": 0.5,
+   "labels": [
+    "grind"
+   ]
+  },
+  "SB_ACHIEVEMENT_7": {
+   "confidence": 0.5,
+   "labels": [
+    "grind"
+   ]
+  },
+  "SB_ACHIEVEMENT_8": {
+   "confidence": 0.5,
+   "labels": [
+    "other"
+   ]
+  },
+  "SB_ACHIEVEMENT_9": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  }
+ },
+ "appid": 1037020,
+ "finish": [
+  "SB_ACHIEVEMENT_34",
+  "SB_ACHIEVEMENT_38",
+  "SB_ACHIEVEMENT_39"
+ ],
+ "has_story": true,
+ "labelled": 1797986026,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

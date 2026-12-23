@@ -1,0 +1,552 @@
+{
+ "achievements": {
+  "active100Units": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "active10Polys": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "allBlocksErekir": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "allBlocksSerpulo": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "allTransportOneMap": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "becomeRouter": {
+   "confidence": 0.7,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "blastFrozenUnit": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "blastGenerator": {
+   "confidence": 0.8,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "boostBuildingFloor": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "boostUnit": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "break10000Boulders": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "break100Boulders": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "breakForceProjector": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "build1000Units": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "buildAllUnits": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "buildGroundFactory": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "buildMeltdownSpectre": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "buildMendProjector": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "buildOverdriveProjector": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "buildT5": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "buildWexWater": {
+   "confidence": 0.8,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "captureAllSectors": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "chainRouters": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "circleConveyor": {
+   "confidence": 0.8,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "completeErekir": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "completionist"
+   ]
+  },
+  "completeSerpulo": {
+   "confidence": 0.5,
+   "labels": [
+    "finish",
+    "chapter",
+    "ending"
+   ]
+  },
+  "control10Sectors": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "controlTurret": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "coolTurret": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "create20Schematics": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "create500Schematics": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "defeatAttack5Waves": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "defeatBoss": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "destroy1kBlocks": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "destroyScatterFlare": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "dieExclusion": {
+   "confidence": 0.8,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "downloadMapWorkshop": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "drop10kitems": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "dropUnitsCoreZone": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "drown": {
+   "confidence": 0.8,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "enablePixelation": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "fillCoreAllCampaign": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible",
+    "completionist"
+   ]
+  },
+  "have10mItems": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "hostServer10": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "hoverUnitLiquid": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "installMod": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "issueAttackCommand": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "joinCommunityServer": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "kill100kEnemies": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "kill1kEnemies": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "killEclipseDuo": {
+   "confidence": 0.8,
+   "labels": [
+    "other",
+    "difficulty"
+   ]
+  },
+  "killEnemyPhaseWall": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "killMassDriver": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "launch100kItems": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "launch30Times": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "launchCoreSchematic": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "launchItemPad": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "make10maps": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "negative10kPower": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "neoplasiaExplosion": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "neoplasmWater": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "obtainThorium": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "obtainTitanium": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "openConsole": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "openWiki": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "overheatReactor": {
+   "confidence": 0.8,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "pickupT5": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "place10kBlocks": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "positive100kPower": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "powerupImpactReactor": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "produce50kMin": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "produce5kMin": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "publishMap": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "researchAll": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "researchLogic": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "researchRouter": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "routerLanguage": {
+   "confidence": 0.8,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "shockWetEnemy": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "shockwaveTowerUse": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "store1milPower": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "suicideBomb": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "survive100Waves": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "survive10WavesNoBlocks": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "useAnimdustryEmoji": {
+   "confidence": 0.8,
+   "labels": [
+    "other",
+    "missable",
+    "multiplayer"
+   ]
+  },
+  "useFlameAmmo": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "win10Attack": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "win10PvP": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  }
+ },
+ "appid": 1127400,
+ "finish": [
+  "completeSerpulo"
+ ],
+ "has_story": true,
+ "labelled": 1797986026,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

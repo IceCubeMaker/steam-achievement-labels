@@ -1,0 +1,317 @@
+{
+ "achievements": {
+  "ACHIEVEMENT_000": {
+   "confidence": 0.9,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "ACHIEVEMENT_001": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACHIEVEMENT_002": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACHIEVEMENT_003": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACHIEVEMENT_004": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACHIEVEMENT_005": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACHIEVEMENT_006": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACHIEVEMENT_007": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACHIEVEMENT_008": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACHIEVEMENT_009": {
+   "confidence": 0.6,
+   "labels": [
+    "finish",
+    "ending",
+    "story"
+   ]
+  },
+  "ACHIEVEMENT_010": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACHIEVEMENT_011": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACHIEVEMENT_012": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACHIEVEMENT_013": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACHIEVEMENT_014": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACHIEVEMENT_015": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible",
+    "grind"
+   ]
+  },
+  "ACHIEVEMENT_016": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACHIEVEMENT_017": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACHIEVEMENT_018": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACHIEVEMENT_019": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACHIEVEMENT_020": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACHIEVEMENT_021": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACHIEVEMENT_022": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACHIEVEMENT_023": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACHIEVEMENT_024": {
+   "confidence": 0.6,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACHIEVEMENT_025": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACHIEVEMENT_026": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACHIEVEMENT_027": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACHIEVEMENT_028": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACHIEVEMENT_029": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACHIEVEMENT_030": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACHIEVEMENT_031": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACHIEVEMENT_032": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACHIEVEMENT_033": {
+   "confidence": 0.7,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "ACHIEVEMENT_034": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACHIEVEMENT_035": {
+   "confidence": 0.5,
+   "labels": [
+    "completionist",
+    "story"
+   ]
+  },
+  "ACHIEVEMENT_036": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACHIEVEMENT_037": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACHIEVEMENT_038": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACHIEVEMENT_039": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACHIEVEMENT_040": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACHIEVEMENT_041": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACHIEVEMENT_042": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACHIEVEMENT_043": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "ACHIEVEMENT_044": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACHIEVEMENT_045": {
+   "confidence": 0.6,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACHIEVEMENT_046": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACHIEVEMENT_047": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACHIEVEMENT_048": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACHIEVEMENT_049": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  }
+ },
+ "appid": 1113000,
+ "finish": [
+  "ACHIEVEMENT_009"
+ ],
+ "has_story": true,
+ "labelled": 1797985783,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

@@ -1,0 +1,149 @@
+{
+ "achievements": {
+  "BLANKY_AUDIENCE_WIN": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "BLANKY_EACH_PLAYER_GUESSED_CORRECT": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "BLANKY_HELPFUL_GUESSES": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "BLANKY_WIN_WITH_MOST_MY_BAD": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "EVERYDAY_A_RATING": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "difficulty"
+   ]
+  },
+  "EVERYDAY_CANCELER": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "EVERYDAY_FRIDAY_NIGHT": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "EVERYDAY_SELFISH_WINNER": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "QUIPLASH3_GET_QUIPLASH_AGAINST_SCHMITTY": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "QUIPLASH3_GET_QUIPLASH_ON_EVERY_ANSWER": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "difficulty"
+   ]
+  },
+  "QUIPLASH3_TRIGGER_A_RESPONSE_FROM_SCHMITTY": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "QUIPLASH3_WIN_AFTER_BEING_LAST": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "TALKS_AD_HOMINEM": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "TALKS_COMPLETE_THREE_GAMES": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "TALKS_GENEROUS_WIN": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "TALKS_LONG_SPEECH": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "WORLDCHAMPIONS_COMEBACK_WIN": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "WORLDCHAMPIONS_LAST_AT_HALF": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "WORLDCHAMPIONS_MATCH_WIN_UNDERDOG": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "WORLDCHAMPIONS_WIN_AUDIENCE_LOSE_ROOM": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  }
+ },
+ "appid": 1211630,
+ "finish": [],
+ "has_story": false,
+ "labelled": 1797986026,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

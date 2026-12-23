@@ -1,0 +1,388 @@
+{
+ "achievements": {
+  "ACH_ACCUMULATE_100M": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH_ACCUMULATE_100M_HARD": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty",
+    "grind"
+   ]
+  },
+  "ACH_ACCUMULATE_10M": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH_ACCUMULATE_1B": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH_ACCUMULATE_1B_HARD": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty",
+    "grind"
+   ]
+  },
+  "ACH_ACCUMULATE_1M": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH_AIRCRAFT_EARNINGS": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH_ALL_CLIMATES": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_ALL_ELEC_HIGH_SPEED": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_ANTIQUE": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_BACK_TO_THE_FUTURE": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_BRIDGE_LENGTH": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH_BUILD_BUS_STOP": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_BUILD_TRAIN_STATION": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_CANNOT_GET_ENOUGH": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_CITY": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH_COLLECT_ALL_MEDALS": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist",
+    "collectible"
+   ]
+  },
+  "ACH_COMPLETE_CAMPAIGN_A": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter",
+    "story"
+   ]
+  },
+  "ACH_COMPLETE_CAMPAIGN_B": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter",
+    "story"
+   ]
+  },
+  "ACH_COMPLETE_CAMPAIGN_C": {
+   "confidence": 0.9,
+   "labels": [
+    "finish",
+    "ending",
+    "story"
+   ]
+  },
+  "ACH_COMPLETE_FIRST_MISSION": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter",
+    "story"
+   ]
+  },
+  "ACH_CREATE_LINE": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_CROWD_IN_A_TRAIN": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH_EMISSION_LEVEL": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_EPEC": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "ACH_FIRST_AIRCRAFT_ARRIVED": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_FIRST_BUS_ARRIVED": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_FIRST_CARGO_TRANSPORTED": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_FIRST_CARGO_WAITING": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_FIRST_ELECTRIC_TRAIN_ARRIVED": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_FIRST_INDUSTRY_UPGRADE": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_FIRST_PASSENGER_TRANSPORTED": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_FIRST_PASSENGER_WAITING": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_FIRST_SHIP_ARRIVED": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_FIRST_STEAM_TRAIN_ARRIVED": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_GLACIER_EXPRESS": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_HEAVILY_LOADED": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH_HQ": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_HQ_20": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH_INDUSTRIALIST": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "ACH_LANDSCAPE": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_LONGEST_TRAIN": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_MAINTENANCE": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH_MASS_PRODUCTION": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH_METROPOLIS": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH_MISSION_ALL_MEDALS": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty",
+    "chapter"
+   ]
+  },
+  "ACH_MUSEUM_LINE": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "ACH_NO_FREE_SEATS": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH_PAINT": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_PENNY_PINCHER": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ACH_PRESENT_REACHED": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_SHIP_EARNINGS": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH_SMELL_OF_SUCCESS": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH_SMELL_OF_SUCCESS_CARGO": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH_TOP_SPEED_120": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_TOP_SPEED_300": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_TRACK_LENGTH": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH_TRAIN_FACING": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_TRAIN_FEVER": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_TRUCK_FEVER": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ACH_TUNNEL_LENGTH": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  }
+ },
+ "appid": 1066780,
+ "finish": [
+  "ACH_COMPLETE_CAMPAIGN_C"
+ ],
+ "has_story": true,
+ "labelled": 1797986026,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

@@ -1,0 +1,134 @@
+{
+ "achievements": {
+  "BABA_ABSTRACT": {
+   "confidence": 0.8,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "BABA_BONUS": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "BABA_CAVE": {
+   "confidence": 0.9,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "BABA_DEPTHS": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "BABA_DONE": {
+   "confidence": 0.7,
+   "labels": [
+    "completionist",
+    "ending"
+   ]
+  },
+  "BABA_END": {
+   "confidence": 0.85,
+   "labels": [
+    "finish",
+    "story",
+    "ending"
+   ]
+  },
+  "BABA_FALL": {
+   "confidence": 0.9,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "BABA_FOREST": {
+   "confidence": 0.9,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "BABA_GARDEN": {
+   "confidence": 0.9,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "BABA_ISLE": {
+   "confidence": 0.9,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "BABA_LAKE": {
+   "confidence": 0.9,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "BABA_LET": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "BABA_MAP": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "BABA_META": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "BABA_MOUNTAIN": {
+   "confidence": 0.9,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "BABA_RUINS": {
+   "confidence": 0.9,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "BABA_SECRET": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "BABA_SPACE": {
+   "confidence": 0.9,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  }
+ },
+ "appid": 736260,
+ "finish": [
+  "BABA_END"
+ ],
+ "has_story": true,
+ "labelled": 1797985783,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

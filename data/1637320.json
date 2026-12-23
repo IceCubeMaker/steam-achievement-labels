@@ -1,0 +1,299 @@
+{
+ "achievements": {
+  "BLASTMINING_USE": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "CONDENSER_USE": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "CONVERTER_USE": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "DOME2_UNLOCK": {
+   "confidence": 0.9,
+   "labels": [
+    "story"
+   ]
+  },
+  "DOME_LOWHEALTH": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "DRILLBERT_TREATS": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "KEEPER1_SHOPPINGBAG": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "KEEPER1_SPEED": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "KEEPER2_AMMO": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "KEEPER2_BIGBUNDLE": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "KEEPER2_EXPLODE": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "KEEPER2_REFLECTIONS": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "KEEPER2_SPHEREDURATION": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "KEEPER2_SPLITS": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "KEEPER2_UNLOCK": {
+   "confidence": 0.9,
+   "labels": [
+    "story"
+   ]
+  },
+  "KEEPER_BOTTOM": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "KEEPER_MARATHON": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "KEEPER_TIMELY": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "LIFT_JAM": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "LIFT_TRANSPORT": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "MINE_ALL": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "ORCHARD_COMPLETE": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "ORCHARD_LONG": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "PET_FOUND": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible",
+    "missable"
+   ]
+  },
+  "PRESTIGE_CHUNK": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "PRESTIGE_MULTIPLIER": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "PRESTIGE_UNLOCK": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "PRESTIGE_WIN": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "PROBE_USE": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "RELICHUNT_BEATFINALE": {
+   "confidence": 0.4,
+   "labels": [
+    "finish",
+    "chapter"
+   ]
+  },
+  "RELICHUNT_MAPLARGE": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter",
+    "difficulty"
+   ]
+  },
+  "RELICHUNT_MAPMEDIUM": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "RELICHUNT_MAPSMALL": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "RELICHUNT_RELICTAKEN": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "story"
+   ]
+  },
+  "RELICHUNT_SPEEDY": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "REPELLENT_BIGDELAY": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "REPELLENT_COMPLETE": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "RESOURCES_COBALTRESCUE": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "RESOURCES_COBALTSTACK": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "RUN_LOSEMANY": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "RUN_WINMANY": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "SHIELD_COMPLETE": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "SHIELD_STRONG": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "WORLD2_UNLOCK": {
+   "confidence": 0.9,
+   "labels": [
+    "story"
+   ]
+  },
+  "WORLD3_UNLOCK": {
+   "confidence": 0.9,
+   "labels": [
+    "story"
+   ]
+  },
+  "WORLD4_UNLOCK": {
+   "confidence": 0.9,
+   "labels": [
+    "story"
+   ]
+  },
+  "WORLD5_UNLOCK": {
+   "confidence": 0.9,
+   "labels": [
+    "story"
+   ]
+  }
+ },
+ "appid": 1637320,
+ "finish": [
+  "RELICHUNT_BEATFINALE"
+ ],
+ "has_story": true,
+ "labelled": 1797986026,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

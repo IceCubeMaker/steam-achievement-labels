@@ -1,0 +1,185 @@
+{
+ "achievements": {
+  "ACH_ABOLISH_PROPERTY": {
+   "confidence": 0.7,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "ACH_ALCHEMISTS_APPRENTICE": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_ALWAYS_ROOM_FOR_MUSHROOM": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_BEST_ASSIST": {
+   "confidence": 0.7,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "ACH_BLOW_IT_ALL": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_BYE_BUY": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ACH_GLADIATOR_FAN": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_GLOBE_TROTTER": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_GLOW_IT_ALL": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_HELL_IS_OTHER_PEOPLE": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_HELPFUL_HAND": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_KNOW_IT_ALL": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_MAGNET": {
+   "confidence": 0.7,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "ACH_ONE_STEP_AHEAD": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_OWE_IT_ALL": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_POTION_COLLECTION": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_PRODIGAL_CHILD": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_SELFLESS": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_SELF_CONFIDENT": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ACH_SERIAL_SHOPPER": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_SHOULD_OF_STAYED_AT_HOME": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_SHOW_IT_ALL": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_SLINGSHOT": {
+   "confidence": 0.7,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "ACH_STARVATION": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_TRUE_BALADIN": {
+   "confidence": 0.9,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "ACH_TRUE_HOMIE": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ACH_VERNACULAR": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ACH_VOW_IT_ALL": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_WORKING_CLASS_HERO": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  }
+ },
+ "appid": 1866320,
+ "finish": [],
+ "has_story": false,
+ "labelled": 1797986026,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

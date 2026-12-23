@@ -1,0 +1,335 @@
+{
+ "achievements": {
+  "APPLY_YOLK_TO_ORBSERVER": {
+   "confidence": 0.8,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "ASSEMBLE_ASSEMBALL": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "BRAMBLE_ENEMY_FOR_X_TURNS": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "BRING_EGG_TO_PEGLIN_CHEF": {
+   "confidence": 0.8,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "CARD_DROP_OBTAINED": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "CLEAN_SHOP": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible",
+    "difficulty"
+   ]
+  },
+  "CLEAR_PEGBOARD": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "COLLECT_ALL_DRAGON_COINS": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty",
+    "collectible"
+   ]
+  },
+  "CONVERT_OR_DESTROY_DULL_PEGS_VS_DEMON_WALL": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "DEAL_1000_DAMAGE_TO_SAPPER_WITH_SAPPERS": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "DEAL_EXACTLY_ONE_DAMAGE": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "DEAL_EXACT_DAMAGE_TO_ENEMY": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "DEAL_X_DAMAGE_IN_ONE_SHOT": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "DEFEAT_ANY_BOSS_FIRST_TURN": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "DEFEAT_BALLISTA_BOSS": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "DEFEAT_BRICK_BOSS": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "DEFEAT_DRAGON_BOSS": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "DEFEAT_LESHY_BOSS": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "DEFEAT_MOLE_BOSS": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "DEFEAT_MOLE_TREE": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "DEFEAT_ORBSERVER": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter",
+    "missable"
+   ]
+  },
+  "DEFEAT_PAINBOW": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "DEFEAT_PAINTER_BOSS": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "DEFEAT_PAINTER_WITHOUT_KILLING_PAINTINGS": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "DEFEAT_SAPPER_BOSS": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "DEFEAT_SLIME_BOSS": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "DEFEAT_WALL_BOSS": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "DIE_IN_TEXT_SCENARIO": {
+   "confidence": 0.8,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "DIE_WHILE_KILLING_MINES_BOSS": {
+   "confidence": 0.8,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "END_FIRST_ORBSERVER_PHASE_EARLY": {
+   "confidence": 0.8,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "FINISH_RUN_WITH_TWO_EGGS": {
+   "confidence": 0.8,
+   "labels": [
+    "other",
+    "difficulty"
+   ]
+  },
+  "FULLY_UNLOCK_MONSTER_IN_BESTIARY": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible",
+    "completionist"
+   ]
+  },
+  "HIT_X_PEGS_IN_ONE_SHOT": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "KILL_ALL_RUINS_IN_ONE_ATTACK": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "KILL_RAINBOW_SLIME": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "LEAVE_ENEMY_WITH_ONE_HEALTH": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "MULTIPLE_CRITS": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "MULTIPLE_MULTIBALLS": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "MULTIPLE_SLIME_BOUNCES": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "POISON_AMOUNT_ON_ENEMY": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "REACH_CRUCIBALL_10": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "REACH_CRUCIBALL_15": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "REACH_CRUCIBALL_20": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "REACH_CRUCIBALL_5": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "REFUSE_INGOT": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty",
+    "missable"
+   ]
+  },
+  "RIGGED_BOMB_WHILE_SWALLOWED": {
+   "confidence": 0.8,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "SEND_DEMON_SQUIRREL_TO_HOLE": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "SHIELD_AMOUNT_AT_END_OF_BATTLE": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPAWN_ALL_MINIONS": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "THREE_BRAMBALLS_STUCK_IN_VINES": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "WIN_RUN_WITH_ONLY_LEVEL_ONE_ORBS": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "WIN_RUN_WITH_ONLY_ONE_RELIC": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  }
+ },
+ "appid": 1296610,
+ "finish": [],
+ "has_story": false,
+ "labelled": 1797986026,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

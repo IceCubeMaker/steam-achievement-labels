@@ -1,0 +1,566 @@
+{
+ "achievements": {
+  "Adaptation": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "AllFactions": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Ambitious": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "Anger": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "AnotherDay": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "ApexPredator": {
+   "confidence": 0.7,
+   "labels": [
+    "grind",
+    "other"
+   ]
+  },
+  "Apocalyptic": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "story"
+   ]
+  },
+  "ApocalypticExtra": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "Artinruins": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Bankster": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Beacon": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "BeaconExtra": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "Beginning": {
+   "confidence": 0.6,
+   "labels": [
+    "chapter",
+    "missable"
+   ]
+  },
+  "Bonfire": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Change": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Colonist": {
+   "confidence": 0.6,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Comeback": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Confident": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Consistency": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Coredigger": {
+   "confidence": 0.7,
+   "labels": [
+    "missable",
+    "other"
+   ]
+  },
+  "Democracy": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Democrat": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty",
+    "story"
+   ]
+  },
+  "Depleted": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "DepletedExtra": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "DifferentPlace": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "DontStarve": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Equality": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Evacuation": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "Expanse": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Expansionist": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Feedback": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "FinishS2Act1": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "story"
+   ]
+  },
+  "FinishS2Act2": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter",
+    "story"
+   ]
+  },
+  "FinishS2Story": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "story"
+   ]
+  },
+  "FinishS3Act1": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter",
+    "story"
+   ]
+  },
+  "FinishS3Act2": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter",
+    "story"
+   ]
+  },
+  "FinishS3Act3": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter",
+    "story"
+   ]
+  },
+  "FirmButCivil": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "FlawlessVictory": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter",
+    "difficulty"
+   ]
+  },
+  "FrostCity": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "FullyDeployed": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "GreenPower": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Healer": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "IRemember": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "Isolate": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Lawmaker": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Likeable": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Machine": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "Megalopolis": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Merit": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "MiracleWorker": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "Mixed": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "MovingOut": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "NLChallenge": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty",
+    "story"
+   ]
+  },
+  "NLLegacy": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty",
+    "story"
+   ]
+  },
+  "NLStory": {
+   "confidence": 0.9,
+   "labels": [
+    "finish",
+    "story"
+   ]
+  },
+  "NoDeaths": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "NoEvil": {
+   "confidence": 0.6,
+   "labels": [
+    "story",
+    "missable"
+   ]
+  },
+  "Optimist": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "Order": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Oxbridge": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Paradise": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Peacemaker": {
+   "confidence": 0.5,
+   "labels": [
+    "ending"
+   ]
+  },
+  "Pinot": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Planner": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Plumber": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty",
+    "missable"
+   ]
+  },
+  "Pork": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Power20": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "Prepper": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "Progress": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ProteanShake": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ReindeerArePeople": {
+   "confidence": 0.7,
+   "labels": [
+    "grind",
+    "other"
+   ]
+  },
+  "Revered": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "S2StoryNoDeaths": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SandboxBolt": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty",
+    "completionist"
+   ]
+  },
+  "SandboxKansas": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter",
+    "difficulty"
+   ]
+  },
+  "SandboxRaider": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty",
+    "other"
+   ]
+  },
+  "SmallStep": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "SneakPeek": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "StewardLittle": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "StopGrinners": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "Storm": {
+   "confidence": 0.5,
+   "labels": [
+    "ending",
+    "story"
+   ]
+  },
+  "ThreeAtOnce": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty",
+    "completionist"
+   ]
+  },
+  "TotalVictory": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter",
+    "difficulty"
+   ]
+  },
+  "TrickleDownEconomics": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Trusted": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Unanimity": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Wrong": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter",
+    "difficulty"
+   ]
+  }
+ },
+ "appid": 1601580,
+ "finish": [
+  "NLStory"
+ ],
+ "has_story": true,
+ "labelled": 1797986026,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

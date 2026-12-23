@@ -1,0 +1,127 @@
+{
+ "achievements": {
+  "Z1_DENIAL": {
+   "confidence": 0.8,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "Z1_DISCOVER_RED": {
+   "confidence": 0.9,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "Z2_ANGER": {
+   "confidence": 0.8,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "Z2_AVOID_SANDSTORM": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Z2_DISCOVER_GREEN": {
+   "confidence": 0.9,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "Z2_INUKSUIT": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "Z3_BARGAINING": {
+   "confidence": 0.8,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "Z3_DISCOVER_BLUE": {
+   "confidence": 0.9,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "Z3_KODAMA_APPLES": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "Z4_AVOID_EEL": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Z4_DEPRESSION": {
+   "confidence": 0.8,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "Z4_DISCOVER_YELLOW": {
+   "confidence": 0.9,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "Z5_ACCEPTANCE": {
+   "confidence": 0.8,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "Z5_SING_SPECIAL": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "Z6_ALLCOLLECTIBLES": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible",
+    "completionist"
+   ]
+  },
+  "Z6_ENDGAME": {
+   "confidence": 0.9,
+   "labels": [
+    "finish",
+    "story"
+   ]
+  },
+  "Z6_EXTRAENDING": {
+   "confidence": 0.7,
+   "labels": [
+    "ending",
+    "completionist"
+   ]
+  }
+ },
+ "appid": 683320,
+ "finish": [
+  "Z6_ENDGAME"
+ ],
+ "has_story": true,
+ "labelled": 1797985783,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

@@ -1,0 +1,250 @@
+{
+ "achievements": {
+  "ActionShot": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "AerialView": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "AnimalHappinessHigh": {
+   "confidence": 0.6,
+   "labels": [
+    "chapter",
+    "other"
+   ]
+  },
+  "AnimalObservatoryIntersection": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "BetterThan4K": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "BurnItAllDown": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "CallOfTheVoid": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "CompleteAridCanyon": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter",
+    "missable"
+   ]
+  },
+  "CompleteAridConditions": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "completionist",
+    "missable"
+   ]
+  },
+  "CompleteAridDelta": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter",
+    "missable"
+   ]
+  },
+  "CompleteAridSwamp": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter",
+    "missable"
+   ]
+  },
+  "CompleteCityBSide": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter",
+    "missable"
+   ]
+  },
+  "CompleteCityConditions": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "completionist"
+   ]
+  },
+  "CompleteCoastalCity": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "CompleteContinentalOutskirt": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "CompletePolarBSide": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter",
+    "missable"
+   ]
+  },
+  "CompletePolarConditions": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "completionist"
+   ]
+  },
+  "CompletePolarVolcano": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "CompleteSubpolarRiver": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter",
+    "missable"
+   ]
+  },
+  "CompleteTemperateBSide": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter",
+    "missable"
+   ]
+  },
+  "CompleteTemperateBay": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter",
+    "missable"
+   ]
+  },
+  "CompleteTemperateConditions": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "completionist"
+   ]
+  },
+  "CompleteTemperateHillAndDale": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "CompleteTemperateRiver": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "CompleteTropicalBSide": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter",
+    "missable"
+   ]
+  },
+  "CompleteTropicalCaldera": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter",
+    "missable"
+   ]
+  },
+  "CompleteTropicalConditions": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "completionist"
+   ]
+  },
+  "CompleteTropicalIsland": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "Drive500Tiles": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Goldilocks": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "GreatMigration": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "HundredPercentRestored": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "LavaVolcano": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "MinecraftRocks": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "OceanArchipelago": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "Screensaver": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "WildlifeSafari": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  }
+ },
+ "appid": 1593030,
+ "finish": [],
+ "has_story": false,
+ "labelled": 1797986026,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

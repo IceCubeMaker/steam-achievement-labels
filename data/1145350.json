@@ -1,0 +1,316 @@
+{
+ "achievements": {
+  "AchAllArcana": {
+   "confidence": 0.6,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "AchAllArcanaMax": {
+   "confidence": 0.7,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "AchAllAspects": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "AchAllFamiliars": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "AchAllFamiliarsMax": {
+   "confidence": 0.7,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "AchAllKeepsakes": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "AchAllOtherAch": {
+   "confidence": 0.9,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "AchAllRandomStreak": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "AchAllRandomUnderworld": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "AchAllWeapons": {
+   "confidence": 0.7,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "AchBathHouse": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "AchBeatChronosWithArcana": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "AchBeatHecateNoArcana": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "AchBeatRivalsVow1": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "AchBeatTyphonWithWeapons": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "AchBounties1": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "AchCatchFish": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "AchCauldronSpells1": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "AchClearChaosQuest": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "AchClearEphyra": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "AchClearErebus": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "AchClearFields": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "AchClearOceanus": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "AchClearOlympus": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "AchClearSummit": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "AchClearTartarus": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "AchClearThessaly": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "AchClearWithAllAspects": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "AchConfideFrinos": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "AchEarnPrestige1": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "AchEarnStatue1": {
+   "confidence": 0.6,
+   "labels": [
+    "grind"
+   ]
+  },
+  "AchEarnStatue2": {
+   "confidence": 0.6,
+   "labels": [
+    "grind"
+   ]
+  },
+  "AchEpilogue": {
+   "confidence": 0.6,
+   "labels": [
+    "story",
+    "completionist"
+   ]
+  },
+  "AchFamiliarCostumes": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "AchFishingPier": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "AchForgeBonds": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "AchHelpArachne": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "AchHelpDora": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "AchHelpHypnos": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "AchHelpNarcissusAndEcho": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "AchHelpOdysseus": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "AchKillWitchAsSheep": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "AchMaxMem": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "AchNemesisCombat": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "AchProphecies1": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "AchSummonSiren": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "AchTartarusInDress": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "AchTaverna": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "AchTrueEnding": {
+   "confidence": 0.9,
+   "labels": [
+    "finish",
+    "ending",
+    "story"
+   ]
+  },
+  "AchWinSecretContest": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  }
+ },
+ "appid": 1145350,
+ "finish": [
+  "AchTrueEnding"
+ ],
+ "has_story": true,
+ "labelled": 1797985783,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

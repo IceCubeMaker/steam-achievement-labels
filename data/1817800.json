@@ -1,0 +1,376 @@
+{
+ "achievements": {
+  "ArtyAttack": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "AutomationPioneer": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "BeamMeUp": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "BeginnersLuck": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "CarpenterI": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "CarpenterII": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "CarpenterIII": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ChillOut": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "ChooChoo": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "ConveyorBeltI": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ConveyorBeltII": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ConveyorBeltIII": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Coppersmith": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Fashionista": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "FengShui": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ForesterI": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ForesterII": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Hauled": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "HighInTheSkyI": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "HighInTheSkyII": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "HighInTheSkyIII": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "HuntingSeasonI": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "HuntingSeasonII": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "HuntingSeasonIII": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "KeepInTouchI": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "KeepInTouchII": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "KeepInTouchIII": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "KnockOnWood": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible",
+    "completionist"
+   ]
+  },
+  "LargeSparkCollider": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "MountainAdventurePark": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "PaintbySparksI": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "PaintbySparksII": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "PaintbySparksIII": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "PedaltotheMetal": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "PoisonApple": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "ReduceReuseRecycleI": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ReduceReuseRecycleII": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ReduceReuseRecycleIII": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ReforesterI": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ReforesterII": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ReforesterIII": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "RockandStone": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "RushHour": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "SortItOut": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "SparkDefenseForce": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SticksandStones": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "StoneColdI": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "StoneColdII": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "StoneMason": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "StorageTime": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "StumpyStandard": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SuckerPunch": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "TheEnd": {
+   "confidence": 0.9,
+   "labels": [
+    "finish",
+    "story"
+   ]
+  },
+  "TheWildHunt": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible",
+    "completionist"
+   ]
+  },
+  "TicketsPlease": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "TidyingUp": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "ToTheLimit": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "TreeHugger": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "WalkFast": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "WoodlandAutomationMaster": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  }
+ },
+ "appid": 1817800,
+ "finish": [
+  "TheEnd"
+ ],
+ "has_story": true,
+ "labelled": 1797986026,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

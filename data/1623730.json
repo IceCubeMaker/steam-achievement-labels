@@ -1,0 +1,541 @@
+{
+ "achievements": {
+  "Pal_Achievement_1": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "story"
+   ]
+  },
+  "Pal_Achievement_10": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "Pal_Achievement_11": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "Pal_Achievement_12": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "Pal_Achievement_13": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "story"
+   ]
+  },
+  "Pal_Achievement_14": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "Pal_Achievement_15": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "Pal_Achievement_16": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Pal_Achievement_17": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "Pal_Achievement_18": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible",
+    "missable"
+   ]
+  },
+  "Pal_Achievement_19": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible",
+    "missable"
+   ]
+  },
+  "Pal_Achievement_2": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "story"
+   ]
+  },
+  "Pal_Achievement_20": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible",
+    "missable"
+   ]
+  },
+  "Pal_Achievement_21": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible",
+    "missable"
+   ]
+  },
+  "Pal_Achievement_22": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "Pal_Achievement_23": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "Pal_Achievement_24": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Pal_Achievement_25": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Pal_Achievement_26": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Pal_Achievement_27": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "Pal_Achievement_28": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "Pal_Achievement_29": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Pal_Achievement_3": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "story"
+   ]
+  },
+  "Pal_Achievement_30": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Pal_Achievement_31": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Pal_Achievement_32": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "story"
+   ]
+  },
+  "Pal_Achievement_33": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "Pal_Achievement_34": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "Pal_Achievement_35": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Pal_Achievement_36": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Pal_Achievement_37": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Pal_Achievement_38": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Pal_Achievement_39": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Pal_Achievement_4": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "story"
+   ]
+  },
+  "Pal_Achievement_40": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "Pal_Achievement_41": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "Pal_Achievement_42": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "Pal_Achievement_43": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "Pal_Achievement_44": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "Pal_Achievement_45": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Pal_Achievement_46": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Pal_Achievement_47": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Pal_Achievement_48": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Pal_Achievement_49": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Pal_Achievement_5": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "story"
+   ]
+  },
+  "Pal_Achievement_50": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Pal_Achievement_51": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Pal_Achievement_52": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "Pal_Achievement_53": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Pal_Achievement_54": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "Pal_Achievement_55": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Pal_Achievement_56": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Pal_Achievement_57": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "Pal_Achievement_58": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "Pal_Achievement_59": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "Pal_Achievement_6": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "Pal_Achievement_60": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "Pal_Achievement_61": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "Pal_Achievement_62": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "Pal_Achievement_63": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "Pal_Achievement_64": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "Pal_Achievement_65": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "Pal_Achievement_66": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "Pal_Achievement_67": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "Pal_Achievement_68": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "Pal_Achievement_69": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "Pal_Achievement_7": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "Pal_Achievement_70": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "Pal_Achievement_71": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Pal_Achievement_72": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "story"
+   ]
+  },
+  "Pal_Achievement_73": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible",
+    "missable"
+   ]
+  },
+  "Pal_Achievement_74": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "Pal_Achievement_75": {
+   "confidence": 0.7,
+   "labels": [
+    "finish",
+    "chapter",
+    "story"
+   ]
+  },
+  "Pal_Achievement_76": {
+   "confidence": 0.7,
+   "labels": [
+    "story",
+    "missable"
+   ]
+  },
+  "Pal_Achievement_77": {
+   "confidence": 0.7,
+   "labels": [
+    "story",
+    "missable"
+   ]
+  },
+  "Pal_Achievement_78": {
+   "confidence": 0.7,
+   "labels": [
+    "story",
+    "missable"
+   ]
+  },
+  "Pal_Achievement_79": {
+   "confidence": 0.7,
+   "labels": [
+    "story",
+    "missable"
+   ]
+  },
+  "Pal_Achievement_8": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "Pal_Achievement_80": {
+   "confidence": 0.7,
+   "labels": [
+    "story",
+    "missable"
+   ]
+  },
+  "Pal_Achievement_81": {
+   "confidence": 0.7,
+   "labels": [
+    "story",
+    "missable"
+   ]
+  },
+  "Pal_Achievement_82": {
+   "confidence": 0.7,
+   "labels": [
+    "story",
+    "missable"
+   ]
+  },
+  "Pal_Achievement_83": {
+   "confidence": 0.7,
+   "labels": [
+    "story",
+    "missable"
+   ]
+  },
+  "Pal_Achievement_84": {
+   "confidence": 0.7,
+   "labels": [
+    "story",
+    "missable"
+   ]
+  },
+  "Pal_Achievement_9": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  }
+ },
+ "appid": 1623730,
+ "finish": [
+  "Pal_Achievement_75"
+ ],
+ "has_story": true,
+ "labelled": 1797986026,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

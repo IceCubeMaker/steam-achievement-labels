@@ -1,0 +1,314 @@
+{
+ "achievements": {
+  "ADRENALINE": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "AMETHYST": {
+   "confidence": 0.8,
+   "labels": [
+    "finish",
+    "story",
+    "ending"
+   ]
+  },
+  "AMETHYST_PLUS": {
+   "confidence": 0.7,
+   "labels": [
+    "completionist",
+    "ending"
+   ]
+  },
+  "ASCEND_0": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ASCEND_10": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ASCEND_20": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "AUTOMATON": {
+   "confidence": 0.9,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "BARRICADED": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "CATALYST": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "CHAMP": {
+   "confidence": 0.9,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "COLLECTOR": {
+   "confidence": 0.9,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "COME_AT_ME": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "COMMON_SENSE": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "CROW": {
+   "confidence": 0.9,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "DONUT": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "EMERALD": {
+   "confidence": 0.8,
+   "labels": [
+    "finish",
+    "story",
+    "ending"
+   ]
+  },
+  "EMERALD_PLUS": {
+   "confidence": 0.7,
+   "labels": [
+    "completionist",
+    "ending"
+   ]
+  },
+  "ETERNAL_ONE": {
+   "confidence": 0.9,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "FOCUSED": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "GHOST_GUARDIAN": {
+   "confidence": 0.9,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "GUARDIAN": {
+   "confidence": 0.9,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "IMPERVIOUS": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "INFINITY": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "JAXXED": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "LUCKY_DAY": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "MINIMALIST": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "NEON": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "NINJA": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "ONE_RELIC": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "PERFECT": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "PLAGUE": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "POWERFUL": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "PURITY": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "RUBY": {
+   "confidence": 0.8,
+   "labels": [
+    "finish",
+    "story",
+    "ending"
+   ]
+  },
+  "RUBY_PLUS": {
+   "confidence": 0.7,
+   "labels": [
+    "completionist",
+    "ending"
+   ]
+  },
+  "SAPPHIRE": {
+   "confidence": 0.8,
+   "labels": [
+    "finish",
+    "story",
+    "ending"
+   ]
+  },
+  "SAPPHIRE_PLUS": {
+   "confidence": 0.7,
+   "labels": [
+    "completionist",
+    "ending"
+   ]
+  },
+  "SHAPES": {
+   "confidence": 0.9,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "SHRUG_IT_OFF": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "SLIME_BOSS": {
+   "confidence": 0.9,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "SPEED_CLIMBER": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "THE_ENDING": {
+   "confidence": 0.7,
+   "labels": [
+    "completionist",
+    "ending"
+   ]
+  },
+  "THE_PACT": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "TIME_EATER": {
+   "confidence": 0.9,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "TRANSIENT": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "YOU_ARE_NOTHING": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  }
+ },
+ "appid": 646570,
+ "finish": [
+  "RUBY",
+  "EMERALD",
+  "SAPPHIRE",
+  "AMETHYST"
+ ],
+ "has_story": true,
+ "labelled": 1797985783,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

@@ -1,0 +1,277 @@
+{
+ "achievements": {
+  "GLOBAL_GNOME_ALONE": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "HIDDEN_CARRY_GNOME": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "SIDE_BRING_RUSSELL_VODKA": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "SIDE_CATCH_AMMO_CLIP": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "SIDE_CATCH_FALLING_BOTTLE": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "SIDE_CLOSE_TO_BLIND_ZOMBIE": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "SIDE_FEED_SNARK": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "SIDE_GEIGER_COUNTER": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "SIDE_GLOBAL_BREAK_BOTTLES": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "SIDE_HACK_TRIPMINE": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "SIDE_HL2_PLAYGROUND": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "SIDE_KILL_ANNOYING_HC": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "SIDE_RUSSELL_SCENE": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "SIDE_SQUEEZE_HC_HEART": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "SKILL_GGENEMY_GRENADE_MID_FLIGHT": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "SKILL_KILL_CHARGER_WHILE_SHIELD_UP": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "TRACK_A1_INTRO_WORLD_2": {
+   "confidence": 0.9,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "TRACK_A2_DRAINAGE": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "TRACK_A2_HEADCRABS_TUNNEL": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "TRACK_A2_HIDEOUT": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "TRACK_A2_QUARANTINE_ENTRANCE": {
+   "confidence": 0.9,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "TRACK_A2_TRAIN_YARD": {
+   "confidence": 0.8,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "TRACK_A3_C17_PROCESSING_PLANT": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "TRACK_A3_DISTILLERY_KILLBZ": {
+   "confidence": 0.5,
+   "labels": [
+    "ending",
+    "missable"
+   ]
+  },
+  "TRACK_A3_DISTILLERY_NOKILLBZ": {
+   "confidence": 0.5,
+   "labels": [
+    "ending",
+    "missable"
+   ]
+  },
+  "TRACK_A3_HOTEL_INTERIOR_ROOFTOP": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "TRACK_A3_HOTEL_LOBBY_BASEMENT": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "TRACK_A3_HOTEL_STREET": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "TRACK_A3_HOTEL_UNDERGROUND_PIT": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "TRACK_A3_STATION_STREET": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "TRACK_A4_C17_PARKING_GARAGE": {
+   "confidence": 0.8,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "TRACK_A4_C17_TANKER_YARD": {
+   "confidence": 0.8,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "TRACK_A4_C17_WATER_TOWER": {
+   "confidence": 0.8,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "TRACK_A4_C17_ZOO": {
+   "confidence": 0.8,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "TRACK_A5_ENDING": {
+   "confidence": 0.85,
+   "labels": [
+    "finish",
+    "ending",
+    "story"
+   ]
+  },
+  "TRACK_A5_VAULT": {
+   "confidence": 0.8,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "TRAINING_BREAK_ITEM_CRATE": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "TRAINING_FIRST_PISTOL_UPGRADE": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "TRAINING_KILL_SOLDIER_WITH_GASTANK": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "TRAINING_LOOT_LIVING_SOLDIER": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "TRAINING_LOOT_ZOMBIE": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "TRAINING_STEAL_XEN_GRENADE": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  }
+ },
+ "appid": 546560,
+ "finish": [
+  "TRACK_A5_ENDING"
+ ],
+ "has_story": true,
+ "labelled": 1797985783,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

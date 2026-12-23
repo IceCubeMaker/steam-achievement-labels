@@ -1,0 +1,371 @@
+{
+ "achievements": {
+  "achievement10000Creatures": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "achievement4RaceCities": {
+   "confidence": 0.7,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "achievementAntWorld": {
+   "confidence": 0.8,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "achievementBabyTornado": {
+   "confidence": 0.8,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "achievementBurger": {
+   "confidence": 0.8,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "achievementCustomWorld": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "achievementDestroyWorldBox": {
+   "confidence": 0.8,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "achievementFinalResolution": {
+   "confidence": 0.8,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "achievementGen100Worlds": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "achievementGen50Worlds": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "achievementGen5Worlds": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "achievementGodFingerLightning": {
+   "confidence": 0.8,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "achievementGodMode": {
+   "confidence": 0.8,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "achievementGreatPlague": {
+   "confidence": 0.8,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "achievementGreg": {
+   "confidence": 0.8,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "achievementLavaStrike": {
+   "confidence": 0.8,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "achievementLetsNot": {
+   "confidence": 0.8,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "achievementLifeIsASim": {
+   "confidence": 0.8,
+   "labels": [
+    "grind",
+    "missable"
+   ]
+  },
+  "achievementMakeWilhelmScream": {
+   "confidence": 0.8,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "achievementManyBombs": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "achievementMayday": {
+   "confidence": 0.8,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "achievementMegapolis": {
+   "confidence": 0.7,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "achievementNinjaTurtle": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "achievementPie": {
+   "confidence": 0.8,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "achievementPiranhaLand": {
+   "confidence": 0.8,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "achievementPlanetOfApes": {
+   "confidence": 0.8,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "achievementPrintHeart": {
+   "confidence": 0.8,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "achievementRainTornado": {
+   "confidence": 0.8,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "achievementSacrifice": {
+   "confidence": 0.8,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "achievementSuperMushroom": {
+   "confidence": 0.8,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "achievementTORNADO": {
+   "confidence": 0.8,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "achievementTheAccomplished": {
+   "confidence": 0.8,
+   "labels": [
+    "other",
+    "difficulty"
+   ]
+  },
+  "achievementTheBroken": {
+   "confidence": 0.8,
+   "labels": [
+    "other",
+    "difficulty"
+   ]
+  },
+  "achievementTheBuilder": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "achievementTheCorruptedTrees": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "achievementTheCreator": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "achievementTheDemon": {
+   "confidence": 0.8,
+   "labels": [
+    "other",
+    "difficulty"
+   ]
+  },
+  "achievementTheDwarf": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "achievementTheHell": {
+   "confidence": 0.8,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "achievementTheKing": {
+   "confidence": 0.8,
+   "labels": [
+    "other",
+    "difficulty"
+   ]
+  },
+  "achievementTheLand": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "achievementTheLight": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "achievementTheLiving": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "achievementTheMoon": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "achievementThePrincess": {
+   "confidence": 0.8,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "achievementTheRestDay": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "achievementTheSky": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "achievementTheSun": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "achievementTntAndHeat": {
+   "confidence": 0.8,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "achievementTouchTheGrass": {
+   "confidence": 0.8,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "achievementTraitsExplorer20": {
+   "confidence": 0.8,
+   "labels": [
+    "grind",
+    "collectible"
+   ]
+  },
+  "achievementTraitsExplorer40": {
+   "confidence": 0.8,
+   "labels": [
+    "grind",
+    "collectible"
+   ]
+  },
+  "achievementTraitsExplorer70": {
+   "confidence": 0.8,
+   "labels": [
+    "grind",
+    "collectible"
+   ]
+  },
+  "achievementWorldWar": {
+   "confidence": 0.7,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  }
+ },
+ "appid": 1206560,
+ "finish": [],
+ "has_story": false,
+ "labelled": 1797986026,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

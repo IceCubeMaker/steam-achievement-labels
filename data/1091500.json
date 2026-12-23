@@ -1,0 +1,368 @@
+{
+ "achievements": {
+  "AllThePresidentsMen": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "Bladerunner": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "BornToBeWild": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "BushidoAndChill": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "Cyberjunkie": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "Denied": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "DirtyWork": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "DogtownLaw": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "EasyComeEasyGo": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "FollowingTheRiver": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "Fortuneteller": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "Gearhead": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "GetMeThereScottie": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "GunKata": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "Gunslinger": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "HandyMan": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "HydraIsDead": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "IAmMaxTac": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "IHateSpider": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "KingOfTheCups": {
+   "confidence": 0.6,
+   "labels": [
+    "ending",
+    "story"
+   ]
+  },
+  "KingOfThePentacles": {
+   "confidence": 0.6,
+   "labels": [
+    "ending",
+    "story"
+   ]
+  },
+  "KingOfTheSwords": {
+   "confidence": 0.6,
+   "labels": [
+    "ending",
+    "story"
+   ]
+  },
+  "KingOfTheWands": {
+   "confidence": 0.6,
+   "labels": [
+    "ending",
+    "story"
+   ]
+  },
+  "Kingmaker": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "LikeFatherLikeSon": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "LittleTokyo": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "MasterRunner": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "MaxPain": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "MustBeTheRats": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "NeverFadeAway": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "NoMansLand": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "NotTheMobile": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "QueenOfTheHighway": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "RelicMaster": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "Roleplayer": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Specialist": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Temperance": {
+   "confidence": 0.6,
+   "labels": [
+    "ending",
+    "story"
+   ]
+  },
+  "ThatIsSoHardForTheKnees": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "TheDevil": {
+   "confidence": 0.6,
+   "labels": [
+    "story"
+   ]
+  },
+  "TheFool": {
+   "confidence": 0.6,
+   "labels": [
+    "story"
+   ]
+  },
+  "TheHermit": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "TheHightPriestess": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "TheLovers": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "TheStar": {
+   "confidence": 0.6,
+   "labels": [
+    "ending",
+    "story"
+   ]
+  },
+  "TheSun": {
+   "confidence": 0.5,
+   "labels": [
+    "finish",
+    "ending",
+    "story"
+   ]
+  },
+  "TheTower": {
+   "confidence": 0.4,
+   "labels": [
+    "finish",
+    "ending",
+    "story"
+   ]
+  },
+  "TheWheelOfFortune": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "TheWorld": {
+   "confidence": 0.9,
+   "labels": [
+    "finish",
+    "story"
+   ]
+  },
+  "ThisIsPacifica": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "TradeUnion": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "TrueSoldier": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "TrueWarrior": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "TwoHeadsOneBullet": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "UnderPressure": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "VForVendetta": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "YipMan": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "YouKnowWhoIAm": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  }
+ },
+ "appid": 1091500,
+ "finish": [
+  "TheWorld",
+  "TheSun",
+  "TheTower"
+ ],
+ "has_story": true,
+ "labelled": 1797985783,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

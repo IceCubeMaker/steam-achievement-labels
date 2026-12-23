@@ -1,0 +1,211 @@
+{
+ "achievements": {
+  "ITEM_001": {
+   "confidence": 0.9,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "ITEM_002": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter",
+    "story"
+   ]
+  },
+  "ITEM_003": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter",
+    "story"
+   ]
+  },
+  "ITEM_004": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter",
+    "story"
+   ]
+  },
+  "ITEM_005": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter",
+    "story"
+   ]
+  },
+  "ITEM_006": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter",
+    "story"
+   ]
+  },
+  "ITEM_007": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter",
+    "story"
+   ]
+  },
+  "ITEM_008": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter",
+    "story"
+   ]
+  },
+  "ITEM_009": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter",
+    "story"
+   ]
+  },
+  "ITEM_010": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter",
+    "story"
+   ]
+  },
+  "ITEM_011": {
+   "confidence": 0.9,
+   "labels": [
+    "finish",
+    "ending",
+    "chapter",
+    "story"
+   ]
+  },
+  "ITEM_012": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "ITEM_013": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible",
+    "completionist"
+   ]
+  },
+  "ITEM_014": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ITEM_015": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ITEM_016": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ITEM_017": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ITEM_018": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ITEM_019": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ITEM_020": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ITEM_021": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ITEM_022": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ITEM_023": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ITEM_024": {
+   "confidence": 0.8,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "ITEM_025": {
+   "confidence": 0.8,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "ITEM_026": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ITEM_027": {
+   "confidence": 0.8,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "ITEM_028": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ITEM_029": {
+   "confidence": 0.8,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "ITEM_030": {
+   "confidence": 0.8,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  }
+ },
+ "appid": 1158850,
+ "finish": [
+  "ITEM_011"
+ ],
+ "has_story": true,
+ "labelled": 1797986026,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

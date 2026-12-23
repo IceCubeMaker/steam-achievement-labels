@@ -1,0 +1,365 @@
+{
+ "achievements": {
+  "ALL_CRESTS": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ALL_MAPS": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ALL_MASKS": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ALL_SILK_HEARTS": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ALL_SILK_SKILLS": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ALL_SILK_SPOOLS": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ALL_TOOLS": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "BAY_DEFEAT_ANGEL": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "BAY_DEFEAT_BLUEBLOOD": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "BAY_GET_MEMENTO": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "BAY_GET_SUB": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "BELLHOME": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "BELLWAYS_FULL": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "BELLWAY_MELODY": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "CITADEL_SONG": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "COMPLETION": {
+   "confidence": 0.9,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "DEFEATED_BELLBEAST": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "DEFEATED_COGWORK_DANCERS": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "DEFEATED_CORAL_KING": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "DEFEATED_FIRST_SINNER": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "DEFEATED_FLOWER_QUEEN": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "DEFEATED_GREEN_PRINCE": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "DEFEATED_HUNTER_QUEEN": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "DEFEATED_LACE_1": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "DEFEATED_LACE_2": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "DEFEATED_LAST_JUDGE_1": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "DEFEATED_PHANTOM_1": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "DEFEATED_SONG_GOLEM": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "DEFEATED_TROBBIO": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "DEFEATED_WIDOW": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "ENDING_A": {
+   "confidence": 0.8,
+   "labels": [
+    "finish",
+    "ending",
+    "story"
+   ]
+  },
+  "ENDING_C": {
+   "confidence": 0.7,
+   "labels": [
+    "finish",
+    "ending",
+    "story"
+   ]
+  },
+  "ENDING_D": {
+   "confidence": 0.7,
+   "labels": [
+    "finish",
+    "ending",
+    "story"
+   ]
+  },
+  "ENDING_E": {
+   "confidence": 0.6,
+   "labels": [
+    "finish",
+    "ending",
+    "story"
+   ]
+  },
+  "EVA_FINAL_QUEST": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "FIRST_CREST": {
+   "confidence": 0.6,
+   "labels": [
+    "story"
+   ]
+  },
+  "FIRST_MASK": {
+   "confidence": 0.6,
+   "labels": [
+    "story"
+   ]
+  },
+  "FIRST_SILK_SKILL": {
+   "confidence": 0.6,
+   "labels": [
+    "story"
+   ]
+  },
+  "FIRST_SILK_SPOOL": {
+   "confidence": 0.6,
+   "labels": [
+    "story"
+   ]
+  },
+  "FIRST_TOOL": {
+   "confidence": 0.6,
+   "labels": [
+    "story"
+   ]
+  },
+  "FIRST_WISH": {
+   "confidence": 0.6,
+   "labels": [
+    "story"
+   ]
+  },
+  "FLEAS_ALL": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible",
+    "completionist"
+   ]
+  },
+  "FLEAS_HALF": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "GARMOND_FINAL_QUEST": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "GOURMAND_WISH": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "HERALD_WISH": {
+   "confidence": 0.7,
+   "labels": [
+    "finish",
+    "story"
+   ]
+  },
+  "JOURNAL_FULL": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "JOURNAL_HALF": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "PINSTRESS_WISH": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "SHAKRA_FINAL_QUEST": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "SPEEDRUN_1": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPEED_COMPLETION": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist",
+    "difficulty"
+   ]
+  },
+  "STEEL_SOUL": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "STEEL_SOUL_FULL": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist",
+    "difficulty"
+   ]
+  },
+  "TUBES_FULL": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "WHITE_FLOWER_GAINED": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  }
+ },
+ "appid": 1030300,
+ "finish": [
+  "ENDING_A",
+  "ENDING_C",
+  "ENDING_D",
+  "ENDING_E",
+  "HERALD_WISH"
+ ],
+ "has_story": true,
+ "labelled": 1797985783,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

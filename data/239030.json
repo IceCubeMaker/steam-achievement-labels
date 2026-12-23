@@ -1,0 +1,105 @@
+{
+ "achievements": {
+  "ACH_APT_CLASS5": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_END_ESCAPE": {
+   "confidence": 0.7,
+   "labels": [
+    "finish",
+    "ending",
+    "story"
+   ]
+  },
+  "ACH_END_HELPEZICHOLDFIRE": {
+   "confidence": 0.7,
+   "labels": [
+    "finish",
+    "ending",
+    "story"
+   ]
+  },
+  "ACH_END_IGNOREEZIC": {
+   "confidence": 0.7,
+   "labels": [
+    "finish",
+    "ending",
+    "story"
+   ]
+  },
+  "ACH_END_KILLEDTARGET": {
+   "confidence": 0.7,
+   "labels": [
+    "finish",
+    "ending",
+    "story"
+   ]
+  },
+  "ACH_END_TURNEDOVEREZICDOCS": {
+   "confidence": 0.7,
+   "labels": [
+    "finish",
+    "ending",
+    "story"
+   ]
+  },
+  "ACH_TOKEN_ANTEGRIA": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACH_TOKEN_ARSTOTZKA": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACH_TOKEN_IMPOR": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACH_TOKEN_KOLECHIA": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACH_TOKEN_OBRISTAN": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACH_TOKEN_REPUBLIA": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACH_TOKEN_UNITEDFED": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  }
+ },
+ "appid": 239030,
+ "finish": [
+  "ACH_END_TURNEDOVEREZICDOCS",
+  "ACH_END_KILLEDTARGET",
+  "ACH_END_HELPEZICHOLDFIRE",
+  "ACH_END_ESCAPE",
+  "ACH_END_IGNOREEZIC"
+ ],
+ "has_story": true,
+ "labelled": 1797985783,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

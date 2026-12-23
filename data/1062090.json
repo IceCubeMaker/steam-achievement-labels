@@ -1,0 +1,365 @@
+{
+ "achievements": {
+  "ACTIVATE_MULTIPLE_WONDERS": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACTIVATE_WONDER_FOLKTAILS": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACTIVATE_WONDER_IRONTEETH": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "BADTIDE_STREAK": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "BATTERY_CHARGE_STORAGE": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "BEAVER_DIES_HUNGRY_THIRSTY_INJURED_SICK": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "BEAVER_STUNG_BY_BEE": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "BORN_BEAVER_AFTER_BEAVER_EXTINCTION": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "BUILD_BOT": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "BUILD_BOT_AFTER_BEAVER_EXTINCTION": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "BUILD_CAMPFIRE": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "BUILD_DAM": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "BUILD_EVERY_STRUCTURE_FOLKTAILS": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "BUILD_EVERY_STRUCTURE_IRONTEETH": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "BUILD_MANY_HEDGES": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "BUILD_STACKED_HYDROPONIC_GARDENS": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "BUILD_WONDER_BEFORE_CYCLE": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "CURE_CONTAMINATED_BEAVER": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "DEMOLISH_AND_REBUILD": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "EXPLODE_DYNAMITE_IN_SINGLE_DAY": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "EXPLODE_UNIT_WITH_DYNAMITE": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "FLOOD_BUILDING": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "GENERATE_POWER_WITH_POWER_WHEELS_ONLY": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GENERATE_POWER_WITH_WATER_WHEELS_ONLY": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GENERATE_POWER_WITH_WIND_TURBINES_ONLY": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "INJURED_JUST_BORN_BEAVER": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "LARGE_TUBEWAY_NETWORK": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "MAPLE_PASTRY_ONLY": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "PLACE_DYNAMITE_AT_BOTTOM": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "PLANT_10000_TREES": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "PLANT_1000_TREES": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "PLANT_5000_TREES": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "PLUG_ALL_BADWATER_SOURCES": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "PLUG_ANY_BADWATER_SOURCE": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "PRODUCE_PLANKS_IN_DAY": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "REACH_10_AVERAGE_WELLBEING": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "REACH_20_AVERAGE_WELLBEING": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "REACH_30_AVERAGE_WELLBEING": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "REACH_40_AVERAGE_WELLBEING": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "REACH_4_AVERAGE_WELLBEING": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "REACH_50_AVERAGE_WELLBEING": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "REACH_60_AVERAGE_WELLBEING": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "REACH_BUILD_HEIGHT_LIMIT": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "REACH_MAX_AVERAGE_WELLBEING": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "REACH_MAX_AVERAGE_WELLBEING_POPULATED": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "REACH_POPULATION_OF_100_BEAVERS": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "REACH_POPULATION_OF_250_BEAVERS": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "REACH_POPULATION_OF_500_BEAVERS": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "REACH_POPULATION_WITHOUT_DWELLINGS": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SURVIVE_10_CYCLES": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "SURVIVE_20_CYCLES": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "SURVIVE_50_CYCLES": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "SURVIVE_5_CYCLES": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "SURVIVE_BADTIDE": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "SURVIVE_DROUGHT": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "UNLOCK_IRON_TEETH": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "WORKING_REFINERY_FOR_EACH_RECIPE": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "WORK_ALL_DAY_FOR_WEEK": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ZIPLINE_NETWORK_LENGTH": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  }
+ },
+ "appid": 1062090,
+ "finish": [],
+ "has_story": false,
+ "labelled": 1797986026,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

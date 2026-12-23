@@ -1,0 +1,199 @@
+{
+ "achievements": {
+  "BAL_01": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "BAL_02": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "BAL_03": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "BAL_04": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "BAL_05": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "BAL_06": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "BAL_07": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "BAL_08": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "BAL_09": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "BAL_10": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "BAL_11": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "BAL_12": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "BAL_13": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "BAL_14": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "BAL_15": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "BAL_16": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "BAL_17": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "BAL_18": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "BAL_19": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "BAL_20": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "BAL_21": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "BAL_22": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "BAL_23": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "BAL_24": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "BAL_25": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "BAL_26": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "BAL_27": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "BAL_28": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "BAL_29": {
+   "confidence": 0.9,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "BAL_30": {
+   "confidence": 0.9,
+   "labels": [
+    "completionist",
+    "difficulty"
+   ]
+  },
+  "BAL_31": {
+   "confidence": 0.9,
+   "labels": [
+    "completionist",
+    "collectible"
+   ]
+  }
+ },
+ "appid": 2379780,
+ "finish": [],
+ "has_story": false,
+ "labelled": 1797985783,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}
