@@ -109,7 +109,12 @@ lower case, runs of other characters as `-`). Each entry: `game`,
 `character`, `url` (a transparent PNG/WebP where it is hosted), `page` (where
 it was found), optional `flip` (true: mirror it so the character faces left)
 and `crop` (`[left, top, right, bottom]` as fractions: the figure's box when
-the image has a large empty canvas).
+the image has a large empty canvas) and `layout`, placement hints for where
+the default placement doesn't look composed: `scale` (character height,
+0.5-1.6), `x`/`y` (offset in em, + is right/down), `logo` (`head`: the game
+logo beside the character's head, the default; `legs`; `title`: the logo as
+the panel title instead; `none`: plain text title), `logoScale` (0.4-2) and
+`logoX`/`logoY` (em). A launcher may ignore any of them.
 
 Only links: the images are not copied here and stay with their owners.
 Picked for fun, expressive poses; never the game's cover or capsule art.
