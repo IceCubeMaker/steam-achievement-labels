@@ -1,0 +1,608 @@
+{
+ "achievements": {
+  "AchAllArtificialWonderBuilt": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "AchAllArtificialWonders": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "AchAllCapitalsInfluenced": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "AchAllEmpireEliminated": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "AchAllEraStarsVictory": {
+   "confidence": 0.6,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "AchAllResearchDone": {
+   "confidence": 0.9,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "AchAllResources": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "AchAllWondrousLuxuryResources": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "AchAllianceFormerLiege": {
+   "confidence": 0.5,
+   "labels": [
+    "missable"
+   ]
+  },
+  "AchAllyCount": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "AchArtificialWonderDestroyed": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "AchCityTerritories1": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "AchCityTerritories2": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "AchCollectibleCollectedCount1": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible",
+    "grind"
+   ]
+  },
+  "AchCollectibleCollectedCount2": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible",
+    "grind"
+   ]
+  },
+  "AchCollectibleCollectedCount3": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible",
+    "grind"
+   ]
+  },
+  "AchContinentsColonized": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "AchDifficultyBeaten3": {
+   "confidence": 0.95,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "AchDifficultyBeaten4": {
+   "confidence": 0.95,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "AchDifficultyBeaten5": {
+   "confidence": 0.95,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "AchDiscoverContinentEarly": {
+   "confidence": 0.8,
+   "labels": [
+    "missable"
+   ]
+  },
+  "AchDoubleFameVictory": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "AchEndGameWithEndlessMod": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "AchEraStarsAesthete1": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "AchEraStarsAesthete2": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "AchEraStarsAgrarian1": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "AchEraStarsAgrarian2": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "AchEraStarsBuilder1": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "AchEraStarsBuilder2": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "AchEraStarsExpansionist1": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "AchEraStarsExpansionist2": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "AchEraStarsMilitarist1": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "AchEraStarsMilitarist2": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "AchEraStarsScientist1": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "AchEraStarsScientist2": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "AchExpertPersonaBeaten": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "AchExtractAllResources": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "AchExtremeIdeology": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "AchFirstEveryEra": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "AchForestCut": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "AchHolySiteDestroyed": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "AchLandmarksDiscovered": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "AchLastThenFirstInEra": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "AchLongestRailroad": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "AchMinorEmpireAssimilatedCount1": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "AchMinorEmpireAssimilatedCount2": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "AchMinorEmpireAssimilatedCount3": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "AchMinorFactionFriendly": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "AchMoneyAccumulation2": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "AchMoneyAccumulation3": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "AchMultiplayer": {
+   "confidence": 0.95,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "AchNeolithicLost": {
+   "confidence": 0.7,
+   "labels": [
+    "missable"
+   ]
+  },
+  "AchNeolithicPacifist": {
+   "confidence": 0.7,
+   "labels": [
+    "missable"
+   ]
+  },
+  "AchNoCivicsShakedown": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "AchNoDefeat": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "AchNuclearWeapons1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "AchNuclearWeapons2": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "AchNuclearWeapons3": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "AchNukeCapital": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "AchNukeFormerAlly": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "AchNukeThreeEmpires": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "AchOnlyReligion": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "AchProductionFood1": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "AchProductionFood2": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "AchProductionIndustry1": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "AchProductionIndustry2": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "AchProductionMoney1": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "AchProductionMoney2": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "AchProductionScience1": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "AchProductionScience2": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "AchQuickWarVictory": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "AchReforestation": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "AchRefusedAllDemands": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "AchRentArmies1": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "AchRentArmies2": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "AchRentArmies3": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "AchSevenArtificialWonders": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "AchSixDifferentAffinities": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "AchStateReligionChanged": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "AchSurrenderVictory": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "AchTradeAllPlayers": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "AchTradeAllResources": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "AchTurnsPlayed1": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "AchTurnsPlayed2": {
+   "confidence": 0.95,
+   "labels": [
+    "grind"
+   ]
+  },
+  "AchUnitKillCount1": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "AchUnitKillCount2": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "AchVassalizedAll": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "AchVictoryEndless1": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "AchVictoryEndless2": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "AchVictoryHalfCombatStrength": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "AchVictoryNoMilitaryUnit": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "AchVictoryOneCity": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "AchVictorySameCulture1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "AchVictorySameCulture2": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "AchVictoryStability": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "AchVictoryTerritories": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "AchWarOnLiege": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "AchWarVictoryNoLoss": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "AchWinWithoutDeclareWar": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  }
+ },
+ "appid": 1124300,
+ "finish": [],
+ "has_story": false,
+ "labelled": 1797986577,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}
