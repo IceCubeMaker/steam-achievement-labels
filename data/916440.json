@@ -1,0 +1,702 @@
+{
+ "achievements": {
+  "1": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "10": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "100": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "101": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "102": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "103": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "104": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "105": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "11": {
+   "confidence": 0.8,
+   "labels": [
+    "finish",
+    "ending",
+    "difficulty"
+   ]
+  },
+  "110": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "111": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "112": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "113": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "114": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "115": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "12": {
+   "confidence": 0.8,
+   "labels": [
+    "finish",
+    "ending",
+    "difficulty"
+   ]
+  },
+  "120": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "121": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "122": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "123": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "124": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "125": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "13": {
+   "confidence": 0.8,
+   "labels": [
+    "finish",
+    "ending",
+    "difficulty"
+   ]
+  },
+  "130": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "131": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "132": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "133": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "134": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "14": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "140": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "141": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "142": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "143": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "144": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "145": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "16": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "161": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "162": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "163": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "164": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "165": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "166": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "17": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "171": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "172": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "173": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "174": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "175": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "176": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "18": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "181": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "182": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "183": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "184": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "185": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "186": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "191": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "192": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "193": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "194": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "195": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "196": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "197": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "198": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "199": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "2": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "20": {
+   "confidence": 0.7,
+   "labels": [
+    "story",
+    "missable"
+   ]
+  },
+  "200": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "201": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "202": {
+   "confidence": 0.8,
+   "labels": [
+    "grind",
+    "other"
+   ]
+  },
+  "203": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "204": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "205": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "206": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "207": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "209": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "210": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "211": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "212": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "213": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "214": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "215": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "22": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "28": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "3": {
+   "confidence": 0.8,
+   "labels": [
+    "story",
+    "missable"
+   ]
+  },
+  "33": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "35": {
+   "confidence": 0.8,
+   "labels": [
+    "other",
+    "grind"
+   ]
+  },
+  "39": {
+   "confidence": 0.8,
+   "labels": [
+    "other",
+    "grind"
+   ]
+  },
+  "4": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "41": {
+   "confidence": 0.7,
+   "labels": [
+    "other",
+    "difficulty"
+   ]
+  },
+  "48": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "5": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "50": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "51": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "6": {
+   "confidence": 0.8,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "63": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "7": {
+   "confidence": 0.8,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "72": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "76": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "77": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "78": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "79": {
+   "confidence": 0.7,
+   "labels": [
+    "other",
+    "multiplayer"
+   ]
+  },
+  "8": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "83": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "86": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "87": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "88": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "89": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "9": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "90": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "91": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "92": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  }
+ },
+ "appid": 916440,
+ "finish": [
+  "11",
+  "12",
+  "13"
+ ],
+ "has_story": true,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

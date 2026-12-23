@@ -1,0 +1,405 @@
+{
+ "achievements": {
+  "grp.100percent": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "grp.50percent": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist",
+    "grind"
+   ]
+  },
+  "grp.75percent": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist",
+    "grind"
+   ]
+  },
+  "grp.anypercent": {
+   "confidence": 0.9,
+   "labels": [
+    "finish",
+    "story"
+   ]
+  },
+  "grp.arcadeFTUX.onboarding_completed": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "grp.challenges.cars": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "grp.challenges.desert1": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "grp.challenges.desert2": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "grp.challenges.easy2d": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "grp.challenges.explosive": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "grp.challenges.fpg": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "grp.challenges.gravity": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "grp.challenges.gravity2": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "grp.challenges.island": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "grp.challenges.jungle": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "grp.challenges.kitchen": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "grp.challenges.lebowski": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "grp.challenges.lebowski2": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "grp.challenges.livingroom": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "grp.challenges.music": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "grp.challenges.olympics": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "grp.challenges.onehundred": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "grp.challenges.onethousand": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "grp.challenges.platformers": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "grp.challenges.portal": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "grp.challenges.secretsaw": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "grp.challenges.soccer": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "grp.challenges.soccer2": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "grp.challenges.space": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "grp.challenges.stealth": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "grp.challenges.superputt": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "grp.challenges.tenthousand": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "grp.computer00": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "grp.computer01": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "grp.computer03": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "grp.computer04": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "grp.computer05": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "grp.computer06": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "grp.computer07": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "grp.computer08": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "grp.computer09": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "grp.daily_completed": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "grp.daily_completed18": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "grp.daily_completed9": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "grp.daily_friday": {
+   "confidence": 0.7,
+   "labels": [
+    "grind",
+    "missable"
+   ]
+  },
+  "grp.daily_monday": {
+   "confidence": 0.7,
+   "labels": [
+    "grind",
+    "missable"
+   ]
+  },
+  "grp.daily_saturday": {
+   "confidence": 0.7,
+   "labels": [
+    "grind",
+    "missable"
+   ]
+  },
+  "grp.daily_sunday": {
+   "confidence": 0.7,
+   "labels": [
+    "grind",
+    "missable"
+   ]
+  },
+  "grp.daily_thursday": {
+   "confidence": 0.7,
+   "labels": [
+    "grind",
+    "missable"
+   ]
+  },
+  "grp.daily_tuesday": {
+   "confidence": 0.7,
+   "labels": [
+    "grind",
+    "missable"
+   ]
+  },
+  "grp.daily_wedensday": {
+   "confidence": 0.7,
+   "labels": [
+    "grind",
+    "missable"
+   ]
+  },
+  "grp.finalboss": {
+   "confidence": 0.7,
+   "labels": [
+    "finish",
+    "story"
+   ]
+  },
+  "grp.firsthole": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "grp.fivehours": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "grp.itsalive_completed": {
+   "confidence": 0.7,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "grp.itsalive_treespopped": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible",
+    "missable"
+   ]
+  },
+  "grp.ol_100percent": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "grp.ol_completed": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "grp.ol_frog": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "grp.s21": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "grp.snowtime": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "grp.tenhours": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "grp.thanksgiving": {
+   "confidence": 0.6,
+   "labels": [
+    "missable"
+   ]
+  }
+ },
+ "appid": 785790,
+ "finish": [
+  "grp.finalboss",
+  "grp.anypercent"
+ ],
+ "has_story": true,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

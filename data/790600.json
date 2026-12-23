@@ -1,0 +1,130 @@
+{
+ "achievements": {
+  "CompleteIroncladBesiege": {
+   "confidence": 0.9,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "CompleteShadowfenCounter": {
+   "confidence": 0.9,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "CompleteSwarm": {
+   "confidence": 0.9,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "CompleteTutorial": {
+   "confidence": 0.8,
+   "labels": [
+    "other",
+    "story"
+   ]
+  },
+  "CompleteWinterPreserve": {
+   "confidence": 0.9,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "ReachRank1": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "difficulty"
+   ]
+  },
+  "ReachRank10": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "ReachRank15": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "ReachRank20": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "ReachRank25": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "ReachRank29": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "ReachRank5": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "grind",
+    "difficulty"
+   ]
+  },
+  "Win10000RankedGame": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "Win1000RankedGame": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "Win100RankedGame": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "Win10RankedGame": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "Win1RankedGame": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer"
+   ]
+  }
+ },
+ "appid": 790600,
+ "finish": [],
+ "has_story": true,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

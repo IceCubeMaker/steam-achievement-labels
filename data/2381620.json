@@ -1,0 +1,121 @@
+{
+ "achievements": {
+  "AtgSes100RevolutionsAchievement": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "AtgSes100kRevolutionsAchievement": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "AtgSes100mlWaterBoiledAchievement": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "AtgSes10kRevolutionsAchievement": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "AtgSes10lWaterBoiledAchievement": {
+   "confidence": 0.7,
+   "labels": [
+    "grind",
+    "completionist"
+   ]
+  },
+  "AtgSes1kRevolutionsAchievement": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "AtgSes1lWaterBoiledAchievement": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "AtgSes1mRevolutionsAchievement": {
+   "confidence": 0.8,
+   "labels": [
+    "grind",
+    "completionist"
+   ]
+  },
+  "AtgSes25mlWaterBoiledAchievement": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "AtgSesAnnoyAtgAchievement": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "AtgSesApologizeToAtgAchievement": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "AtgSesClickAllLinksAchievement": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "AtgSesFindHiddenMessage": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "AtgSesHighVacuumAchievement": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "AtgSesMediumVacuumAchievement": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "AtgSesReach3500Rpm": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "AtgSesReach650Rpm": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "AtgSesUseWhistleAchievement": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  }
+ },
+ "appid": 2381620,
+ "finish": [],
+ "has_story": false,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

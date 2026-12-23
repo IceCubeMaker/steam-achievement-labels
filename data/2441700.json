@@ -1,0 +1,138 @@
+{
+ "achievements": {
+  "bash-enemies": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "burn-contacts": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "cash": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "die": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "dozer-blastwaves": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "environment-kills": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "headshot-biting-alpha": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "help-bot-fly": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "hit-airborne-bot-with-another": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "jack-arm-rip": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "kill-armored-bots": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "kill-jacks": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "kill-ussams": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "kill-with-thumper": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "land-airborne-punches": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "land-punches": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "participate-in-fights": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "threesam": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "win-fights-without-damage": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "win-pricella-without-damage": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty",
+    "chapter"
+   ]
+  },
+  "win-wardens": {
+   "confidence": 0.6,
+   "labels": [
+    "chapter"
+   ]
+  }
+ },
+ "appid": 2441700,
+ "finish": [],
+ "has_story": false,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

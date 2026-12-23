@@ -1,0 +1,83 @@
+{
+ "achievements": {
+  "ACHIEVEMENT_A_NEW_HOME": {
+   "confidence": 0.9,
+   "labels": [
+    "finish",
+    "story"
+   ]
+  },
+  "ACHIEVEMENT_BATH_IN_BLOOD": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACHIEVEMENT_COLD_STEEL": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACHIEVEMENT_FOLK_HERO": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty",
+    "completionist",
+    "missable"
+   ]
+  },
+  "ACHIEVEMENT_NIGHTWATCH": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACHIEVEMENT_NORSEBANE": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACHIEVEMENT_PROTECTOR_OF_THE_REALM": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ACHIEVEMENT_READY_FOR_ANYTHING": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "ACHIEVEMENT_READY_FOR_BATTLE": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACHIEVEMENT_SPLIT_THE_PARTY": {
+   "confidence": 0.8,
+   "labels": [
+    "other",
+    "difficulty"
+   ]
+  },
+  "ACHIEVEMENT_TURN_BACK_THE_TIDE": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  }
+ },
+ "appid": 688420,
+ "finish": [
+  "ACHIEVEMENT_A_NEW_HOME"
+ ],
+ "has_story": true,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

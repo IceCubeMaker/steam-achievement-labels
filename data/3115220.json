@@ -1,0 +1,242 @@
+{
+ "achievements": {
+  "TTC_ARoyalSuiteTime": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "TTC_AnimalPettingSimulator": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "TTC_ArtisticVision": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "TTC_Barbaric": {
+   "confidence": 0.6,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "TTC_DIYGovernment": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "TTC_Expansion": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "TTC_ExpertDecorator": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "TTC_FarFromHome": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "TTC_Farmtastic": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "TTC_Fashion": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "TTC_FreshFromTheFarm": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "TTC_GrowingPopulation": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "TTC_HelpingHand": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "TTC_HomeSweetHome": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "TTC_Homeless": {
+   "confidence": 0.5,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "TTC_HouseWhere": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "TTC_ICanDoAnything": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "TTC_ICropIt": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "TTC_IMSoEntertained": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "TTC_Infinimoney": {
+   "confidence": 0.6,
+   "labels": [
+    "grind"
+   ]
+  },
+  "TTC_ItsBeautiful": {
+   "confidence": 0.6,
+   "labels": [
+    "grind"
+   ]
+  },
+  "TTC_Monumental": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "TTC_NewFamilyMember": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "TTC_NoLimitsToYourGreed": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "TTC_NoMoreHunger": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "TTC_PeoplePleaser": {
+   "confidence": 0.6,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "TTC_PublicService": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "TTC_RichesToRags": {
+   "confidence": 0.5,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "TTC_RockBottom": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "TTC_Spoiled": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "TTC_ThatsALotOfPeople": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "TTC_TheGreatishWall": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "TTC_TooMuchChoice": {
+   "confidence": 0.6,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "TTC_TopOfTheWorld": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "TTC_TransportEfficiency": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "TTC_TrueCityMaster": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "TTC_Utopia": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "TTC_Zoology": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  }
+ },
+ "appid": 3115220,
+ "finish": [],
+ "has_story": false,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

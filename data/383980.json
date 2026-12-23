@@ -1,0 +1,240 @@
+{
+ "achievements": {
+  "Abyss_Wave_Easy": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Abyss_Wave_Hard": {
+   "confidence": 0.8,
+   "labels": [
+    "grind",
+    "difficulty"
+   ]
+  },
+  "Aether_Coins": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Boss_Zetter": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "Gameplay_Absa": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "Gameplay_Clairen": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "Gameplay_Elliana": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "Gameplay_Etalus": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "Gameplay_Forsburn": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "Gameplay_Hodan": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "Gameplay_Kragg": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "Gameplay_Maypul": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "Gameplay_Mollo": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "Gameplay_Olympia": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "Gameplay_Orcane": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "Gameplay_Ori": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "Gameplay_Pomme": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "Gameplay_Ranno": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "Gameplay_Shovel_Knight": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "Gameplay_Sylvanos": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "Gameplay_Wrastor": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "Gameplay_Zetterburn": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "Level_10_Abyss": {
+   "confidence": 0.8,
+   "labels": [
+    "grind",
+    "completionist"
+   ]
+  },
+  "Num_Matches": {
+   "confidence": 0.95,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Practice_Mode": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "Story_Boss": {
+   "confidence": 0.8,
+   "labels": [
+    "finish",
+    "story",
+    "ending"
+   ]
+  },
+  "Story_Forsburn": {
+   "confidence": 0.95,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "Story_Kragg": {
+   "confidence": 0.95,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "Story_Maypul": {
+   "confidence": 0.95,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "Story_Modes_Fast": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty",
+    "story"
+   ]
+  },
+  "Story_Orcane": {
+   "confidence": 0.95,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "Story_Wrastor": {
+   "confidence": 0.95,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "Story_Zetterburn": {
+   "confidence": 0.95,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "Tutorial_All": {
+   "confidence": 0.85,
+   "labels": [
+    "other"
+   ]
+  },
+  "Tutorial_Beginner": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Workshop": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  }
+ },
+ "appid": 383980,
+ "finish": [
+  "Story_Boss"
+ ],
+ "has_story": true,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

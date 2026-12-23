@@ -1,0 +1,439 @@
+{
+ "achievements": {
+  "Ach_Archive_A_1": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Ach_Archive_A_2": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Ach_Archive_A_3": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "Ach_Archive_B_1": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Ach_Archive_B_2": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Ach_Archive_B_3": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Ach_Custom_1": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Ach_Custom_2": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Ach_Custom_3": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Ach_Detritus_A_1": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Ach_Detritus_A_2": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "Ach_Detritus_A_3": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Ach_Detritus_B_1": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Ach_Detritus_B_2": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "Ach_Detritus_B_3": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Ach_Global_Challenge_Mods": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "Ach_Global_Challenge_New": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "Ach_Global_Challenge_Perfect": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "Ach_Global_Challenge_Pods": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "Ach_Global_Challenge_Power": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "Ach_Global_Island_Building": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "Ach_Global_Island_Mechs": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "Ach_Global_Island_Perfect": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "difficulty"
+   ]
+  },
+  "Ach_Global_Island_Power": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Ach_Global_Island_Rep": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Ach_Global_Meta_Block": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Ach_Global_Meta_Perfect": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible",
+    "grind"
+   ]
+  },
+  "Ach_Global_Meta_Reputation": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Ach_Global_Meta_Rescue": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Ach_Global_Meta_Unlock": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Ach_Global_Pilot_Face": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "Ach_Global_Pilot_Final": {
+   "confidence": 0.7,
+   "labels": [
+    "grind",
+    "missable"
+   ]
+  },
+  "Ach_Global_Pilot_Max": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Ach_Global_Pilot_Three": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Ach_Global_Pilot_Unlocked": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "Ach_Global_Victory_Any": {
+   "confidence": 0.9,
+   "labels": [
+    "finish",
+    "story"
+   ]
+  },
+  "Ach_Global_Victory_Complete": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist",
+    "difficulty"
+   ]
+  },
+  "Ach_Global_Victory_Four": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty",
+    "completionist"
+   ]
+  },
+  "Ach_Global_Victory_Hard": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "Ach_Global_Victory_Islands": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "Ach_Pinnacle_A_1": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Ach_Pinnacle_A_2": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Ach_Pinnacle_A_3": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Ach_Pinnacle_B_1": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Ach_Pinnacle_B_2": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Ach_Pinnacle_B_3": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "Ach_Random_1": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Ach_Random_2": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "Ach_Random_3": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Ach_Rust_A_1": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Ach_Rust_A_2": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Ach_Rust_A_3": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "Ach_Rust_B_1": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Ach_Rust_B_2": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Ach_Rust_B_3": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Ach_Squad_Bomber_1": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Ach_Squad_Bomber_2": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Ach_Squad_Bomber_3": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Ach_Squad_Cataclysm_1": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Ach_Squad_Cataclysm_2": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Ach_Squad_Cataclysm_3": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Ach_Squad_Heat_1": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Ach_Squad_Heat_2": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Ach_Squad_Heat_3": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Ach_Squad_Mist_1": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Ach_Squad_Mist_2": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Ach_Squad_Mist_3": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Ach_Squad_Spiders_1": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Ach_Squad_Spiders_2": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Ach_Squad_Spiders_3": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  }
+ },
+ "appid": 590380,
+ "finish": [
+  "Ach_Global_Victory_Any"
+ ],
+ "has_story": true,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

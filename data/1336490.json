@@ -1,0 +1,491 @@
+{
+ "achievements": {
+  "AleChain": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "AllFood": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "AllNeeds": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "AllServices": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "BeaverUtopia": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "BlackMarket": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "BlackMarketDebt": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "CraftCornerstones": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ExileVillagers": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ExileVillagersOneGame": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "FindHomesteadAndFoundry": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "HappyPoro": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "HarpyUtopia": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "HumanUtopia": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "ItsWednesday": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "LizardUtopia": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "ManyEvents": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "MetalChain": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SendExpeditions": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "SendExpeditionsInOneGame": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "UpgradeFrogHouses": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Win5Years": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "WinFirstGame": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "WinHard": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "WinImpossible": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "WinNearAbandoned": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "WinNearArmory": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "WinNearBandit": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "WinNearBarren": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "WinNearBattleground": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "WinNearCrystals": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "WinNearDangerous": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "WinNearDominion": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "WinNearDrylands": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "WinNearFertile": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "WinNearFishmen": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "WinNearForbidden": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "WinNearFrosts": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "WinNearGreed": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "WinNearHaunted": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "WinNearLevitating": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "WinNearLibrary": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "WinNearMines": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "WinNearMonastery": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "WinNearOutpost": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "WinNearPetrified": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "WinNearPresence": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "WinNearRiverlands": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "WinNearRuins": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "WinNearStatue": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "WinNearStorms": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "WinNearTemple": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "WinNearTorrent": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "WinNearUntamedWilds": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "WinNearWatchtower": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "WinOnCave": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "WinOnCoastal": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "WinOnCoral": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "WinOnCursed": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "WinOnMarshlands": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "WinOnMoorlands": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "WinOnPoro": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "WinOnWasteland": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "WinPrestige10": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "WinPrestige20": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "WinVeryHard": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "WinWIthCaches": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "WinWithBats": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "WinWithBlight": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "WinWithEvents": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "WinWithFertileField": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "WinWithFoxes": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "WinWithFrogs": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "WinWithResolve": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "WinWithRuins": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "WinWithTimedOrders": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "WinWithTradeRoutes": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "WinWithoutDeath": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "WinWithoutOrders": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Year1Dangerous": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  }
+ },
+ "appid": 1336490,
+ "finish": [],
+ "has_story": false,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

@@ -1,0 +1,1028 @@
+{
+ "achievements": {
+  "0x0E60000000000002": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E60000000000156": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "0x0E60000000000157": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "0x0E60000000000158": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "0x0E60000000000159": {
+   "confidence": 0.8,
+   "labels": [
+    "grind",
+    "completionist"
+   ]
+  },
+  "0x0E6000000000015B": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E6000000000015D": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "0x0E6000000000015E": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E6000000000015F": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "0x0E60000000000160": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "0x0E60000000000161": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "0x0E60000000000162": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "0x0E60000000000163": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E60000000000164": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E60000000000165": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E60000000000166": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E60000000000167": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E60000000000168": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E60000000000169": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E6000000000016A": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E6000000000016B": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E6000000000016C": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E6000000000016D": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E6000000000016E": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E6000000000016F": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E60000000000170": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E60000000000171": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E60000000000172": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E60000000000173": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E60000000000174": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E60000000000175": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E60000000000177": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E60000000000178": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E60000000000179": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E6000000000017A": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E6000000000017B": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E6000000000017C": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E6000000000017D": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E6000000000017E": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E6000000000017F": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E60000000000180": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E60000000000181": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E60000000000182": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E60000000000183": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E60000000000184": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E60000000000185": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E60000000000186": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E60000000000187": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E60000000000188": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E60000000000189": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E6000000000018A": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E6000000000018B": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E6000000000018C": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E6000000000018D": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E6000000000018E": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E6000000000018F": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E60000000000190": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E60000000000191": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "0x0E60000000000192": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E60000000000195": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E60000000000196": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E60000000000197": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "difficulty"
+   ]
+  },
+  "0x0E60000000000198": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "difficulty"
+   ]
+  },
+  "0x0E60000000000199": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "0x0E6000000000019C": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "difficulty"
+   ]
+  },
+  "0x0E600000000001A9": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "0x0E600000000001AA": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E600000000001AB": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter",
+    "difficulty"
+   ]
+  },
+  "0x0E600000000001AC": {
+   "confidence": 0.7,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E600000000001AD": {
+   "confidence": 0.7,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E600000000001AE": {
+   "confidence": 0.7,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E600000000001AF": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E600000000001B0": {
+   "confidence": 0.7,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E600000000001B1": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E600000000001B2": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E600000000001B3": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "difficulty"
+   ]
+  },
+  "0x0E600000000001B4": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "difficulty"
+   ]
+  },
+  "0x0E600000000001B5": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "difficulty"
+   ]
+  },
+  "0x0E600000000001B6": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "difficulty"
+   ]
+  },
+  "0x0E600000000001B7": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "0x0E600000000001B8": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter",
+    "completionist"
+   ]
+  },
+  "0x0E600000000001BB": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E600000000001BC": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E600000000001BD": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "0x0E600000000001BE": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "0x0E600000000001BF": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "0x0E600000000001C2": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "difficulty"
+   ]
+  },
+  "0x0E600000000001C3": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "0x0E600000000001C4": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter",
+    "difficulty"
+   ]
+  },
+  "0x0E600000000001C5": {
+   "confidence": 0.7,
+   "labels": [
+    "grind",
+    "difficulty"
+   ]
+  },
+  "0x0E600000000001C6": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E600000000001C7": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "difficulty"
+   ]
+  },
+  "0x0E600000000001C8": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "0x0E600000000001C9": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "0x0E600000000001CB": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E600000000001CC": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E600000000001CD": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter",
+    "completionist"
+   ]
+  },
+  "0x0E600000000001CE": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter",
+    "completionist"
+   ]
+  },
+  "0x0E600000000001CF": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "difficulty"
+   ]
+  },
+  "0x0E600000000001D0": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "difficulty"
+   ]
+  },
+  "0x0E600000000001D1": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "difficulty"
+   ]
+  },
+  "0x0E600000000001D2": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "difficulty"
+   ]
+  },
+  "0x0E600000000001D5": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E600000000001D6": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E600000000001D8": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "0x0E600000000001D9": {
+   "confidence": 0.7,
+   "labels": [
+    "grind",
+    "difficulty"
+   ]
+  },
+  "0x0E600000000001DA": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "0x0E600000000001DB": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E600000000001DC": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E600000000001DD": {
+   "confidence": 0.7,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E600000000001DE": {
+   "confidence": 0.7,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E600000000001DF": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "0x0E600000000001E0": {
+   "confidence": 0.7,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E600000000001E1": {
+   "confidence": 0.7,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E600000000001E2": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "0x0E600000000001E3": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "difficulty"
+   ]
+  },
+  "0x0E600000000001E4": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "difficulty"
+   ]
+  },
+  "0x0E600000000001E5": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "difficulty"
+   ]
+  },
+  "0x0E600000000001E6": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter",
+    "completionist"
+   ]
+  },
+  "0x0E600000000001E7": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "difficulty"
+   ]
+  },
+  "0x0E600000000001E8": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "difficulty"
+   ]
+  },
+  "0x0E600000000001E9": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "difficulty"
+   ]
+  },
+  "0x0E600000000001EA": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E600000000001EB": {
+   "confidence": 0.7,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E600000000001F1": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E600000000001F2": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E600000000001F3": {
+   "confidence": 0.7,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E600000000001F5": {
+   "confidence": 0.7,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E600000000001F6": {
+   "confidence": 0.7,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E600000000001F7": {
+   "confidence": 0.7,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E600000000001FA": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "0x0E600000000001FB": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "0x0E600000000001FC": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "0x0E600000000001FD": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "0x0E600000000001FE": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "0x0E600000000001FF": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "0x0E60000000000200": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E60000000000201": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E60000000000203": {
+   "confidence": 0.7,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E60000000000204": {
+   "confidence": 0.7,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E60000000000205": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "0x0E60000000000206": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "0x0E60000000000207": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "0x0E60000000000208": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "0x0E60000000000209": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "0x0E6000000000020A": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "0x0E60000000000211": {
+   "confidence": 0.7,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E60000000000213": {
+   "confidence": 0.7,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E60000000000214": {
+   "confidence": 0.7,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E60000000000216": {
+   "confidence": 0.7,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E60000000000217": {
+   "confidence": 0.7,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E60000000000218": {
+   "confidence": 0.7,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E60000000000219": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "0x0E6000000000021A": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "0x0E6000000000021B": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "0x0E6000000000021C": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E6000000000021D": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E60000000000220": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E60000000000226": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E60000000000227": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E60000000000232": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E60000000000233": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E60000000000235": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "0x0E60000000000236": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  }
+ },
+ "appid": 2357570,
+ "finish": [],
+ "has_story": false,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

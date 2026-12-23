@@ -1,0 +1,110 @@
+{
+ "achievements": {
+  "10k_cash": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "camp_tier_2": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "camp_tier_3": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "camp_tier_4": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "catch_100_fish": {
+   "confidence": 0.9,
+   "labels": [
+    "grind",
+    "collectible"
+   ]
+  },
+  "catch_single_fish": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "journal_alpha": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible",
+    "completionist"
+   ]
+  },
+  "journal_glistening": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "journal_normal": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "journal_opulent": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "journal_radiant": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "journal_shining": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "rank_25": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "rank_5": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "rank_50": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "spectral_rod": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible",
+    "missable"
+   ]
+  }
+ },
+ "appid": 3146520,
+ "finish": [],
+ "has_story": false,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

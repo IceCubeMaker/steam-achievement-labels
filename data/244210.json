@@ -1,0 +1,4266 @@
+{
+ "achievements": {
+  "AC_CLEANDRIVE": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "AC_COMBO_10": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "AC_COMBO_25": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "AC_COMBO_50": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "AC_CRASH": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "AC_DISTANCE_100": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "AC_DISTANCE_250": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "AC_DISTANCE_50": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "AC_HOTLAPPER": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "AC_NOASSISTS_PRACTICE": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "AC_ONEHUNDRED": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "AC_PRACTICE_10": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "AC_THREEHUNDRED": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "AC_TIMEATTACK_10": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "AC_TIMEATTACK_3": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "AC_TIMEATTACK_5": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "AC_TWOHUNDRED": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "DRIFT_LEVEL_10": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "DRIFT_LEVEL_100": {
+   "confidence": 0.8,
+   "labels": [
+    "grind",
+    "completionist"
+   ]
+  },
+  "DRIFT_LEVEL_25": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "DRIFT_LEVEL_50": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "SPECIAL_EVENT_102_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_102_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_102_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_102_3": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_103_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_103_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_103_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_103_3": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_104_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_104_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_104_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_105_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_105_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_105_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_105_3": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_106_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_106_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_106_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_107_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_107_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_107_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_107_3": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_108_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_108_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_108_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_108_3": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_109_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_109_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_109_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_109_3": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_10_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_10_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_10_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_110_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_110_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_110_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_111_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_111_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_111_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_112_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_112_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_112_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_112_3": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_113_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_113_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_113_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_114_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_114_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_114_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_115_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_115_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_115_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_116_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_116_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_116_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_116_3": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_117_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_117_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_117_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_117_3": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_118_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_118_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_118_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_118_3": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_119_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_119_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_119_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_11_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_11_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_11_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_120_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_120_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_120_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_121_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_121_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_121_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_122_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_122_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_122_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_122_3": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_123_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_123_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_123_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_123_3": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_124_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_124_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_124_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_124_3": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_125_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_125_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_125_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_126_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_126_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_126_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_127_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_127_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_127_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_128_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_128_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_128_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_129_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_129_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_129_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_12_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_12_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_12_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_130_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_130_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_130_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_131_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_131_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_131_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_131_3": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_132_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_132_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_132_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_133_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_133_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_133_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_134_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_134_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_134_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_134_3": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_135_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_135_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_135_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_136_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_136_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_136_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_137_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_137_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_137_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_138_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_138_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_138_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_138_3": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_139_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_139_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_139_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_13_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_13_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_13_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_140_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_140_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_140_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_141_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_141_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_141_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_141_3": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_142_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_142_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_142_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_143_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_143_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_143_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_144_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_144_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_144_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_145_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_145_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_145_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_146_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_146_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_146_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_147_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_147_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_147_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_147_3": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_148_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_148_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_148_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_149_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_149_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_149_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_14_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_14_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_14_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_150_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_150_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_150_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_150_3": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_151_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_151_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_151_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_152_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_152_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_152_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_153_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_153_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_153_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_153_3": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_154_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_154_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_154_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_154_3": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_155_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_155_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_155_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_156_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_156_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_156_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_157_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_157_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_157_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_158_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_158_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_158_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_159_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_159_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_159_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_15_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_15_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_15_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_160_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_160_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_160_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_160_3": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_161_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_161_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_161_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_162_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_162_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_162_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_163_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_163_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_163_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_163_3": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_164_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_164_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_164_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_165_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_165_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_165_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_165_3": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_166_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_166_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_166_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_167_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_167_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_167_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_167_3": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_168_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_168_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_168_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_168_3": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_169_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_169_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_169_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_16_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_16_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_16_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_170_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_170_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_170_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_171_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_171_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_171_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_171_3": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_172_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_172_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_172_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_173_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_173_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_173_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_173_3": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_174_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_174_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_174_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_174_3": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_175_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_175_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_175_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_176_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_176_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_176_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_177_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_177_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_177_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_177_3": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_178_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_178_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_178_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_179_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_179_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_179_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_17_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_17_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_17_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_180_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_180_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_180_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_180_3": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_181_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_181_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_181_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_182_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_182_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_182_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_183_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_183_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_183_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_184_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_184_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_184_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_184_3": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_185_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_185_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_185_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_186_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_186_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_186_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_186_3": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_187_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_187_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_187_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_187_3": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_188_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_188_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_188_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_189_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_189_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_189_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_18_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_18_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_18_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_190_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_190_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_190_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_191_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_191_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_191_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_192_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_192_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_192_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_193_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_193_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_193_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_194_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_194_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_194_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_195_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_195_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_195_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_196_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_196_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_196_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_196_3": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_197_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_197_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_197_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_197_3": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_19_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_19_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_19_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_1_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_1_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_1_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_20_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_20_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_20_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_21_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_21_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_21_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_22_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_22_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_22_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_23_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_23_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_23_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_24_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_24_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_24_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_24_3": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_25_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_25_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_25_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_25_3": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_26_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_26_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_26_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_26_3": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_27_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_27_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_27_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_27_3": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_28_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_28_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_28_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_29_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_29_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_29_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_2_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_2_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_2_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_30_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_30_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_30_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_31_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_31_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_31_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_32_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_32_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_32_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_33_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_33_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_33_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_34_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_34_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_34_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_351_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_351_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_351_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_352_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_352_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_352_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_352_3": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_353_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_353_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_353_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_354_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_354_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_354_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_354_3": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_355_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_355_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_355_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_356_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_356_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_356_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_357_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_357_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_357_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_358_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_358_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_358_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_359_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_359_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_359_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_35_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_35_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_35_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_360_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_360_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_360_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_360_3": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_361_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_361_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_361_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_362_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_362_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_362_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_362_3": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_36_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_36_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_36_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_37_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_37_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_37_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_37_3": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_38_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_38_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_38_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_38_3": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_39_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_39_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_39_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_39_3": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_3_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_3_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_3_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_40_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_40_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_40_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_41_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_41_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_41_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_42_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_42_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_42_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_42_3": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_43_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_43_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_43_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_43_3": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_44_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_44_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_44_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_44_3": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_45_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_45_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_45_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_46_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_46_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_46_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_46_3": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_47_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_47_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_47_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_47_3": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_48_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_48_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_48_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_49_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_49_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_49_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_4_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_4_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_4_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_50_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_50_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_50_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_51_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_51_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_51_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_51_3": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_52_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_52_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_52_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_53_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_53_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_53_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_54_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_54_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_54_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_54_3": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_55_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_55_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_55_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_56_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_56_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_56_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_57_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_57_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_57_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_57_3": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_58_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_58_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_58_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_58_3": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_59_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_59_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_59_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_59_3": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_5_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_5_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_5_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_60_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_60_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_60_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_61_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_61_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_61_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_62_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_62_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_62_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_62_3": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_63_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_63_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_63_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_64_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_64_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_64_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_65_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_65_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_65_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_66_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_66_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_66_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_67_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_67_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_67_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_68_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_68_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_68_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_68_3": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_69_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_69_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_69_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_6_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_6_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_6_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_70_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_70_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_70_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_71_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_71_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_71_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_72_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_72_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_72_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_72_3": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_73_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_73_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_73_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_74_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_74_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_74_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_74_3": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_75_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_75_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_75_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_76_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_76_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_76_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_76_3": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_77_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_77_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_77_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_78_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_78_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_78_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_79_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_79_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_79_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_79_3": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_7_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_7_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_7_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_80_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_80_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_80_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_81_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_81_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_81_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_82_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_82_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_82_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_82_3": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_83_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_83_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_83_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_84_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_84_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_84_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_84_3": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_85_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_85_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_85_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_86_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_86_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_86_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_86_3": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_87_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_87_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_87_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_88_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_88_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_88_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_88_3": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_89_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_89_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_89_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_8_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_8_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_8_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_90_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_90_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_90_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_90_3": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_91_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_91_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_91_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_92_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_92_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_92_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_92_3": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_93_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_93_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_93_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_94_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_94_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_94_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_94_3": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_95_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_95_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_95_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_95_3": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SPECIAL_EVENT_9_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_9_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SPECIAL_EVENT_9_2": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "bmw_m3_gt2_imola": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "bmw_m3_gt2_imola_pro": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ferrari_458_imola": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ferrari_458_imola_pro": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "lotus_49_m_r": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "lotus_49_m_r_pro": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "tatuusfa1_v_e": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "tatuusfa1_v_e_pro": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  }
+ },
+ "appid": 244210,
+ "finish": [],
+ "has_story": false,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

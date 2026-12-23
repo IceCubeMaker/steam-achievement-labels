@@ -1,0 +1,504 @@
+{
+ "achievements": {
+  "create_admin_bots": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "create_admin_robots": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "create_aqua_farming_bots": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "create_aqua_hauling_bots": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "create_aqua_mining_bots": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "create_aqua_science_bots": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "create_belts_i": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "create_belts_ii": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "create_belts_iii": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "create_building_blocks_i": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "create_building_blocks_ii": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "create_circuit_boards_i": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "create_circuit_boards_ii": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "create_cleaning_bots": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "create_combat_drones": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "create_cpu_i": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "create_cpu_ii": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "create_cpu_iii": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "create_farmer_robots": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "create_heavy_duty_transport_bots": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "create_light_bots": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "create_maintenance_drones": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "create_military_robots": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "create_mining_drones": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "create_mining_robots": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "create_pa_robots": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "create_planter_drones": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "create_research_drones": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "create_robot_part_i": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "create_robot_part_ii": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "create_science_robots": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "create_screen_bots": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "create_snack_bots": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "create_technum_rods_i": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "create_technum_rods_ii": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "create_technum_rods_iii": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "create_transport_bots": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "create_transport_drones": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "create_vacuum_bots": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "create_xf_plates_i": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "create_xf_plates_ii": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "create_xf_plates_iii": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "fixed_lava": {
+   "confidence": 0.8,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "fixed_pet_c3bb": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible",
+    "missable"
+   ]
+  },
+  "lifetime_earn_i": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "lifetime_earn_ii": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "lifetime_earn_iii": {
+   "confidence": 0.9,
+   "labels": [
+    "grind",
+    "completionist"
+   ]
+  },
+  "market_dominance_i": {
+   "confidence": 0.8,
+   "labels": [
+    "grind",
+    "completionist"
+   ]
+  },
+  "market_dominance_ii": {
+   "confidence": 0.8,
+   "labels": [
+    "grind",
+    "completionist"
+   ]
+  },
+  "market_dominance_iii": {
+   "confidence": 0.9,
+   "labels": [
+    "grind",
+    "completionist"
+   ]
+  },
+  "place_assemblers_i": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "place_assemblers_ii": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "place_belts": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "place_crushers": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "place_pipes": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "place_small_smelters": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "place_smelters": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "quests_lava_caves": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "quests_lights": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "quests_radio_tower": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "quests_sector_selling": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "research_assembly_lines": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "research_construction_industry": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "research_drones_bots_robots": {
+   "confidence": 0.8,
+   "labels": [
+    "other",
+    "completionist"
+   ]
+  },
+  "research_emergency_beacon": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "research_mining_efficiency": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "research_pumpjack_efficiency": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "research_sp_ii": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "research_sp_iii": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "research_sp_iv": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "research_sp_v": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "station_antenna": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "station_hull_i": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "station_hull_ii": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "station_hull_iii": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "station_hull_iv": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "station_laser": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "station_reactor": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "station_rnd": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "station_solar_panels": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "station_vault": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  }
+ },
+ "appid": 983870,
+ "finish": [],
+ "has_story": false,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

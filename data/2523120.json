@@ -1,0 +1,247 @@
+{
+ "achievements": {
+  "ACCUSE_TROLL_10_SUCCES": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACCUSE_TROLL_SUCCESS": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACCUSE_WITHOUT_DEFOG": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "ASCEND_TWO_PAWNS": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "ASCENSION_ENDING": {
+   "confidence": 0.85,
+   "labels": [
+    "finish",
+    "ending",
+    "completionist"
+   ]
+  },
+  "BAD_ENDING": {
+   "confidence": 0.9,
+   "labels": [
+    "finish",
+    "ending"
+   ]
+  },
+  "CAPTURE_BY_LANDMINE": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "CAPTURE_KING_WITH_QUEEN": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "CAPTURE_QUEEN_BY_LANDMINE": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "CAPTURE_THREE": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "CAPTURE_TWO": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "COMPLETE_UNDER_10_MIN": {
+   "confidence": 0.8,
+   "labels": [
+    "finish",
+    "difficulty"
+   ]
+  },
+  "COMPLETE_UNDER_15_MIN": {
+   "confidence": 0.8,
+   "labels": [
+    "finish",
+    "difficulty"
+   ]
+  },
+  "CREATE_TWO_CASTLES": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "DROP_MENULOGO": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "DUCK_ENDING": {
+   "confidence": 0.9,
+   "labels": [
+    "finish",
+    "ending"
+   ]
+  },
+  "DUCK_FORCE": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "EAT_TEN_WHITE_PIECES": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "GOOD_ENDING": {
+   "confidence": 0.9,
+   "labels": [
+    "finish",
+    "ending"
+   ]
+  },
+  "HIDE_BEHIND_TROLL": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "LEAVE_MANY_LANDMINES": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "MANY_VALORITE_SCRAPS": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "MISS_THREE_CHEATS": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "PIECE_OUT_OF_TOWN": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "RALLY_QUEEN": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SHOWDOWN_KINGS": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SLIP_THREE_WHITE_PIECES": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "UNLOCKED_10_PAGES": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "UNLOCKED_ALL_PAGES": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "UNLOCK_ALL_ACHIEVEMENTS": {
+   "confidence": 0.95,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "WALK_FAR": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "WALK_WRONG_WAY": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "WIN_BY_OVERKILL": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "WIN_MATCH_BY_JUGGLING": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "WIN_SPEED_CHESS_ONE": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "WIN_SPEED_CHESS_THREE": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "WIN_SPEED_CHESS_TWO": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  }
+ },
+ "appid": 2523120,
+ "finish": [
+  "BAD_ENDING",
+  "GOOD_ENDING",
+  "COMPLETE_UNDER_15_MIN",
+  "COMPLETE_UNDER_10_MIN",
+  "ASCENSION_ENDING",
+  "DUCK_ENDING"
+ ],
+ "has_story": true,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

@@ -1,0 +1,118 @@
+{
+ "achievements": {
+  "ACH_APPRENTICE": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH_ELEMENTAL_00": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible",
+    "missable"
+   ]
+  },
+  "ACH_ELEMENTAL_01": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible",
+    "missable"
+   ]
+  },
+  "ACH_ELEMENTAL_02": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible",
+    "missable"
+   ]
+  },
+  "ACH_ELEMENTAL_03": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible",
+    "missable"
+   ]
+  },
+  "ACH_ELEMENTAL_04": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible",
+    "missable"
+   ]
+  },
+  "ACH_ELEMENTAL_05": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible",
+    "missable"
+   ]
+  },
+  "ACH_ELEMENTAL_06": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible",
+    "missable"
+   ]
+  },
+  "ACH_ELEMENTAL_07": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible",
+    "missable"
+   ]
+  },
+  "ACH_ELEMENTAL_08": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible",
+    "missable"
+   ]
+  },
+  "ACH_ELEMENTAL_09": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible",
+    "missable"
+   ]
+  },
+  "ACH_FIRSTTASK": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_FIRSTTIMER": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_GRANDMASTER": {
+   "confidence": 0.5,
+   "labels": [
+    "grind",
+    "completionist"
+   ]
+  },
+  "ACH_MASTER": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH_OLTAK": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  }
+ },
+ "appid": 3330250,
+ "finish": [],
+ "has_story": false,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

@@ -1,0 +1,609 @@
+{
+ "achievements": {
+  "AllChests": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible",
+    "completionist"
+   ]
+  },
+  "AllGraves": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible",
+    "completionist"
+   ]
+  },
+  "AllHeroes": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible",
+    "completionist"
+   ]
+  },
+  "All_Shells": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible",
+    "completionist"
+   ]
+  },
+  "Armor": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "BallShooter": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "BasementRobbery": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Beam": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "BeatTheBigOne": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "BirdsongCourier": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "BlueKing": {
+   "confidence": 0.8,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "Buckle": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "Burglar1": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Burglar2": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Burglar3": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Burglar4": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Carrotgarden": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "CoinsBack": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "Crash2": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Crash3": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Crash4": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Crash5": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Crashed": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "CrossedWall": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "Deserved": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "DiscoveringtheGlobe": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "DoubleHealth": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "Doublejump": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "FireFlies": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "Firepipe": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "FliesBeam": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "Force_Cube_Catapult": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Forcecube": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "Freed_from_Prison": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "GiantWorkshop": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "GirlMagnet": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "GoldScam": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "GoldScam2": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "GottaJumpHigh": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "GottaRunFast": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "GreenKeycard": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "GreenMoonDoor": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "GunBack": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "Happiness": {
+   "confidence": 0.5,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "HealthDrink": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "Healthbar": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "Healthregen": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "HelpedAStar": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Hillclimb": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "Holy_Sword": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "Horticultural": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Hulk": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Infiltrated": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "InvisibleWall": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "JesusSuperstar": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "Just_once": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "MacGuffin": {
+   "confidence": 0.7,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "Magic": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "Mime": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Momentum": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "MonsterMaker": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "Nine": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "NonNPC": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Obvious": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "Out_of_bed": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "PanicLights": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "Purple_Cube": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Race1": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "Race2": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "Race3": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "Race4": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "Race5": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "RedCoins": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "Red_Keycard": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "RedstonePickaxe": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "Robbed": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "Shady": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Sideburg": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "Smash_Down": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "Speedx2": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "Strong": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "SuperSword": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "SupraNoob": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "Telefrag": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "The_Blues": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "ThroughPipe": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "Thrown": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "ToTheHouse": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Translocator": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "Triplejump": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "True_Holy_Spirit": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "Waldoh": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "WaterBack": {
+   "confidence": 0.8,
+   "labels": [
+    "finish",
+    "ending",
+    "story"
+   ]
+  },
+  "WelcometoOrangeburg": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "WrinkleInSpacetime": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "YellowShot": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "notholyenough": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "topoftheworld": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  }
+ },
+ "appid": 813630,
+ "finish": [
+  "WaterBack"
+ ],
+ "has_story": true,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

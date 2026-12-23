@@ -1,0 +1,472 @@
+{
+ "achievements": {
+  "MULTIPLAYER_CUMUL_KILL_COUNT_10": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "MULTIPLAYER_CUMUL_KILL_COUNT_100": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "MULTIPLAYER_CUMUL_KILL_COUNT_1000": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "MULTIPLAYER_CUMUL_MEDIUM_RANGE_KILL_COUNT_10": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "MULTIPLAYER_CUMUL_MEDIUM_RANGE_KILL_COUNT_100": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "MULTIPLAYER_CUMUL_MEDIUM_RANGE_KILL_COUNT_1000": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "MULTIPLAYER_CUMUL_SHORT_RANGE_KILL_COUNT_10": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "MULTIPLAYER_CUMUL_SHORT_RANGE_KILL_COUNT_100": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "MULTIPLAYER_CUMUL_SHORT_RANGE_KILL_COUNT_1000": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "NEW_ACHIEVEMENT_22_0": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "NEW_ACHIEVEMENT_22_1": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "NEW_ACHIEVEMENT_22_10": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "NEW_ACHIEVEMENT_22_11": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "NEW_ACHIEVEMENT_22_12": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "NEW_ACHIEVEMENT_22_13": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "NEW_ACHIEVEMENT_22_14": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "NEW_ACHIEVEMENT_22_15": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "NEW_ACHIEVEMENT_22_16": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "NEW_ACHIEVEMENT_22_17": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "NEW_ACHIEVEMENT_22_18": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "NEW_ACHIEVEMENT_22_19": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "NEW_ACHIEVEMENT_22_2": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "NEW_ACHIEVEMENT_22_20": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "NEW_ACHIEVEMENT_22_21": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "NEW_ACHIEVEMENT_22_22": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "NEW_ACHIEVEMENT_22_23": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter",
+    "completionist"
+   ]
+  },
+  "NEW_ACHIEVEMENT_22_25": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "NEW_ACHIEVEMENT_22_26": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "NEW_ACHIEVEMENT_22_27": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter",
+    "completionist"
+   ]
+  },
+  "NEW_ACHIEVEMENT_22_28": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "NEW_ACHIEVEMENT_22_29": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "NEW_ACHIEVEMENT_22_3": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "NEW_ACHIEVEMENT_22_30": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter",
+    "completionist"
+   ]
+  },
+  "NEW_ACHIEVEMENT_22_31": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_22_4": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "NEW_ACHIEVEMENT_22_5": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "NEW_ACHIEVEMENT_22_6": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "NEW_ACHIEVEMENT_22_7": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "NEW_ACHIEVEMENT_22_8": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "NEW_ACHIEVEMENT_22_9": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "NEW_ACHIEVEMENT_29_0": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "difficulty"
+   ]
+  },
+  "NEW_ACHIEVEMENT_29_1": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "difficulty"
+   ]
+  },
+  "NEW_ACHIEVEMENT_29_2": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_29_4": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "difficulty"
+   ]
+  },
+  "NEW_ACHIEVEMENT_29_5": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "difficulty"
+   ]
+  },
+  "NEW_ACHIEVEMENT_29_6": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "difficulty"
+   ]
+  },
+  "NEW_ACHIEVEMENT_2_10": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "NEW_ACHIEVEMENT_2_11": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "NEW_ACHIEVEMENT_2_12": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "NEW_ACHIEVEMENT_2_14": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "NEW_ACHIEVEMENT_2_15": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "NEW_ACHIEVEMENT_2_16": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "NEW_ACHIEVEMENT_2_17": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "NEW_ACHIEVEMENT_2_18": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "NEW_ACHIEVEMENT_2_19": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "NEW_ACHIEVEMENT_2_20": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "NEW_ACHIEVEMENT_2_21": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "NEW_ACHIEVEMENT_2_22": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "NEW_ACHIEVEMENT_2_23": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "NEW_ACHIEVEMENT_2_24": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "NEW_ACHIEVEMENT_2_25": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "NEW_ACHIEVEMENT_2_26": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "NEW_ACHIEVEMENT_2_27": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "NEW_ACHIEVEMENT_2_28": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind",
+    "difficulty"
+   ]
+  },
+  "NEW_ACHIEVEMENT_2_29": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "NEW_ACHIEVEMENT_2_30": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "NEW_ACHIEVEMENT_2_31": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "difficulty",
+    "grind"
+   ]
+  }
+ },
+ "appid": 871930,
+ "finish": [],
+ "has_story": false,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

@@ -1,0 +1,217 @@
+{
+ "achievements": {
+  "AlienBossDeafeated": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "AllTreasureFound": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "BuyItems100": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Catapult": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "CloudKingdomVisit": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "Complete1932Minigames": {
+   "confidence": 0.9,
+   "labels": [
+    "grind",
+    "completionist"
+   ]
+  },
+  "CompleteOneCZ": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "CompleteRushSession": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "CompleteUniqueMinigames25": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "CompleteUniqueMinigames5": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "CompleteUniqueMinigames50": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "CompletedEachCZ": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "Customized": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "EarnCarrots5000": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "EarnCarrots75000": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "EjectFromCatShip": {
+   "confidence": 0.6,
+   "labels": [
+    "missable"
+   ]
+  },
+  "HonourableVictory": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "MegaCannon": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "Nadakhan": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "OneHundredGoldenBricks": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "Pacifism": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "PathFlippedPlayer": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "ScorePoster": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "SecretFound": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "SlayMonster": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "StolenFromPlayer": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "ThatsWhatHeWantsYouToDo": {
+   "confidence": 0.7,
+   "labels": [
+    "missable"
+   ]
+  },
+  "ThemeParkMicrogamePerfect": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "TrapActivated": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "TurkeyDinner": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "TwoHundredStuds": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "UnlockMinifigs100": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible",
+    "completionist"
+   ]
+  },
+  "UnlockMinifigs25": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "WinRushSession": {
+   "confidence": 0.7,
+   "labels": [
+    "multiplayer"
+   ]
+  }
+ },
+ "appid": 1969370,
+ "finish": [],
+ "has_story": false,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

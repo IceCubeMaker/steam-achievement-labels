@@ -1,0 +1,284 @@
+{
+ "achievements": {
+  "belt_500_tiles": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "blueprint_100k": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "blueprint_1m": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "complete_lvl_26": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "cut_shape": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "dark_mode": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "destroy_1000": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "irrelevant_shape": {
+   "confidence": 0.9,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "level_100": {
+   "confidence": 0.8,
+   "labels": [
+    "grind",
+    "completionist"
+   ]
+  },
+  "level_50": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "logo_before_18": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "mam": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "map_markers_15": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "no_belt_upgrades_until_bp": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "no_inverse_rotator": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "old_level_17": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "open_wires": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "paint_shape": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "place_5000_wires": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "place_blueprint": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "place_bp_1000": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "play_10h": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "play_1h": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "play_20h": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "produce_logo": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "produce_ms_logo": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "produce_rocket": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "rotate_shape": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "speedrun_bp_120": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "speedrun_bp_30": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "speedrun_bp_60": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "stack_4_layers": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "stack_shape": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "store_100_unique": {
+   "confidence": 0.9,
+   "labels": [
+    "grind",
+    "collectible"
+   ]
+  },
+  "store_shape": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "throughput_bp_25": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "throughput_bp_50": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "throughput_logo_25": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "throughput_logo_50": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "throughput_rocket_10": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "throughput_rocket_20": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "trash_1000": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "unlock_wires": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "upgrades_tier_5": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "upgrades_tier_8": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  }
+ },
+ "appid": 1318690,
+ "finish": [],
+ "has_story": false,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

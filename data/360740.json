@@ -1,0 +1,137 @@
+{
+ "achievements": {
+  "beatAbyss": {
+   "confidence": 0.85,
+   "labels": [
+    "finish",
+    "chapter"
+   ]
+  },
+  "beatAbyssH": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty",
+    "completionist"
+   ]
+  },
+  "beatAquifer": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "beatAquiferH": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "beatCatacombs": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "beatCatacombsH": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "beatCavern": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "beatCavernH": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "beatLimbo": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "beatLimboH": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "combo10": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "combo100": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "combo30": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "levelNoDamage": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "levelNoKill": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "levelNoLand": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "levelNoShot": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "levelNoSideroom": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "save3000gem": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible",
+    "grind"
+   ]
+  },
+  "save5000gem": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible",
+    "grind"
+   ]
+  }
+ },
+ "appid": 360740,
+ "finish": [
+  "beatAbyss"
+ ],
+ "has_story": true,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

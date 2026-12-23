@@ -1,0 +1,240 @@
+{
+ "achievements": {
+  "ACH_BACK_WHERE_I_STARTED": {
+   "confidence": 0.7,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "ACH_BARISTA": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH_BENCH_TALK": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "ACH_CHICKEN_DINNER": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "ACH_CHOOSING_VIOLENCE": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_CROSS_MAP": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ACH_DONT_WANDER_OFF": {
+   "confidence": 0.7,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "ACH_DO_YOU_WANT_TO": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_DRINKING_GAME": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH_DRIVE_BY": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_ERROR_404": {
+   "confidence": 0.6,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "ACH_FALLING_GAME": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH_FASHION_STAR": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACH_FIREBALL": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_FISHERMAN": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACH_FISHING_GAME": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACH_JUST_A_BUMP": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_JUST_THE_TWO_OF_US": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "ACH_MY_SLED_IS_COOLER": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACH_NEW_LOOK": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACH_PREPARE_FOR_TAKEOFF": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_PROFESSIONAL_DRINKER": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH_SHARP_SHOOTER": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ACH_SITTING_GAME": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH_SLEDDING_GAME": {
+   "confidence": 0.8,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "ACH_SLED_MASTER": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH_SNIPER_TRAINING": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ACH_SOARIN_FLYIN": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_SPEED_DEMON": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ACH_STANDING_GAME": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_STYLISH": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACH_TAKING_YOUR_TIME": {
+   "confidence": 0.8,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "ACH_THE_BIG_ONE": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACH_THIS_ONE_SPARKLES": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible",
+    "missable"
+   ]
+  },
+  "ACH_TICKET_MASTER": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_TRAINING_ARC": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACH_WALKING_GAME": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  }
+ },
+ "appid": 3438850,
+ "finish": [],
+ "has_story": false,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

@@ -1,0 +1,305 @@
+{
+ "achievements": {
+  "ACH_AETHER_BANKED": {
+   "confidence": 0.9,
+   "labels": [
+    "grind",
+    "collectible"
+   ]
+  },
+  "ACH_AETHER_RUN": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible",
+    "grind"
+   ]
+  },
+  "ACH_AETHER_TOTAL": {
+   "confidence": 0.9,
+   "labels": [
+    "grind",
+    "collectible"
+   ]
+  },
+  "ACH_CAPTAINS_KILLED": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH_COMBOS_COMPLETED": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH_DODGES": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH_EMPOWEREDS_KILLED": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH_ENEMIES_KILLED": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH_GUARDBREAKS": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH_HORRORS_KILLED": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH_HUSKS_KILLED": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH_KNIGHTS_KILLED": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH_LONG_COMBO": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_MANY_TRAITS_EQUIPPED": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_MELEE_BLOCKS": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH_RAGDOLL_DISTANCE": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_RANGEDBLOCKS": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH_RUNEGUARD": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ACH_SHATTEREDWOODS_BOSS1": {
+   "confidence": 0.9,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "ACH_SHATTEREDWOODS_BOSS2": {
+   "confidence": 0.9,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "ACH_SHATTEREDWOODS_BOSS3": {
+   "confidence": 0.8,
+   "labels": [
+    "finish",
+    "ending",
+    "story",
+    "chapter"
+   ]
+  },
+  "ACH_SHATTEREDWOODS_DIFFICULTY1": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ACH_SHATTEREDWOODS_DIFFICULTY2": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ACH_SHATTEREDWOODS_DIFFICULTY3": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ACH_SHATTEREDWOODS_HEAVYWEAPONS": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ACH_SHATTEREDWOODS_KATARS": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ACH_SHATTEREDWOODS_MONK": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty",
+    "missable"
+   ]
+  },
+  "ACH_SHATTEREDWOODS_NIGHTMAREST": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ACH_SHATTEREDWOODS_NO_HEAL": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ACH_SHATTEREDWOODS_SPELLSWORD": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ACH_SHATTEREDWOODS_STARTER_WEAPONS": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ACH_SOUL_TENDERS": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ACH_SPEEDRUN": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ACH_SPEEDRUNNER": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ACH_SPEEDRUNNEST": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ACH_SPELLWEAVERS_KILLED": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH_SUPER_LEVEL_4": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_TRAITS_ON_WEAPON_LOTS": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_TUTORIAL_COMPLETE": {
+   "confidence": 0.9,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACH_TUTORIAL_STARTED": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACH_UNBROKEN": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ACH_VOID_KEEPERS": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ACH_WEAPONS_ACQUIRED_12": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACH_WEAPONS_UPGRADED_X_12": {
+   "confidence": 0.8,
+   "labels": [
+    "grind",
+    "completionist"
+   ]
+  },
+  "ACH_WEAPON_PURCHASED": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_WEAPON_UPGRADED": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_WEAPON_UPGRADED_X": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  }
+ },
+ "appid": 858260,
+ "finish": [
+  "ACH_SHATTEREDWOODS_BOSS3"
+ ],
+ "has_story": true,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

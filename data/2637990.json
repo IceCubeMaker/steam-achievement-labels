@@ -1,0 +1,56 @@
+{
+ "achievements": {
+  "Achievement.BeakPerformance": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Achievement.DucksRow": {
+   "confidence": 0.6,
+   "labels": [
+    "story"
+   ]
+  },
+  "Achievement.EarlyBird": {
+   "confidence": 0.6,
+   "labels": [
+    "story"
+   ]
+  },
+  "Achievement.Emusing": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "Achievement.FitsBill": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Achievement.PoultryCase": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Achievement.Quacked": {
+   "confidence": 0.95,
+   "labels": [
+    "finish",
+    "story"
+   ]
+  }
+ },
+ "appid": 2637990,
+ "finish": [
+  "Achievement.Quacked"
+ ],
+ "has_story": true,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

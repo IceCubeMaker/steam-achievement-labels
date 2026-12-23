@@ -1,0 +1,137 @@
+{
+ "achievements": {
+  "ACH.010.EMBARK": {
+   "confidence": 0.5,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACH.020.OUTPOST": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH.030.NEXTWEEK": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH.040.GOLDRUSH": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH.050.SEABORN": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH.060.MONARCHIST": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH.070.PIRATEREVENGE": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH.080.COLONY": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH.090.BURROWERS": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH.100.FAVOR": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH.110.SEASCOURGE": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH.120.STANDTHERE": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH.130.WALKABLETOWN": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH.140.DEEPELEVATOR": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH.150.ARMADA": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH.160.BUREAUCRACY": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH.170.ROLLERCOASTER": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH.180.UTOPIA": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH.190.NATION": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH.200.STEAMPUNK": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH.210.DONTTREAD": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  }
+ },
+ "appid": 2489330,
+ "finish": [],
+ "has_story": false,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

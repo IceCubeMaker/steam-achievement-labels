@@ -1,0 +1,186 @@
+{
+ "achievements": {
+  "APoultryMeal": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Ace": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "Blackhole": {
+   "confidence": 0.6,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "BlinkDagger": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Bounce": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Conqueror": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "Dominating": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "DoubleKill": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "Explorer": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist",
+    "collectible"
+   ]
+  },
+  "Genocide": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Godlike": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Headshot": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "IceAge": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "KillingSpree": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Lightsaber": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "Rampage": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Ricochet": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Riposte": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "RoyalAce": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "difficulty"
+   ]
+  },
+  "Snake": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "StickIrvin": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "TripleKill": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "Unstoppable": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Walkover": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "WhiteDeath": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "WickedStick": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "XiaoXiao": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "YourKungFuIsStrong": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  }
+ },
+ "appid": 674940,
+ "finish": [],
+ "has_story": false,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

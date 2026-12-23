@@ -1,0 +1,1932 @@
+{
+ "achievements": {
+  "ARR_ACHIEVEMENT_01": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ARR_ACHIEVEMENT_02": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "ARR_ACHIEVEMENT_03": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ARR_ACHIEVEMENT_04": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "ARR_ACHIEVEMENT_05": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "ARR_ACHIEVEMENT_06": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "ARR_ACHIEVEMENT_07": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "ARR_ACHIEVEMENT_08": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "ARR_ACHIEVEMENT_09": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "ARR_ACHIEVEMENT_10": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "DLC1_ACHIEVEMENT_01": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "DLC1_ACHIEVEMENT_02": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "DLC1_ACHIEVEMENT_03": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "DLC1_ACHIEVEMENT_04": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "DLC1_ACHIEVEMENT_05": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "DLC1_ACHIEVEMENT_06": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "DLC1_ACHIEVEMENT_07": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "DLC2_ACHIEVEMENT_01": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "DLC2_ACHIEVEMENT_02": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "DLC2_ACHIEVEMENT_03": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "DLC2_ACHIEVEMENT_04": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "DLC2_ACHIEVEMENT_05": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "DLC2_ACHIEVEMENT_06": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "DLC3_ACHIEVEMENT_01": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "DLC3_ACHIEVEMENT_02": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "DLC3_ACHIEVEMENT_03": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "DLC3_ACHIEVEMENT_04": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "DLC3_ACHIEVEMENT_05": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "DLC3_ACHIEVEMENT_06": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "DLC3_ACHIEVEMENT_07": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "DLC3_ACHIEVEMENT_08": {
+   "confidence": 0.7,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "DLC3_ACHIEVEMENT_09": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "DLC3_ACHIEVEMENT_10": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "DLC4_ACHIEVEMENT_01": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "DLC4_ACHIEVEMENT_02": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "DLC4_ACHIEVEMENT_03": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "DLC4_ACHIEVEMENT_04": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "DLC4_ACHIEVEMENT_05": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "DLC4_ACHIEVEMENT_06": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "DLC4_ACHIEVEMENT_07": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "DLC4_ACHIEVEMENT_08": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "DLC4_ACHIEVEMENT_09": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "DLC4_ACHIEVEMENT_10": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "DLC5_ACHIEVEMENT_01": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "DLC5_ACHIEVEMENT_02": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "DLC5_ACHIEVEMENT_05": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "DLC5_ACHIEVEMENT_06": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "DLC5_ACHIEVEMENT_07": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "DLC5_ACHIEVEMENT_08": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "DLC5_ACHIEVEMENT_09": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "DLC5_ACHIEVEMENT_10": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "DLC5_ACHIEVEMENT_3": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "DLC5_ACHIEVEMENT_4": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "DLC6_ACHIEVEMENT_01": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "DLC6_ACHIEVEMENT_02": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "DLC6_ACHIEVEMENT_03": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "DLC6_ACHIEVEMENT_04": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "DLC6_ACHIEVEMENT_05": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "DLC6_ACHIEVEMENT_06": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "DLC6_ACHIEVEMENT_07": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "DLC6_ACHIEVEMENT_08": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "DLC6_ACHIEVEMENT_09": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "DLC6_ACHIEVEMENT_10": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEB_ACHIEVEMENT_01": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEB_ACHIEVEMENT_02": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEB_ACHIEVEMENT_03": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEB_ACHIEVEMENT_04": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEB_ACHIEVEMENT_05": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEB_ACHIEVEMENT_06": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEB_ACHIEVEMENT_07": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEB_ACHIEVEMENT_08": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEB_ACHIEVEMENT_09": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEB_ACHIEVEMENT_10": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEB_ACHIEVEMENT_11": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEB_ACHIEVEMENT_12": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEB_ACHIEVEMENT_13": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_2_0": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "NEW_ACHIEVEMENT_2_1": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "NEW_ACHIEVEMENT_2_10": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_2_11": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_2_12": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_2_13": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_2_14": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_2_15": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_2_16": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_2_17": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_2_18": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_2_19": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_2_2": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "NEW_ACHIEVEMENT_2_20": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_2_21": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_2_22": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_2_23": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_2_24": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_2_25": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_2_26": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_2_27": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_2_28": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_2_29": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_2_3": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "NEW_ACHIEVEMENT_2_30": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_2_31": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_2_4": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "NEW_ACHIEVEMENT_2_5": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "NEW_ACHIEVEMENT_2_6": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "NEW_ACHIEVEMENT_2_7": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "NEW_ACHIEVEMENT_2_8": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_2_9": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_3_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_3_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_3_10": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_3_11": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_3_12": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_3_13": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "NEW_ACHIEVEMENT_3_14": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "NEW_ACHIEVEMENT_3_15": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_3_16": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "NEW_ACHIEVEMENT_3_17": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_3_18": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_3_19": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "NEW_ACHIEVEMENT_3_2": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_3_20": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "NEW_ACHIEVEMENT_3_21": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_3_22": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_3_23": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_3_24": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_3_25": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_3_26": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_3_27": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_3_28": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_3_29": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_3_3": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_3_30": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_3_31": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_3_4": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_3_5": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "NEW_ACHIEVEMENT_3_6": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_3_7": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_3_8": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_3_9": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_4_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_4_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_4_10": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_4_11": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_4_12": {
+   "confidence": 0.7,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "NEW_ACHIEVEMENT_4_13": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_4_14": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_4_15": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_4_16": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_4_17": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_4_18": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_4_19": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_4_2": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_4_20": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_4_21": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_4_22": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_4_23": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_4_24": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_4_25": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_4_26": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_4_27": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_4_28": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_4_29": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_4_3": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_4_30": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_4_31": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_4_4": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_4_5": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_4_6": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_4_7": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_4_8": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_4_9": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_5_0": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_5_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_5_2": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NEW_ACHIEVEMENT_5_3": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "RAF_ACHIEVEMENT_01": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "RAF_ACHIEVEMENT_02": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "RAF_ACHIEVEMENT_03": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "RAF_ACHIEVEMENT_04": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "RAF_ACHIEVEMENT_05": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "RAF_ACHIEVEMENT_06": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "RAF_ACHIEVEMENT_07": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "RAF_ACHIEVEMENT_08": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "RAF_ACHIEVEMENT_09": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "RAF_ACHIEVEMENT_10": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "RAF_ACHIEVEMENT_11": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "RAF_ACHIEVEMENT_12": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "RAF_ACHIEVEMENT_13": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "RAF_ACHIEVEMENT_14": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "RAF_ACHIEVEMENT_15": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "RAF_ACHIEVEMENT_16": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "RAF_ACHIEVEMENT_17": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "RAF_ACHIEVEMENT_18": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "RAF_ACHIEVEMENT_19": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "RAF_ACHIEVEMENT_20": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "RAF_ACHIEVEMENT_21": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "RAF_ACHIEVEMENT_22": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "RAF_ACHIEVEMENT_23": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "RAF_ACHIEVEMENT_24": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "RAF_ACHIEVEMENT_25": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "RAF_ACHIEVEMENT_26": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "RAF_ACHIEVEMENT_27": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "RAF_ACHIEVEMENT_28": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "RAF_ACHIEVEMENT_29": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "RAF_ACHIEVEMENT_30": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "RAF_ACHIEVEMENT_31": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "RAF_ACHIEVEMENT_32": {
+   "confidence": 0.7,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "RAF_ACHIEVEMENT_33": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "RAF_ACHIEVEMENT_34": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "RAF_ACHIEVEMENT_35": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "RAF_ACHIEVEMENT_36": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "RAF_ACHIEVEMENT_37": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "RAF_ACHIEVEMENT_38": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "RD2_ACHIEVEMENT_01": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible",
+    "grind"
+   ]
+  },
+  "RD2_ACHIEVEMENT_02": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "RD2_ACHIEVEMENT_03": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "RD2_ACHIEVEMENT_04": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "RD2_ACHIEVEMENT_05": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "RD2_ACHIEVEMENT_06": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "RD2_ACHIEVEMENT_07": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "RD2_ACHIEVEMENT_08": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "RD2_ACHIEVEMENT_09": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "RD2_ACHIEVEMENT_10": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "RD2_ACHIEVEMENT_11": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ROYALE_ACHIEVEMENT_01": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "ROYALE_ACHIEVEMENT_02": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "ROYALE_ACHIEVEMENT_03": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "ROYALE_ACHIEVEMENT_04": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "ROYALE_ACHIEVEMENT_05": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "STK1_ACHIEVEMENT_01": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "STK1_ACHIEVEMENT_02": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "STK1_ACHIEVEMENT_03": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "STK1_ACHIEVEMENT_04": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "STK1_ACHIEVEMENT_05": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "STK1_ACHIEVEMENT_06": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "STK1_ACHIEVEMENT_07": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "STK2_ACHIEVEMENT_01": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "STK2_ACHIEVEMENT_02": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "STK2_ACHIEVEMENT_03": {
+   "confidence": 0.7,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "STK2_ACHIEVEMENT_04": {
+   "confidence": 0.7,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "STK2_ACHIEVEMENT_05": {
+   "confidence": 0.7,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "STK2_ACHIEVEMENT_06": {
+   "confidence": 0.7,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "STK3_ACHIEVEMENT_01": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "STK3_ACHIEVEMENT_02": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "STK3_ACHIEVEMENT_03": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "STK3_ACHIEVEMENT_04": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "STK3_ACHIEVEMENT_05": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "STK3_ACHIEVEMENT_06": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "STK3_ACHIEVEMENT_07": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "STK4_ACHIEVEMENT_01": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "STK4_ACHIEVEMENT_02": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "STK4_ACHIEVEMENT_03": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "STK4_ACHIEVEMENT_04": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "STK4_ACHIEVEMENT_05": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "STK4_ACHIEVEMENT_06": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "STK4_ACHIEVEMENT_07": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "STK5_ACHIEVEMENT_01": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "STK5_ACHIEVEMENT_02": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "STK5_ACHIEVEMENT_03": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "STK5_ACHIEVEMENT_04": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "STK5_ACHIEVEMENT_05": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "STK5_ACHIEVEMENT_06": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "STK5_ACHIEVEMENT_07": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "STK5_ACHIEVEMENT_08": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "STK6_ACHIEVEMENT_01": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "STK6_ACHIEVEMENT_02": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "STK6_ACHIEVEMENT_03": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "STK6_ACHIEVEMENT_04": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "STK6_ACHIEVEMENT_05": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "VSV_ACHIEVEMENT_01": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "VSV_ACHIEVEMENT_02": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "VSV_ACHIEVEMENT_03": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "VSV_ACHIEVEMENT_04": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "VSV_ACHIEVEMENT_05": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "VSV_ACHIEVEMENT_06": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "VSV_ACHIEVEMENT_07": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "VSV_ACHIEVEMENT_08": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "VSV_ACHIEVEMENT_09": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "VSV_ACHIEVEMENT_10": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "VSV_ACHIEVEMENT_11": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "VSV_ACHIEVEMENT_12": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "VSV_ACHIEVEMENT_13": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "VSV_ACHIEVEMENT_14": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "VSV_ACHIEVEMENT_15": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "VSV_ACHIEVEMENT_16": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "VSV_ACHIEVEMENT_17": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "VSV_ACHIEVEMENT_18": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "VSV_ACHIEVEMENT_19": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "VSV_ACHIEVEMENT_20": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "VSV_ACHIEVEMENT_21": {
+   "confidence": 0.7,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "VSV_ACHIEVEMENT_22": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "VSV_ACHIEVEMENT_23": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "VSV_ACHIEVEMENT_24": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "VSV_ACHIEVEMENT_25": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "VSV_ACHIEVEMENT_26": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "VSV_ACHIEVEMENT_27": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "VSV_ACHIEVEMENT_28": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "VSV_ACHIEVEMENT_29": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "VSV_ACHIEVEMENT_30": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "VSV_ACHIEVEMENT_31": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "VSV_ACHIEVEMENT_32": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "VSV_ACHIEVEMENT_33": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "VSV_ACHIEVEMENT_34": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "VSV_ACHIEVEMENT_35": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "VSV_ACHIEVEMENT_36": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "VSV_ACHIEVEMENT_37": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "VSV_ACHIEVEMENT_38": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "VSV_ACHIEVEMENT_39": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "VSV_ACHIEVEMENT_40": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "VSV_ACHIEVEMENT_41": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "VSV_ACHIEVEMENT_42": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "VSV_ACHIEVEMENT_43": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "VSV_ACHIEVEMENT_44": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "VSV_ACHIEVEMENT_45": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "VSV_ACHIEVEMENT_46": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "VSV_ACHIEVEMENT_47": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "VSV_ACHIEVEMENT_48": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "VSV_ACHIEVEMENT_49": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "VSV_ACHIEVEMENT_50": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  }
+ },
+ "appid": 289070,
+ "finish": [],
+ "has_story": false,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

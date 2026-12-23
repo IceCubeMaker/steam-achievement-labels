@@ -1,0 +1,210 @@
+{
+ "achievements": {
+  "061E03E6CA94CA71": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "0D471B6E7F899BC9": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "112E2F91AC19A57A": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "12BB5BD07F56194C": {
+   "confidence": 0.6,
+   "labels": [
+    "finish",
+    "ending",
+    "completionist"
+   ]
+  },
+  "1BFD11B72624F4C6": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "3080F6BD3EFFD04E": {
+   "confidence": 0.9,
+   "labels": [
+    "finish",
+    "ending"
+   ]
+  },
+  "31F3186C15C42794": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "37801BFF5481B550": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "381FE256BB6A3D93": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "3DF7CAAF05559953": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "468F80D65DD09F9E": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "4F080C487BB27C26": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "5B7F2E4EAEC18E51": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "5C97977A1C41E1D8": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "6E0C60E83AC07309": {
+   "confidence": 0.9,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "7039963F98FB58A5": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "710891CB8FE6D822": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "7D7B995A1ED5E7A7": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "7EFF7F7E6B9D813F": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "81B12D01899DD911": {
+   "confidence": 0.85,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "84D574F017DC65B9": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "887316D012E74D3B": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "B03193B1D35645AC": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "B7EFFD56C8457082": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "B8604E694E6449F3": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "BB2966DD89D2C3E9": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "C356BD3F920AA007": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "C999E58F1EF15759": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "CD2247AB88095173": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "E93DBDD33881A338": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible",
+    "completionist"
+   ]
+  },
+  "EA488CC02AD233FD": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ECBEF23A87A0737A": {
+   "confidence": 0.85,
+   "labels": [
+    "chapter"
+   ]
+  }
+ },
+ "appid": 418530,
+ "finish": [
+  "3080F6BD3EFFD04E",
+  "12BB5BD07F56194C"
+ ],
+ "has_story": true,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

@@ -1,0 +1,413 @@
+{
+ "achievements": {
+  "AllThatTreasure": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Almost_There": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Appetite": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "AreYouEvenTrying": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "AtLeastYouTried": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "BooHoo": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "BossKiller": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "BouncyBall": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Builder": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "BulletInfluencer": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Bullseye": {
+   "confidence": 0.7,
+   "labels": [
+    "multiplayer",
+    "difficulty"
+   ]
+  },
+  "CloseCall": {
+   "confidence": 0.7,
+   "labels": [
+    "multiplayer",
+    "difficulty"
+   ]
+  },
+  "Daredevil": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Determined": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "DetonationZone": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Diffusal": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "EasierSaidThanDone": {
+   "confidence": 0.7,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "EnergySupplier": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Escalator": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Forteamress": {
+   "confidence": 0.8,
+   "labels": [
+    "grind",
+    "multiplayer"
+   ]
+  },
+  "FromAfar": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "FuturamaTheorem": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GodlyBeam": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "GroundDestroyer": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GroundShift": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "HeaviestOfBullets": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Its_raining_death": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "JanItor": {
+   "confidence": 0.7,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "Kabloom": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "KingOfTheHat": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "LaserDigging": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "LastCall": {
+   "confidence": 0.7,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "LongShot": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "LootThief": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "LotsaBombs": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "MindKiller": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "MountainGoat": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "MutatorWheel": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "NeverMindSharing": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "difficulty"
+   ]
+  },
+  "Ninja": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "OldSchool": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "Overachiever": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "Roleplay": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "SLAM!": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "Schwing": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Scrub": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ShowOff": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "SoThatHappened": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Stairway": {
+   "confidence": 0.7,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "StairwayToHeaven": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Start_Already": {
+   "confidence": 0.8,
+   "labels": [
+    "grind",
+    "multiplayer"
+   ]
+  },
+  "SuperHot": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SweetTooth": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ThatCoversIt": {
+   "confidence": 0.7,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "ThatGuy": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "ThatsPrettyAmazing": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "TheModifier": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "TriggerHappy": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "TripleScare": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "Untouchable": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty",
+    "multiplayer"
+   ]
+  },
+  "Victory_by_paint": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "WatchOut": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Whew": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "YourOwnHand": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "YoureTheBoss": {
+   "confidence": 0.7,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "Youre_it": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  }
+ },
+ "appid": 323850,
+ "finish": [],
+ "has_story": false,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

@@ -1,0 +1,356 @@
+{
+ "achievements": {
+  "BREWERK_BEATEN": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "BREWERK_QUESTSCOMPLETE": {
+   "confidence": 0.7,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "COMPLETE_TUTORIAL": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "CRAAGHELM_MAXLEVEL_REACHED": {
+   "confidence": 0.7,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "CROWNS_10": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "CROWNS_20": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "CROWNS_30": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "CROWNS_40": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "CROWNS_5": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "CROWNS_50": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible",
+    "completionist"
+   ]
+  },
+  "DURSTSTEIN_BEATEN": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "DURSTSTEIN_QUESTSCOMPLETE": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "DWARVEN_CROWNS_10": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "DWARVEN_CROWNS_15": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "DWARVEN_CROWNS_20": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "DWARVEN_CROWNS_30": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "DWARVEN_CROWNS_40": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible",
+    "completionist"
+   ]
+  },
+  "DWARVEN_CROWNS_5": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ET_STAGE_1": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ET_STAGE_2": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ET_STAGE_3": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ET_STAGE_4": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ET_STAGE_5": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ET_STAGE_6": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ET_STAGE_7": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty",
+    "completionist"
+   ]
+  },
+  "FREIFORT_BEATEN": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "FREIFORT_QUESTSCOMPLETE": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "FROSTSEE_BEATEN": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "FROSTSEE_QUESTSCOMPLETE": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "GRUNDSTEG_BEATEN": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "GRUNDSTEG_QUESTSCOMPLETE": {
+   "confidence": 0.7,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "LICHTSPALT_BEATEN": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "LICHTSPALT_QUESTSCOMPLETE": {
+   "confidence": 0.7,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "MAXLEVEL_REACHED": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "MOORWEG_BEATEN": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "MOORWEG_QUESTSCOMPLETE": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "MYRKFORST_BEATEN": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "MYRKFORST_QUESTSCOMPLETE": {
+   "confidence": 0.7,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "NORDFELS_BEATEN": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "NORDFELS_QUESTSCOMPLETE": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "SCHATTENGRUND_BEATEN": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "SCHATTENGRUND_QUESTSCOMPLETE": {
+   "confidence": 0.7,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "START_TUTORIAL": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "STURMKLAMM_BEATEN": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "STURMKLAMM_QUESTSCOMPLETE": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "TIEFENLIFT_BEATEN": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "TIEFENLIFT_QUESTSCOMPLETE": {
+   "confidence": 0.7,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "TOTEND_BEATEN": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "TOTEND_QUESTSCOMPLETE": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "UFERWIND_BEATEN": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "UFERWIND_QUESTSCOMPLETE": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "WIDERHALL_TOR_BEATEN": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "WIDERHALL_TOR_QUESTSCOMPLETE": {
+   "confidence": 0.7,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "WILDBACH_BEATEN": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "WILDBACH_QUESTSCOMPLETE": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "ZENTRUM_BEATEN": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ZENTRUM_QUESTSCOMPLETE": {
+   "confidence": 0.7,
+   "labels": [
+    "completionist"
+   ]
+  }
+ },
+ "appid": 2239150,
+ "finish": [],
+ "has_story": false,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

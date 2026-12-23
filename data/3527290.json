@@ -1,0 +1,410 @@
+{
+ "achievements": {
+  "AdvancedMycologyBadge": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "AeronauticsBadge": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "AlpinistBadge": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "AnimalSerenadingBadge": {
+   "confidence": 0.7,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "AppliedEsotericaBadge": {
+   "confidence": 0.7,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "ArboristBadge": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ArcheryBadge": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "AscenderBadge": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "AstronomyBadge": {
+   "confidence": 0.7,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "BalloonBadge": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "BeachcomberBadge": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "BellringerBadge": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible",
+    "grind"
+   ]
+  },
+  "BingBongBadge": {
+   "confidence": 0.7,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "BookwormBadge": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible",
+    "missable"
+   ]
+  },
+  "BoulderingBadge": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "BundledUpBadge": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "CalciumIntakeBadge": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ClutchBadge": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "CompetitiveEatingBadge": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "CookingBadge": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "CoolCucumberBadge": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "CryptogastronomyBadge": {
+   "confidence": 0.7,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "DaredevilBadge": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "DisasterResponseBadge": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "EmergencyPreparednessBadge": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "EnduranceBadge": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "EsotericaBadge": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ExorcistBadge": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "FirstAidBadge": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ForagingBadge": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ForestryBadge": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "GourmandBadge": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "HangGlidingBadge": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "HappyCamperBadge": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "JesterBadge": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "KnotTyingBadge": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "LastResortBadge": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "LeaveNoTraceBadge": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "LoneWolfBadge": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "MedievalHistoryBadge": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "MegaentomologyBadge": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "MentorshipBadge": {
+   "confidence": 0.7,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "MycoacrobaticsBadge": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "MycologyBadge": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "NaturalistBadge": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "NeedlepointBadge": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "NomadBadge": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "PeakBadge": {
+   "confidence": 0.6,
+   "labels": [
+    "finish",
+    "chapter"
+   ]
+  },
+  "PlundererBadge": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ResourcefulnessBadge": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "RuleZeroBadge": {
+   "confidence": 0.5,
+   "labels": [
+    "ending",
+    "completionist",
+    "missable"
+   ]
+  },
+  "SpeedClimberBadge": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SurvivalistBadge": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ToxicologyBadge": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "TrailblazerBadge": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "TreadLightlyBadge": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "TriedYourBestBadge": {
+   "confidence": 0.5,
+   "labels": [
+    "multiplayer",
+    "missable"
+   ]
+  },
+  "TwentyFourKaratBadge": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "UltimateBadge": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "UndeadEncounterBadge": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "VolcanologyBadge": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "WandererBadge": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "WebSecurityBadge": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "WellRestedBadge": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  }
+ },
+ "appid": 3527290,
+ "finish": [
+  "PeakBadge"
+ ],
+ "has_story": true,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

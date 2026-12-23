@@ -1,0 +1,33 @@
+{
+ "achievements": {
+  "Achievement01_O!1": {
+   "confidence": 0.4,
+   "labels": [
+    "story"
+   ]
+  },
+  "Achievement02_Milk1": {
+   "confidence": 0.5,
+   "labels": [
+    "finish",
+    "story",
+    "ending"
+   ]
+  },
+  "Achievement03_Not1": {
+   "confidence": 0.4,
+   "labels": [
+    "ending"
+   ]
+  }
+ },
+ "appid": 1392820,
+ "finish": [
+  "Achievement02_Milk1"
+ ],
+ "has_story": true,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

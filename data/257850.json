@@ -1,0 +1,159 @@
+{
+ "achievements": {
+  "800DASH": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "ALLBOSSESDEAD": {
+   "confidence": 0.6,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "ALLCAPES": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible",
+    "completionist"
+   ]
+  },
+  "ALLGEARBITS": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible",
+    "completionist"
+   ]
+  },
+  "ALLMODULES": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible",
+    "completionist"
+   ]
+  },
+  "ALLTABLETS": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible",
+    "completionist"
+   ]
+  },
+  "ALLWEAPONS": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible",
+    "completionist"
+   ]
+  },
+  "BEATHOARDE": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "BEATNGPLUS": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist",
+    "difficulty"
+   ]
+  },
+  "BOSSRUSHLEVELONE": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "BOSSRUSHLEVELTHREE": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "BOSSRUSHLEVELTWO": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "CHAINDASH": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "COLLECTALL": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible",
+    "completionist"
+   ]
+  },
+  "DIE1000": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "DIEINTUTORIAL": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "DUMMY": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "KILLGROUPBOMB": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "MEDITATION": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "NATURE": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "ONESHOT": {
+   "confidence": 0.85,
+   "labels": [
+    "finish",
+    "difficulty"
+   ]
+  },
+  "RAILGUNLINE": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SOCCERWIN": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  }
+ },
+ "appid": 257850,
+ "finish": [
+  "ONESHOT"
+ ],
+ "has_story": true,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

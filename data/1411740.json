@@ -1,0 +1,629 @@
+{
+ "achievements": {
+  "ANARQUIA_1": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ANARQUIA_2": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ARCHIPIELAGO3_1": {
+   "confidence": 0.9,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "ARCHIPIELAGO_1": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "ARCHIPIELAGO_2": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ARCHIPIELAGO_3": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "BANCO_1": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "BANCO_2": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "CALABAZA_1": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "CALABAZA_2": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "CLEAN": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "COMIDA_1": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "COMIDA_2": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "CONTAMINACION_1": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "CONTAMINACION_2": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "COOL_CITY": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "CRISIS_1": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "CRISIS_2": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "CULTURE_1": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "CULTURE_2": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "CULTURE_3": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "DESIERTO3_1": {
+   "confidence": 0.9,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "DESIERTO_1": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "DESIERTO_2": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "DESIERTO_3": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ENCANTADA_1": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ENCANTADA_2": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "FAITH_1": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "FAITH_2": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "FAITH_3": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "FAITH_SPORT": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "FELIZ_01": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "FELIZ_02": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "FELIZ_03": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "FELIZ_1": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "FELIZ_2": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "FELIZ_3": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "FELIZ_4": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "FISHING": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "GRANJA_1": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GRANJA_2": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GREEN_AREAS_1": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GREEN_AREAS_2": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GREEN_AREAS_3": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "MADERA_0": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "MILLS": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "MURICA_1": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "MURICA_2": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "NIGHT_LIFE_1": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "NIGHT_LIFE_2": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "NIGHT_LIFE_3": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "POINTS_10K": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "POINTS_20K": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "POINTS_30K": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "POPULATION_1": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "POPULATION_2": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "POPULATION_3": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "REBELDES_1": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "REBELDES_2": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "REGION_A_1": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "REGION_A_2": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "REGION_A_4": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "REGION_A_5": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "REGION_A_6": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "REGION_A_7": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "REGION_A_8": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "REGION_B_1": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "REGION_B_2": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "REGION_B_3": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "REGION_B_4": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "REGION_B_5": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "REGION_B_6": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "REGION_B_7": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "REGION_B_8": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "REGION_CONSTRU_1": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "REGION_CONSTRU_2": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "REGION_CONSTRU_3": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "REGION_CONSTRU_4": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "REGION_CONSTRU_5": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "REGION_CONSTRU_6": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "REGION_CONSTRU_7": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "REGION_CONSTRU_8": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "REGION_a_3": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "RUINAS3_1": {
+   "confidence": 0.9,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "RUINAS_1": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "RUINAS_2": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "RUINAS_3": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "SINGAPUR_1": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "SINGAPUR_2": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "SPORTS_1": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "SPORTS_2": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "SPORTS_3": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "TEMPERADO3_1": {
+   "confidence": 0.9,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "TEMPERADO_1": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "TEMPERADO_2": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "TEMPERADO_3": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "VALDIVIA3_1": {
+   "confidence": 0.9,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "VALDIVIA_1": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "VALDIVIA_2": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "VALDIVIA_3": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "VILLAS": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "WELFARE_1": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "WELFARE_2": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  }
+ },
+ "appid": 1411740,
+ "finish": [],
+ "has_story": false,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

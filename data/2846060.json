@@ -1,0 +1,126 @@
+{
+ "achievements": {
+  "ACH_CHEESE": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACH_DISABLE_TURRET": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_DORY": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_DRONE_STUN": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_DUMPY": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH_FILL_SLOP_VAT": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_FIRST_FEAST": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_FISH": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_FLY": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_HEAL_SLOP": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_NEW_TUNES": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible",
+    "completionist"
+   ]
+  },
+  "ACH_OPEN_VENT": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_PAINTING": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_PRESSURE_PLATE": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_ROBERT": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_SPOOKY_SKIN": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_STORAGE_ROOM": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACH_SWISH": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_SWISH_SECRET": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  }
+ },
+ "appid": 2846060,
+ "finish": [],
+ "has_story": false,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

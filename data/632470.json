@@ -1,0 +1,306 @@
+{
+ "achievements": {
+  "ACH_BADDEST_BROW": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACH_CAUSE_SHITSTORM": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_COMMITTEE": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_COP_APO": {
+   "confidence": 0.8,
+   "labels": [
+    "grind",
+    "other"
+   ]
+  },
+  "ACH_COP_ART": {
+   "confidence": 0.8,
+   "labels": [
+    "grind",
+    "other"
+   ]
+  },
+  "ACH_COP_BAD": {
+   "confidence": 0.8,
+   "labels": [
+    "story",
+    "missable"
+   ]
+  },
+  "ACH_COP_BORING": {
+   "confidence": 0.8,
+   "labels": [
+    "grind",
+    "other"
+   ]
+  },
+  "ACH_COP_COMMUNIST": {
+   "confidence": 0.8,
+   "labels": [
+    "grind",
+    "other"
+   ]
+  },
+  "ACH_COP_DESTROY": {
+   "confidence": 0.8,
+   "labels": [
+    "grind",
+    "other"
+   ]
+  },
+  "ACH_COP_DORK": {
+   "confidence": 0.8,
+   "labels": [
+    "grind",
+    "other"
+   ]
+  },
+  "ACH_COP_GOOD": {
+   "confidence": 0.8,
+   "labels": [
+    "story",
+    "missable"
+   ]
+  },
+  "ACH_COP_HONOUR": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH_COP_LAW": {
+   "confidence": 0.8,
+   "labels": [
+    "grind",
+    "other"
+   ]
+  },
+  "ACH_COP_LIBERAL": {
+   "confidence": 0.8,
+   "labels": [
+    "grind",
+    "other"
+   ]
+  },
+  "ACH_COP_MORALIST": {
+   "confidence": 0.8,
+   "labels": [
+    "grind",
+    "other"
+   ]
+  },
+  "ACH_COP_REMOTE": {
+   "confidence": 0.8,
+   "labels": [
+    "grind",
+    "other"
+   ]
+  },
+  "ACH_COP_SORRY": {
+   "confidence": 0.8,
+   "labels": [
+    "grind",
+    "other"
+   ]
+  },
+  "ACH_COP_STAR": {
+   "confidence": 0.8,
+   "labels": [
+    "grind",
+    "other"
+   ]
+  },
+  "ACH_COP_TRAD": {
+   "confidence": 0.8,
+   "labels": [
+    "grind",
+    "other"
+   ]
+  },
+  "ACH_CUNO": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_DOLORES": {
+   "confidence": 0.7,
+   "labels": [
+    "story",
+    "missable"
+   ]
+  },
+  "ACH_GLUTEN": {
+   "confidence": 0.7,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "ACH_HARDCORE_ENDGAME": {
+   "confidence": 0.9,
+   "labels": [
+    "finish",
+    "difficulty"
+   ]
+  },
+  "ACH_HARDCORE_TASK": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ACH_HARDIE": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_ICEBREAKER": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_INFRAMATERIALIST": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_KIM": {
+   "confidence": 0.9,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACH_KIM_AFTER_HOURS": {
+   "confidence": 0.7,
+   "labels": [
+    "story",
+    "missable"
+   ]
+  },
+  "ACH_KIM_JACKET": {
+   "confidence": 0.7,
+   "labels": [
+    "story",
+    "other",
+    "missable"
+   ]
+  },
+  "ACH_LEOPART_MINDSET": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_MEDAL": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_MULLEN": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_NETWORTHY": {
+   "confidence": 0.6,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH_OLD_FLAME": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_PALERUNNER": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_PINBALL": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_PLEASURE_WHEEL": {
+   "confidence": 0.7,
+   "labels": [
+    "story",
+    "other"
+   ]
+  },
+  "ACH_POWERARMOR": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACH_PRICELESS": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_PROGRESS": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_PROVENANCE": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACH_REAL_MUSOR": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_SPECTRES": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_WHATBODY": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty",
+    "other"
+   ]
+  }
+ },
+ "appid": 632470,
+ "finish": [
+  "ACH_HARDCORE_ENDGAME"
+ ],
+ "has_story": true,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

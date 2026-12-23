@@ -1,0 +1,168 @@
+{
+ "achievements": {
+  "AlmostBOOM_ACHIEVEMENT_1_7": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "BOOM_ACHIEVEMENT_1_0": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "Basket_ACHIEVEMENT_1_8": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "BombExpert_ACHIEVEMENT_1_4": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "BombJunior_ACHIEVEMENT_1_2": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "BombSenior_ACHIEVEMENT_1_3": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "BraveMonkey_ACHIEVEMENT_1_15": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "DrunkMonkey_ACHIEVEMENT_1_14": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "EndlessExpert_ACHIEVEMENT_1_12": {
+   "confidence": 0.8,
+   "labels": [
+    "grind",
+    "completionist"
+   ]
+  },
+  "EndlessJunior_ACHIEVEMENT_1_10": {
+   "confidence": 0.85,
+   "labels": [
+    "grind"
+   ]
+  },
+  "EndlessSenior_ACHIEVEMENT_1_11": {
+   "confidence": 0.85,
+   "labels": [
+    "grind"
+   ]
+  },
+  "FirstJob_ACHIEVEMENT_1_1": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "Fixaholic_ACHIEVEMENT_1_20": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "HereWeGoAgain_ACHIEVEMENT_1_16": {
+   "confidence": 0.85,
+   "labels": [
+    "grind"
+   ]
+  },
+  "IndeciciveMonkeys_ACHIEVEMENT_1_13": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "MAYDAY_ACHIEVEMENT_1_23": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "PUMP_ACHIEVEMENT_1_24": {
+   "confidence": 0.85,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "PunchingBag_ACHIEVEMENT_1_18": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Repairman_ACHIEVEMENT_1_9": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Rollaholic_ACHIEVEMENT_1_21": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "SENGUN_ACHIEVEMENT_1_19": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "SlapManiac_ACHIEVEMENT_1_17": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Slapper_ACHIEVEMENT_1_6": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "SmoothLanding_ACHIEVEMENT_1_25": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "Still_ACHIEVEMENT_1_22": {
+   "confidence": 0.85,
+   "labels": [
+    "grind"
+   ]
+  },
+  "WireExpert_ACHIEVEMENT_1_5": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  }
+ },
+ "appid": 4656000,
+ "finish": [],
+ "has_story": false,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

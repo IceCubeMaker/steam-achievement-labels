@@ -1,0 +1,418 @@
+{
+ "achievements": {
+  "DECK_CHAOS_NOBODY_LEAVES": {
+   "confidence": 0.7,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "DECK_DEVIL_CARD_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "DECK_DEVIL_CARD_10": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "DECK_DEVIL_CARD_5": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "DECK_DEVIL_DEAL_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "DECK_DEVIL_DEAL_10": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "DECK_DEVIL_DEAL_5": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "DECK_DEVIL_SWEEP": {
+   "confidence": 0.7,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "DECK_FIRST_BULLET_1": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "DECK_FIRST_BULLET_10": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty",
+    "grind"
+   ]
+  },
+  "DECK_FIRST_BULLET_25": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty",
+    "grind"
+   ]
+  },
+  "DECK_LIAR_CAUGHT_1": {
+   "confidence": 0.7,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "DECK_LIAR_CAUGHT_10": {
+   "confidence": 0.7,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "DECK_LIAR_CAUGHT_100": {
+   "confidence": 0.7,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "DECK_LIAR_CAUGHT_250": {
+   "confidence": 0.7,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "DECK_TRUTH_ACCUSED_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "DECK_TRUTH_ACCUSED_10": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "DECK_TRUTH_ACCUSED_100": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "DECK_TRUTH_ACCUSED_250": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "DICE_LIAR_CAUGHT_1": {
+   "confidence": 0.7,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "DICE_LIAR_CAUGHT_10": {
+   "confidence": 0.7,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "DICE_LIAR_CAUGHT_100": {
+   "confidence": 0.7,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "DICE_SPOT_ON_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "DICE_SPOT_ON_10": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "DICE_SPOT_ON_25": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "DICE_SPOT_ON_SWEEP": {
+   "confidence": 0.7,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "DICE_TRUTH_ACCUSED_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "DICE_TRUTH_ACCUSED_10": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "DICE_TRUTH_ACCUSED_100": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "POKER_ALL_IN_SWEEP": {
+   "confidence": 0.7,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "POKER_ALL_IN_WIN_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "POKER_ALL_IN_WIN_10": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "POKER_ALL_IN_WIN_100": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "POKER_FOLD_DEATH": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "POKER_FOUR_OF_A_KIND_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "POKER_FOUR_OF_A_KIND_5": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "POKER_FULL_HOUSE_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "POKER_FULL_HOUSE_10": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "POKER_GOD_SAVE_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "POKER_GOD_SAVE_10": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "POKER_ROYAL_FLUSH": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "POKER_STRAIGHT_FLUSH_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "POKER_STRAIGHT_FLUSH_2": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "RANK_CON_ARTIST": {
+   "confidence": 0.7,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "RANK_HUSTLER": {
+   "confidence": 0.7,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "RANK_MASTER_OF_DECEPTION": {
+   "confidence": 0.7,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "RANK_ROOKIE": {
+   "confidence": 0.7,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "RANK_SILVER_TONGUED_DEVIL": {
+   "confidence": 0.7,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "RANK_TRICKSTER": {
+   "confidence": 0.7,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "RANK_TRUTH_TELLER": {
+   "confidence": 0.7,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "SECRET_BEAR_EYE_CONTACT": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SECRET_CUPCAKE_LOOK": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SECRET_MIDDLE_FINGER_15": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "SECRET_REVIVE_ALL": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SLOTS_DEATH_SPIN_SURVIVED_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SLOTS_DEATH_SPIN_SURVIVED_10": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "SLOTS_DEATH_SPIN_SURVIVED_50": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "SLOTS_EXECUTION_1": {
+   "confidence": 0.7,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "SLOTS_EXECUTION_10": {
+   "confidence": 0.7,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "SLOTS_EXECUTION_50": {
+   "confidence": 0.7,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "SLOTS_JACKPOT_1": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "SLOTS_JACKPOT_10": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "SLOTS_JACKPOT_25": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "SLOTS_LIAR_CAUGHT_1": {
+   "confidence": 0.7,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "SLOTS_LIAR_CAUGHT_10": {
+   "confidence": 0.7,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "SLOTS_LIAR_CAUGHT_100": {
+   "confidence": 0.7,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  }
+ },
+ "appid": 3097560,
+ "finish": [],
+ "has_story": false,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

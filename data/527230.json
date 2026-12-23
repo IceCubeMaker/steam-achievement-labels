@@ -1,0 +1,517 @@
+{
+ "achievements": {
+  "ACH_BREAK_SIEGE": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_BREAK_WEAPON": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_CELLAR_LEVEL_T1": {
+   "confidence": 0.85,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_CELLAR_LEVEL_T2": {
+   "confidence": 0.85,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_CELLAR_LEVEL_T3": {
+   "confidence": 0.85,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_CLEAR_BURIED_TEMPLE": {
+   "confidence": 0.85,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_CLEAR_CAVE": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_CLEAR_DEMON_CAVES": {
+   "confidence": 0.85,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_CLEAR_FLOODED_CRYPT": {
+   "confidence": 0.85,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_CLEAR_GLITTERING_MINES": {
+   "confidence": 0.85,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_CLEAR_KINGS_MAZE": {
+   "confidence": 0.85,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_CLEAR_LAVA_DUNGEON": {
+   "confidence": 0.85,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_CLEAR_MAGE_DUNGEON": {
+   "confidence": 0.85,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_CLEAR_SEA_CAVES_T1": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ACH_COMPLETE_SIDEQUEST_T1": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_COMPLETE_SIDEQUEST_T2": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH_COMP_WIN_GOLDRUSH": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_DEATH_KAMIKAZE": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_FINAL_ROOM_HARAZUEL": {
+   "confidence": 0.85,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_FIREARM_KILL_T1": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH_FIRST_PARTY_WIPE": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_FLY_BALLOON": {
+   "confidence": 0.85,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_FREE_MONK": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_GOLD_WALLET_T1": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH_GOLD_WALLET_T2": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH_GOLD_WALLET_T3": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH_HERO_STATUE_TRIBUTE_T1": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible",
+    "grind"
+   ]
+  },
+  "ACH_HERO_STATUE_TRIBUTE_T2": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible",
+    "grind"
+   ]
+  },
+  "ACH_HERO_STATUE_TRIBUTE_T3": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible",
+    "grind"
+   ]
+  },
+  "ACH_KILL_BEASTMAN_T1": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH_KILL_CHAOS_BEAST": {
+   "confidence": 0.35,
+   "labels": [
+    "finish",
+    "story",
+    "ending"
+   ]
+  },
+  "ACH_KILL_CRAG_T1": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH_KILL_ENEMY_T1": {
+   "confidence": 0.95,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH_KILL_FISH": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH_KILL_HAG_T1": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH_KILL_IMP_T1": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH_KILL_KRAKEN": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_KILL_MIMIC_T1": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH_KILL_SCOURGE_BANDIT_KING": {
+   "confidence": 0.8,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "ACH_KILL_SCOURGE_COAL_HEART": {
+   "confidence": 0.8,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "ACH_KILL_SCOURGE_DEIMOS": {
+   "confidence": 0.8,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "ACH_KILL_SCOURGE_DISCIPLE": {
+   "confidence": 0.8,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "ACH_KILL_SCOURGE_FOUL_PRIESTESS": {
+   "confidence": 0.8,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "ACH_KILL_SCOURGE_HANGMAN": {
+   "confidence": 0.8,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "ACH_KILL_SCOURGE_LUCKY": {
+   "confidence": 0.8,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "ACH_KILL_SCOURGE_OLD_ONE": {
+   "confidence": 0.8,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "ACH_KILL_SCOURGE_ROYAL_DROLL": {
+   "confidence": 0.8,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "ACH_KILL_SCOURGE_SONGSTRESS": {
+   "confidence": 0.8,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "ACH_KILL_SCOURGE_WITCHDOCTOR": {
+   "confidence": 0.8,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "ACH_KILL_SKELETON_T1": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH_KILL_SNAKES_T1": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH_KILL_SNOWMAN_T1": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH_KILL_THIEF_FLEE": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_KILL_TRICLOPS_T1": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH_LORE_STORE_T1": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACH_LORE_STORE_T2": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible",
+    "grind"
+   ]
+  },
+  "ACH_LORE_STORE_T3": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible",
+    "grind"
+   ]
+  },
+  "ACH_REVIVE": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_STORY_CLEAR_FORGOTTEN_CELLAR": {
+   "confidence": 0.9,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "ACH_STORY_CLEAR_LICHS_CRYPT": {
+   "confidence": 0.9,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "ACH_STORY_COMPLETE_ARMORY": {
+   "confidence": 0.85,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "ACH_STORY_FROSTBITE_DRAGON": {
+   "confidence": 0.9,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "ACH_STORY_FROST_INTRO": {
+   "confidence": 0.9,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "ACH_STORY_JU_COMPLETE": {
+   "confidence": 0.85,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "ACH_STORY_JU_DESERTPATH": {
+   "confidence": 0.85,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "ACH_STORY_JU_JUNGLE": {
+   "confidence": 0.85,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "ACH_STORY_JU_VOLCANOPATH": {
+   "confidence": 0.85,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "ACH_STORY_KILL_CULTIST_CAMP": {
+   "confidence": 0.9,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "ACH_STORY_KILL_MIND_BENDER": {
+   "confidence": 0.9,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "ACH_STORY_KILL_VEXOR_EASY": {
+   "confidence": 0.85,
+   "labels": [
+    "story",
+    "difficulty"
+   ]
+  },
+  "ACH_STORY_KILL_VEXOR_HARD": {
+   "confidence": 0.85,
+   "labels": [
+    "story",
+    "difficulty"
+   ]
+  },
+  "ACH_STORY_KILL_VEXOR_NORMAL": {
+   "confidence": 0.85,
+   "labels": [
+    "story",
+    "difficulty"
+   ]
+  },
+  "ACH_STORY_PA_CLEAR_WATER_TEMPLES": {
+   "confidence": 0.85,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "ACH_STORY_PA_COMPLETE": {
+   "confidence": 0.85,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "ACH_STORY_PA_FIND_CABIN": {
+   "confidence": 0.85,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "ACH_STORY_PA_FIND_SHIP": {
+   "confidence": 0.85,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "ACH_USE_CANDY_T1": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH_USE_HERB_T1": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  }
+ },
+ "appid": 527230,
+ "finish": [
+  "ACH_KILL_CHAOS_BEAST"
+ ],
+ "has_story": true,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

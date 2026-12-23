@@ -1,0 +1,790 @@
+{
+ "achievements": {
+  "abandon_quest": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "abbey_treatment": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "abbey_upgraded": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "all_regions": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ancestors_trinkets": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible",
+    "completionist"
+   ]
+  },
+  "arena_daze_ten_enemies": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "arena_direct_challenge": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "arena_first_arena_played": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "arena_first_heartattack": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "arena_heartattack_150": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "arena_kill_600": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "arena_kill_all_heroes": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "arena_no_damage_win": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "arena_no_trinket_win": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "arena_reach_max_prestige": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "arena_round_one_kill": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "arena_single_hero_kills_all": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "arena_survive_multiple_dd_checks": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "arena_survive_multiple_heartattack": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "arena_ten_perfect_victories": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty",
+    "grind"
+   ]
+  },
+  "arena_win_100": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ashes_to_ashes": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "beast_100": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "blacksmith_upgraded": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "blinders_lifted": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "blue_skies_ahead": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "build_a_district_building": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "build_the_red_hook": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "build_windmill": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "burnout": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "caretaker_goals_complete": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "collect_the_invitation": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "collect_trinket_set": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "cooked_to_perfection": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "darkest_dungeon_party_wipe": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "death_to_maggot": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "death_to_wilbur": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "deaths_door_survived_5_attacks": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "defeat_sleeper": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "defeat_the_brigand_vulf": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "defeat_thing_from_stars": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "dismas_and_reynauld_completed": {
+   "confidence": 0.7,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "dueling_duo": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "eldritch_100": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "entire_roster_has_curse": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "faced_worse": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "first_boss": {
+   "confidence": 0.6,
+   "labels": [
+    "chapter",
+    "story"
+   ]
+  },
+  "first_boss_party_wipe": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "first_heart_attack_death": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "first_hunger_death": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "first_obstacle_death": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "first_party_wipe": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "first_trap_death": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "first_victory": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "four_afflicted": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "four_hero_dodge_miller": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "four_hero_level_6": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "game_complete": {
+   "confidence": 0.95,
+   "labels": [
+    "finish"
+   ]
+  },
+  "game_complete_in_75_weeks": {
+   "confidence": 0.85,
+   "labels": [
+    "finish",
+    "difficulty"
+   ]
+  },
+  "game_complete_ng": {
+   "confidence": 0.8,
+   "labels": [
+    "finish",
+    "completionist",
+    "difficulty"
+   ]
+  },
+  "game_complete_on_default": {
+   "confidence": 0.85,
+   "labels": [
+    "finish",
+    "difficulty"
+   ]
+  },
+  "game_complete_radiant": {
+   "confidence": 0.85,
+   "labels": [
+    "finish",
+    "difficulty"
+   ]
+  },
+  "get_crimson_curse": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "get_crimson_curse_via_contagion": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "guild_upgraded": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "hero_4_skill_upgrade": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "hero_dismissed": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "hollow_reckoning": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "human_100": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "kill_50": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "kill_all_bosses": {
+   "confidence": 0.6,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "kill_an_ally_through_curse": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "kill_boss_with_four_afflicted": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "kill_boss_with_one_hero": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "lining_pocket": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "long_quest": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "lose_a_cursed_hero": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "lose_level_6_hero": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "lost_first_hero": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "lost_in_dust": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "medium_quest": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "merciful_act": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "mouth_of_madness": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "one_hero_level_6": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "one_of_each_hero": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "pavlovian": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "pipe_dream": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "plowshares_to_swords": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "quest_20k_gold": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible",
+    "grind",
+    "chapter"
+   ]
+  },
+  "quest_30_heirloom": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible",
+    "grind",
+    "chapter"
+   ]
+  },
+  "quirk_lock": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "quirk_treatment": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "rainbows_end": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "recruit_a_flagellant": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "rescue_a_prisoner": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "revenant_riposte": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "rogues_gallery": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "shards_well_spent": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible",
+    "completionist"
+   ]
+  },
+  "single_camping_skill": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "single_combat_skill": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "slay_4_champions": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "slay_a_crow": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "slay_a_shambler": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "slay_a_squiffy_with_jester": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "slay_the_baron": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "slay_the_countess": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "slay_the_fanatic": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "slay_the_viscount": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "start_dd_heroes_level_0": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "start_quest_heroes_level_6": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "taste_of_madness": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "tavern_treatment": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "tavern_upgraded": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "ten_victories": {
+   "confidence": 0.7,
+   "labels": [
+    "grind",
+    "chapter"
+   ]
+  },
+  "the_perfection": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty",
+    "grind"
+   ]
+  },
+  "this_is_nothing": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "total_enemies": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "town_fully_upgraded": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "twenty_five_victories": {
+   "confidence": 0.7,
+   "labels": [
+    "grind",
+    "chapter"
+   ]
+  },
+  "unholy_100": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "visit_graveyard": {
+   "confidence": 0.6,
+   "labels": [
+    "story"
+   ]
+  },
+  "walk_500": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "weapon_and_armour_upgraded": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "week_104": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "week_52": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "welcome_home": {
+   "confidence": 0.6,
+   "labels": [
+    "story"
+   ]
+  }
+ },
+ "appid": 262060,
+ "finish": [
+  "game_complete_on_default",
+  "game_complete",
+  "game_complete_in_75_weeks",
+  "game_complete_ng",
+  "game_complete_radiant"
+ ],
+ "has_story": true,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

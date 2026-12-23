@@ -1,0 +1,106 @@
+{
+ "achievements": {
+  "ALL_ORBS": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible",
+    "completionist"
+   ]
+  },
+  "BEAT_THE_GAME": {
+   "confidence": 0.9,
+   "labels": [
+    "finish",
+    "ending",
+    "story"
+   ]
+  },
+  "BIOME_CRYPT": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "BIOME_EXCAVATION_SITE": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "BIOME_RAINFOREST": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "BIOME_SNOWCASTLE": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "BIOME_SNOWCAVE": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "BIOME_VAULT": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "GODS_AFRAID": {
+   "confidence": 0.6,
+   "labels": [
+    "other",
+    "ending"
+   ]
+  },
+  "GODS_ENRAGED": {
+   "confidence": 0.6,
+   "labels": [
+    "other",
+    "ending"
+   ]
+  },
+  "GODS_IMPRESSED": {
+   "confidence": 0.6,
+   "labels": [
+    "other",
+    "ending"
+   ]
+  },
+  "PROGRESS_ENEMIES": {
+   "confidence": 0.9,
+   "labels": [
+    "completionist",
+    "collectible"
+   ]
+  },
+  "PROGRESS_PERKS": {
+   "confidence": 0.9,
+   "labels": [
+    "completionist",
+    "collectible"
+   ]
+  },
+  "PROGRESS_SPELLS": {
+   "confidence": 0.9,
+   "labels": [
+    "completionist",
+    "collectible"
+   ]
+  }
+ },
+ "appid": 881100,
+ "finish": [
+  "BEAT_THE_GAME"
+ ],
+ "has_story": true,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

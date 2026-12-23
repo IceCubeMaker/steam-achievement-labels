@@ -1,0 +1,71 @@
+{
+ "achievements": {
+  "100defused": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "100modulesdisarmed": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "allchallenging": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "allexotic": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "allextreme": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "allmoderate": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "allneedy": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "allthebasics": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "disarmeachmodule": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "firstbomb": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  }
+ },
+ "appid": 341800,
+ "finish": [],
+ "has_story": false,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

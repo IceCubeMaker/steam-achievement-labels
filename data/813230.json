@@ -1,0 +1,153 @@
+{
+ "achievements": {
+  "COLLECT_16_EGGS": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible",
+    "grind"
+   ]
+  },
+  "COLLECT_32_EGGS": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible",
+    "grind",
+    "completionist"
+   ]
+  },
+  "COLLECT_8_EGGS": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible",
+    "grind"
+   ]
+  },
+  "COLLECT_ALL_EGGS": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible",
+    "completionist",
+    "grind"
+   ]
+  },
+  "COLLECT_EGG": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible",
+    "missable"
+   ]
+  },
+  "COLLECT_MAP": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "DEFEAT_CHAMELEON": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible",
+    "missable"
+   ]
+  },
+  "DEFEAT_GHOST_DOG": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible",
+    "missable"
+   ]
+  },
+  "DEFEAT_MANTICORE": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible",
+    "missable"
+   ]
+  },
+  "DEFEAT_OSTRICH": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible",
+    "missable"
+   ]
+  },
+  "DEFEAT_SEAHORSE": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible",
+    "missable"
+   ]
+  },
+  "FIND_RABBIT": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible",
+    "missable"
+   ]
+  },
+  "FLUTE_WARP": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible",
+    "missable"
+   ]
+  },
+  "GET_CRUSHED_BY_CHINCHILLA": {
+   "confidence": 0.6,
+   "labels": [
+    "finish",
+    "ending",
+    "story"
+   ]
+  },
+  "LEAVE_WELL": {
+   "confidence": 0.5,
+   "labels": [
+    "story"
+   ]
+  },
+  "LIGHT_ALL_CANDLES": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible",
+    "missable"
+   ]
+  },
+  "POP_BUBBLES": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "RIDE_FRISBEE": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible",
+    "missable"
+   ]
+  },
+  "TOUCH_SQUIRREL": {
+   "confidence": 0.7,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "YOYO_RIDE": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible",
+    "missable"
+   ]
+  }
+ },
+ "appid": 813230,
+ "finish": [
+  "GET_CRUSHED_BY_CHINCHILLA"
+ ],
+ "has_story": true,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

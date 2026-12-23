@@ -1,0 +1,447 @@
+{
+ "achievements": {
+  "ATTACK_ON_GOLFER": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "A_CUT_ABOVE": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "difficulty"
+   ]
+  },
+  "A_MATTER_OF_HONOR": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "A_WIZARD_DID_IT": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "BEHIND_YOU": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "BERSERKER": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "difficulty"
+   ]
+  },
+  "BEST_SERVED_COLD": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "BRIGHT_IDEA": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "BULLY": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "CAFFEINATED": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "CATLIKE_REFLEXES": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "CLOWNING_AROUND": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "COOLHEADED": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "difficulty"
+   ]
+  },
+  "COUCH_POTATO": {
+   "confidence": 0.85,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "DANGER_CLOSE": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "difficulty"
+   ]
+  },
+  "DOWN_THE_RABBIT_HOLE": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "EARLY_BIRD": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "ENJOYING_THE_WEATHER": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "EXPLORER": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "FAILED_SUCCESSFULLY": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "FIREFIGHTER": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "FROG_LEGS": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "GALAXY_BRAIN": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "GET_DOWN_MR_PRESIDENT": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "GHOST_DRIVER": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "GOALIE": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "GREEN_THUMB": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "GRIZZLED_VETERAN": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "GUNSLINGER": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "HEAD_IN_THE_CLOUDS": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "HIT_A_BRICK_WALL": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "HOARDER": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "HOME_RUN": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "HOW_IS_THAT_EVEN_POSSIBLE": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "ICE_TO_SEE_YOU": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "JUST_A_FLESH_WOUND": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "LION_OF_THE_NORTH": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "LIVING_ON_THE_EDGE": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "difficulty"
+   ]
+  },
+  "LYING_IN_WAIT": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "MOSH_PIT": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "NEVER_GIVE_UP": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "difficulty"
+   ]
+  },
+  "NOW_THATS_SOLDIERING": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "ONE_TRUE_KING": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "difficulty"
+   ]
+  },
+  "ONE_WITH_THE_SHADOWS": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "PACIFIST": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "difficulty"
+   ]
+  },
+  "PHONE_HOME": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "PLAYING_WITH_FIRE": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "PYROMANIAC": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "READY_FOR_THE_BIG_LEAGUES": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "RETURN_TO_SENDER": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "ROAD_RAGE": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "ROCKET_MAN": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "ROCKET_PIROUETTE": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "ROOTED": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "SAFETY_FIRST": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "SNAILS_PACE": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "SWEET_MOVES": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "TARGET_RICH_ENVIRONMENT": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "THERE_CAN_BE_ONLY_ONE": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "difficulty"
+   ]
+  },
+  "TIGER_IN_THE_WOODS": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "TOASTED": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "UNDERWATER_EXPEDITION": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "WALK_THE_PLANK": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  }
+ },
+ "appid": 4069520,
+ "finish": [],
+ "has_story": false,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

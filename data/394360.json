@@ -1,0 +1,1804 @@
+{
+ "achievements": {
+  "30_minutes_of_hel": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "a_bridge_too_far": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "a_fullmetal_brotherhood": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "a_great_hunger": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "a_succulent_chinese_meal": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "aint_like_that_now": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "america_decolonized": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "american_prometheus": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "an_equivalent_exchange": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "and_the_snake_smoked": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "and_you_get_a_canton": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "antischluss": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "anzac": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "around_eurasia_in_80_days": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "arsenal_of_democracy": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "assuming_direct_control": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "at_least_they_run_on_time": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "australia_hungary": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "avenging_the_sack_of_baghdad": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "awake_and_angry": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "backfire": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "bad_ending_the_whole_world_is_now_brazil": {
+   "confidence": 0.85,
+   "labels": [
+    "ending",
+    "other"
+   ]
+  },
+  "bad_romeance": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "balkan_domination": {
+   "confidence": 0.7,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "balkan_problem_solved": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "battle_royale": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "battlecry": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "before_1947": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "better_than_the_szent_istvan": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "bevrijding": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "big_entente": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "brains": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "brentry": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "brexit": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "britzkrieg": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "bullseye": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "by_beer_alone": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "by_merit_alone": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "canada_first": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "caramelldansen": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "cheese_your_fighter": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "chilean_empire": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "cisplatine_war_2": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "cobalt_sea": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "cod_wars": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "collect_all_the_romes": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "congolese_belgium": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "cradle_of_civilization": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "crusader_kings": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "crusader_kings_2": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "crusader_kings_3": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "crusader_kings_4": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "crush_the_dream": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "cut_the_strings": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "czechmate": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "czechoslovaustrohungarian_union": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "dacii": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "dam_it": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "danzig_queen": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "death_or_dishonor_or_cake": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "declare_military_emergency": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "destroyer_of_worlds": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "die_albion": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "district_9": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "do_you_mined": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "doctrine_of_choice": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "dont_die_for_your_country": {
+   "confidence": 0.85,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "draculas_revenge": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "duce_nukedem": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "edelweiss_seedelweiss": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "en_svensk_tiger": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "esti_is_scandi": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "et_tu_paulus": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "everything_is_awesome": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "finnish_him": {
+   "confidence": 0.85,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "first_train_home": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "forge_of_victory": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "freedom_or_death": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "freegypt": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "friend_in_need": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "from_rags_to_admiral_stripes": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "from_tehran_with_love": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "genghis_khant": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "georgia_on_my_mind": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "grand_siam": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "graveyard_of_empires": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "greek_civility": {
+   "confidence": 0.8,
+   "labels": [
+    "missable"
+   ]
+  },
+  "habsburgs_habsburgs_everywhere": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "hail_to_the_king": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "hail_to_the_qing": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "hardly_anything_sevres": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "hispanics_of_the_world_unite": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "history_repeated_itself": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "holy_roman_and_an_empire": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "hoofin_it": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "huge_oslavia": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "hunt_for_the_desert_fox": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "i_am_the_tong_master": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "i_didnt_hear_no_bell": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "i_didnt_vote_for_you": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "i_have_avenged_you_father": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "i_have_the_high_ground": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "i_see_everything": {
+   "confidence": 0.85,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "i_shall_either_find_a_way_or_make_one": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "i_swear_im_not_a_byzantophile": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "im_home": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "im_just_passing_by": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "im_not_locked_in_here_with_you": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "im_playing_both_sides_so_i_always_come_out_on_top": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "islas_malvinas": {
+   "confidence": 0.85,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "istanbul_is_constantinople_again": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "it_has_my_name_on_it": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "its_1812_all_over_again": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "its_all_coming_together": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "its_just_good_business": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "java_script": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "just_proper_gander": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "king_of_what": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "kurdish_achievement": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "kutaci": {
+   "confidence": 0.9,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "lamento_boliviano": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "land_of_fire": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "last_for_a_thousand_years": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "lethal_straight": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "listen_carefully": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "lone_wolf": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "lousy_achievement": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "made_in_china": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "make_a_man_out_of_you": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "man_of_a_thousand_faces": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "manifesting_a_better_tomorrow": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "maphilindia": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "master_infiltrator": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "master_of_war": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "master_puppeteer": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "med_plutonium": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "med_plutonium_2": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "media_mughal": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "mi_casa_es_tu_casa": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "miklos_horthy_and_the_habsburg_prince": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "mine_is_bigger_than_yours": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "monarchy_is_back_in_fashion": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "montezumas_revenge": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "my_ships_dont_lie": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "naval_arms_race": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "neither_death_nor_dishonor": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "new_world_order": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "no_country_for_old_men": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "no_friends_only_family": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "no_more_partitions": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "no_one_crosses_the_finnish_line": {
+   "confidence": 0.85,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "no_one_will_notice_the_difference": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "nobody_expects": {
+   "confidence": 0.8,
+   "labels": [
+    "missable"
+   ]
+  },
+  "nobodys_business_but_the_turks": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "northern_light": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "norway_jose": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "not_a_step_back": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "not_much_fun_in_stalingrad": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "not_today": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "nothing_personal_adolf": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "nothing_wrong_with_our_bloody_ships": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "now_this_is_getting_childish": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "oh_how_the_turntables": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "oil_sheiks": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "old_zealand": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "once_more_mate": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "one_empire": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "one_king_two_crowns": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "one_nation_under_ataturk_indivisible": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "one_step_forward": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "operation_sealion": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "otto-man": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "our_chief_weapon_is_surprise": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "our_other_place_in_the_sun": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "our_words_are_backed": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "panda_monium": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "paradisus_paradoxum": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "party_like_its_1520": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "pesky_greeks": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "peters_pride": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "pinot_noirway": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "pizza_time": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "play_it_again": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "poland_can_into_space": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "poland_peasant_revolution": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "portugal_bffs": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "portugal_macau_my_day": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "premyslids_dream": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "pride_and_extreme_prejudice": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "proactive_defense": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "prussia_of_the_balkans": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "putting_the_raid_on_the_medway_to_shame": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "race_for_germany": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty",
+    "missable"
+   ]
+  },
+  "reconquistadors": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "red_hot_chile_peppers": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "revenge_for_1925": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "revenge_for_the_triple_alliance": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "right_side_up": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "romance_of_the_three_kingdoms": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "rome_mania": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "rule_britannia": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "rumble_in_the_jungle": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "sapmi_united_by_the_fire": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "satisfactory": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "saving_private_bryansk": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "savior_of_the_holy_lands": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "second_times_charm": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "shaken_not_stirred": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "siberian_tiger": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "snakes_on_a_plane": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "somehow_he_has_returned": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "spaak_of_genius": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "spies_trade": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "stalin_how_many_guns_does_he_have": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "steiner": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "sun_tzu_reborn": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "sunrise_invasion": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "sunset_invasion": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "super_heavy_metal": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "swiss_cheese": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "team_america": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "thaifighters": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "thaitanic": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "thats_sikh": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "the_501st_legion": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "the_7th_state": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "the_balkan_powder_keg": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "the_bell_tolls_for_us": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "the_coast_is_clear": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty",
+    "missable"
+   ]
+  },
+  "the_danelaw": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "the_dragon_rises": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "the_dragon_swallowed_the_sun": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "the_empire_strikes_back": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "the_good_the_bad_and_the_weird": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "the_juannines": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "the_legacy_of_cyrus_the_great": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "the_lenin_boys_are_back_in_town": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "the_lion_king": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "the_lion_that_roared": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "the_magic_school_bus": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "the_man_of_medan": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "the_merry_band": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "the_munich_disagreement": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "the_neverending_story": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "the_new_home_of_the_revolution": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "the_people_have_stood_up": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "the_pope_how_many_divisions_does_he_have": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "the_puppetmaster": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "the_red_sea": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "the_return_of_the_king": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "the_revolution_triumphant": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "the_romanovs_laugh_last": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "the_sands_of_time": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "the_soviet_onion": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "the_sun_will_never_set": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "the_true_successor": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "the_weapons_of_the_third_emu_war": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "the_winner_takes_it_all": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "this_achievement_is_cheesy": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "this_achievement_is_dedicated_to_the_brave_soldiers_of": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "this_is_going_to_be_lit": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "this_is_madness": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "this_time_for_africa": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "this_time_it_will_stick": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "time_is_on_our_side": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "to_arms_in_dixie": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "tojo_shot_first": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "totally_not_cool_bromania": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "tour_de_france": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "transport_tycoon": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "treading_the_narrow_path": {
+   "confidence": 0.85,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "true_blitzkrieg": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty",
+    "missable"
+   ]
+  },
+  "true_condor_legion": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "tsar_bomba": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "turing_complete": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "two_arms_against_tyranny": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "underpaid_undersexed_and_under_eisenhower": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "united_netherlands": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "uralic_brothers_united": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "ursal": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "vinland": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "vive_la_france": {
+   "confidence": 0.85,
+   "labels": [
+    "difficulty",
+    "missable"
+   ]
+  },
+  "vive_la_jeune_ecole": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "vojtek_commander": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "walzing_matilda": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "warsaw_liberates_self": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "we_dont_really_like_statistics": {
+   "confidence": 0.85,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "we_will_build_it_in_a_day": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "we_will_rock_you": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "weltpolitik": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "were_putting_the_band_back_together": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "what_would_maniu_think": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "why_die_for_danzig": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "william_wallis": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "woman_in_a_high_castle": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "wunderwaffen": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "you_shall_not_pass": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "you_will_never_kill_me_alive": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  }
+ },
+ "appid": 394360,
+ "finish": [],
+ "has_story": false,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

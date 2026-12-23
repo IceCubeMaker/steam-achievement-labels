@@ -1,0 +1,1520 @@
+{
+ "achievements": {
+  "A_ArtificialOrgans": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "A_AssumingDirectControlPC": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_BacteriaMaster": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "A_BananaSkin": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_BigBang": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_Bingo": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "A_BioweaponMaster": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "A_Boomer": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_BottleSmasher": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_Brainzzzz": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_BreatheDeep": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_BrownStreets": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_BrutalBrexit": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_CallPETA": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_ChineseNuclearRetaliation": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_CompleteBacteria": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "A_CompleteBioWeapon": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "A_CompleteFungus": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "A_CompleteNanoVirus": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "A_CompleteNeurax": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "A_CompleteParasite": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "A_CompletePrion": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "A_CompleteVirus": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "A_ContagionCancelled": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_ContaminatedPackage": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_DeadEnd": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_Disease_Master": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty",
+    "completionist"
+   ]
+  },
+  "A_DontAskMe": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_DueDiligence": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_EvolveYourDisease": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_Exterminape": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_FlashMob": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_FrozenVirus": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "A_Fully_Evolved": {
+   "confidence": 0.9,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "A_FungusMaster": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "A_GettingColder": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_HardBrexit": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_HideAndSeek": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_INeverAskedForThis": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_IllBeBack": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_InsaneBolt": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "A_InvoluntaryWithdrawal": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_IsItABird": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_ItsATrap": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_Jaws": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_LongShot": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_LotteryWinner": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "A_MP_BFF": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "difficulty"
+   ]
+  },
+  "A_MP_BetaInfection": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "A_MP_Brief_Acquaintance": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "A_MP_Comrade_In_Arms": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "A_MP_Friends_With_Benefits": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "difficulty"
+   ]
+  },
+  "A_MP_GeneticChallenger": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "A_MP_GeneticDomination": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "A_MP_NdemicInfection": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "A_MP_Nuclear_Warfare": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "A_MP_One_Night_Stand": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "A_MegabrutalShuffle": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "A_NanovirusMaster": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "A_NecroaMaster": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "A_NeuraxMaster": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "A_NipahVirus": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "A_NoBrexit": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_NormalShuffle": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "A_NotAnotherZombieGame": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "A_NotStarter": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_OinkOink": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_OlympicSpoiler": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_OutbreakLegend": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "A_OutbreakSurvivor": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "A_OutbreakVeteran": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "A_ParasiteMaster": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "A_PatientWho": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_PeerPressure": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_PlagueInSpace": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_PrionMaster": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "A_PublishedScenario": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_RMSWatchList": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_RedRain": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_RevengeOfOsiris": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_Runner": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_RussianNuclearRetaliation": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_Scenario_Master": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "A_SoftBrexit": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_Spitter": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_StalkersDelight": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_Tank": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_Tasty": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_TestThis": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_TheEndPlague": {
+   "confidence": 0.6,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "A_TheGloriousDead": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_TouchscreenTrash": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_TrojanHorse": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_TutorialComplete": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_UhOh": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_UnknownOrigin": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "A_UnlockCheats": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "A_UseYourHead": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_VirusMaster": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "A_WalkingContradiction": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_WhoNeedsBrains": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_WhoNeedsDEET": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_WhoNeedsScience": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_WormFood": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_XenolithAI": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_XenolithSeed": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_XenolithSignal": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_XenolithWin": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_acoltclassic": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_anapeisforlife": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_antivaxxer": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "A_anythingbuttrivial": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_apescreed": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_apestogetherstrong": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "A_apeswillrise": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_attackofthedrones": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_awkward": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_bacteriacured": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_batcave": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_batmobile": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_bioweaponcured": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_blindgenius": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_bloodpets": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_bloodtrumpsall": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_carpejugulum": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_catanyoubelieveit": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_chiroptophobia": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_completeblackdeath": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "A_completecreatedequal": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "A_completeflightclub": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "A_completeglobalwarming": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "A_completegoldenage": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "A_completeiceage": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "A_completemaddcow": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "A_completemirrorearth": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "A_completepirateplague": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "A_completesantaslittlehelper": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "A_completesciencedenial": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "A_completeshutdowneverything": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "A_completesmallpox": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "A_completesovereigndefault": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "A_completeswineflu": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "A_completeteleportation": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "A_completeultimateboardgames": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "A_completevolcanicash": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "A_completewhereiseveryone": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "A_completewhocares": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "A_completexenophobia": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "A_connectthedots": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "A_coopmode": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter",
+    "multiplayer"
+   ]
+  },
+  "A_countcountula": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_darknight": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_dentistsdream": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_diamondskin": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_didimeantodothat": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_district9": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_doitliketheydo": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_doomsdaysave": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_essentialvitamins": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_evacuape": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_evilisapointofview": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_familyfuture": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_filmfanatic": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_filterBubble": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "A_freezethingshappen": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_frozenviruscured": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_funguscured": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_gamegate": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_generationalTensions": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_gladossayshi": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_gosimianfaeces": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_gottahandittoyou": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "A_greatescape": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_greyscale": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_hackJob": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_happyfrogs": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_heartofdarkness": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_highwaytohell": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter",
+    "difficulty"
+   ]
+  },
+  "A_homesweethome": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_humanswerentmeanttofly": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_iamyourfather": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_icefind": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_independenceDay": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_infectingtabletops": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_inittogether": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_iwillfindyou": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_killercombo": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_kindofabigdeal": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_lavagod": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter",
+    "difficulty"
+   ]
+  },
+  "A_likefliesround": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_lochNessMonster": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_luckofthedevil": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_makingHeatWaves": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_makingamends": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_mrpresident": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter",
+    "difficulty"
+   ]
+  },
+  "A_mruniverse": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_nanoviruscured": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_noidea": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_notjustaprettyface": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_notnecroa": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_onTheFence": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_onevisiononepurpose": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "A_onthenaughtylist": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_outoftheblue": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "A_parasitecured": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_partyhard": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_plaguedogs": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_plagueopoly": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_postTruthSociety": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "A_poweroverwhelming": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_prioncured": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_purityofthechosen": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_pusexplosion": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_redaperedemption": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_reportthyneighbour": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_rockbottom": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_rudeawakening": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_rulesareforlosers": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_sadomasicist": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "A_shouldntkeeppets": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_shutdowneverything": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_silentbutdeadly": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_simianmaster": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "A_sinkingfeelings": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_snowway": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_spellingoutsuccess": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_supersparrow": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter",
+    "difficulty"
+   ]
+  },
+  "A_supportbubble": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_sushicrisis": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_takingrisks": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_thecureisalie": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_thefutureisbright": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_therecanbeonlyone": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "A_thetraveller": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_thinningtheherd": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "A_tooCuteToLie": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_twilightlied": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_ultimatechristmas": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_uphilliceskating": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_vampiremaster": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "A_vanhelsingsdoom": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_viruscured": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_waterygrave": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_weLoveFactCheckers": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_weaponx": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_welcometohellmouth": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_welcometothejungle": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_wereheretohelp": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "A_winterhascome": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter",
+    "difficulty"
+   ]
+  },
+  "A_wolfpack": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  }
+ },
+ "appid": 246620,
+ "finish": [],
+ "has_story": false,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

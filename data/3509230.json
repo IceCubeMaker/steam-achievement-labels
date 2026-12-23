@@ -1,0 +1,341 @@
+{
+ "achievements": {
+  "00_ACH_TUTORIAL": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "01_ACH_REACH_3": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "02_ACH_REACH_5": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "03_ACH_WIN": {
+   "confidence": 0.7,
+   "labels": [
+    "other",
+    "chapter"
+   ]
+  },
+  "04_ACH_TILES": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "05_ACH_UPGRADE": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "06_ACH_FULL_BOARD": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "07_ACH_LAND": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "08_ACH_PROMOTION": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "09_ACH_WAIT": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "10_ACH_SELL_PIECE": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "11_ACH_SELL_GAMBIT": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "12_ACH_BUY": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "13_ACH_FALL": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "14_ACH_PHANTOM": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "15_ACH_BLESS": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "16_ACH_GOLD": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "17_ACH_TRAP": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "18_ACH_PROTECT": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "19_ACH_CAPTURE": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "20_ACH_SKIP": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "21_ACH_MAGNUS": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "22_ACH_JUDITH": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "23_ACH_MASK": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "24_ACH_PORTAL": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "25_ACH_CLOCK": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "26_ACH_JAWBY": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "27_ACH_TAL": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "28_ACH_NO_REROLL": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "29_ACH_BILLIONAIRE": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "30_ACH_ROOK_DIFFICULTY": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "31_ACH_KNIGHT_DIFFICULTY": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "32_ACH_BISHOP_DIFFICULTY": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "33_ACH_QUEEN_DIFFICULTY": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "34_ACH_KING_DIFFICULTY": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "35_ACH_FIND": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible",
+    "completionist"
+   ]
+  },
+  "36_ACH_MAGNUS_MISSPLAY": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty",
+    "missable"
+   ]
+  },
+  "37_ACH_LEGENDARY": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "38_ACH_FISHING": {
+   "confidence": 0.8,
+   "labels": [
+    "missable"
+   ]
+  },
+  "39_ACH_REVOLUTION": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "40_ACH_9_KING": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty",
+    "missable"
+   ]
+  },
+  "41_ACH_QUEEN": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "42_ACH_NO_EFFECT": {
+   "confidence": 0.7,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "43_ACH_REACH_6": {
+   "confidence": 0.6,
+   "labels": [
+    "chapter",
+    "missable"
+   ]
+  },
+  "44_ACH_KASPAROV": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter",
+    "missable"
+   ]
+  },
+  "45_ACH_COMPLETIONIST": {
+   "confidence": 0.9,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "47_ACH_SKIP_15": {
+   "confidence": 0.8,
+   "labels": [
+    "grind",
+    "missable"
+   ]
+  },
+  "48_ACH_NO_BLACK": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "49_ACH_NO_WHITE": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "50_ACH_NO_GAMBIT": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty",
+    "missable"
+   ]
+  },
+  "51_ACH_NO_TILE": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty",
+    "missable"
+   ]
+  },
+  "52_ACH_NO_CHESS_PIECE": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty",
+    "missable"
+   ]
+  },
+  "53_ACH_ALL_GAMBIT_UNLOCKED": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible",
+    "completionist"
+   ]
+  }
+ },
+ "appid": 3509230,
+ "finish": [],
+ "has_story": false,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

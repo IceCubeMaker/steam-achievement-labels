@@ -1,0 +1,615 @@
+{
+ "achievements": {
+  "GC_Award_N_01": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "GC_Award_N_02": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "GC_Award_N_03": {
+   "confidence": 0.4,
+   "labels": [
+    "finish",
+    "story"
+   ]
+  },
+  "GC_Award_N_04": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "GC_Award_N_05": {
+   "confidence": 0.6,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "GC_Award_N_06": {
+   "confidence": 0.5,
+   "labels": [
+    "story"
+   ]
+  },
+  "GC_Award_N_07": {
+   "confidence": 0.5,
+   "labels": [
+    "story"
+   ]
+  },
+  "GC_Award_N_08": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "GC_Award_N_09": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "GC_Award_N_10": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GC_Award_N_11": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GC_Award_N_12": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GC_Award_N_13": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GC_Award_N_14": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GC_Award_N_15": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GC_Award_N_16": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GC_Award_N_17": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GC_Award_N_18": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GC_Award_N_19": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GC_Award_N_20": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GC_Award_N_21": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GC_Award_N_22": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GC_Award_N_23": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GC_Award_N_24": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GC_Award_N_25": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GC_Award_N_26": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "GC_Award_N_27": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GC_Award_N_28": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GC_Award_N_29": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GC_Award_N_30": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GC_Award_N_31": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GC_Award_N_32": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GC_Award_N_33": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GC_Award_N_34": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GC_Award_N_35": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GC_Award_N_36": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GC_Award_N_37": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GC_Award_N_38": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GC_Award_N_39": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GC_Award_N_40": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GC_Award_N_41": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GC_Award_N_42": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GC_Award_N_43": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GC_Award_N_44": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "GC_Award_N_45": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GC_Award_N_46": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GC_Award_N_47": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "GC_Award_N_48": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GC_Award_N_49": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GC_Award_N_50": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GC_Award_N_MR_01": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "GC_Award_N_MR_02": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "GC_Award_N_MR_03": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "GC_Award_N_MR_04": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "GC_Award_N_MR_05": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "GC_Award_N_MR_06": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "GC_Award_N_MR_07": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GC_Award_N_MR_08": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "GC_Award_N_MR_09": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GC_Award_N_MR_10": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GC_Award_N_MR_11": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GC_Award_N_MR_12": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GC_Award_N_MR_13": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GC_Award_N_MR_14": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GC_Award_N_MR_15": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "GC_Award_N_MR_16": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "GC_Award_N_MR_17": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GC_Award_N_MR_18": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GC_Award_N_MR_19": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GC_Award_N_MR_20": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GC_Award_N_MR_21": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GC_Award_N_MR_22": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GC_Award_N_MR_23": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "GC_Award_N_MR_24": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GC_Award_N_MR_25": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GC_Award_N_MR_26": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GC_Award_N_MR_27": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GC_Award_N_MR_28": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GC_Award_N_MR_29": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GC_Award_N_MR_30": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GC_Award_N_MR_31": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GC_Award_N_MR_32": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GC_Award_N_MR_33": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GC_Award_N_MR_34": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GC_Award_N_MR_35": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GC_Award_N_MR_36": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GC_Award_N_MR_37": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GC_Award_N_MR_38": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GC_Award_N_MR_39": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "GC_Award_N_MR_40": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GC_Award_N_MR_41": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GC_Award_N_MR_42": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GC_Award_N_MR_43": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GC_Award_N_MR_44": {
+   "confidence": 0.9,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "GC_Award_N_MR_45": {
+   "confidence": 0.9,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "GC_Award_N_MR_46": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "GC_Award_N_MR_47": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GC_Award_N_MR_48": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "GC_Award_N_MR_49": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "GC_Award_N_MR_50": {
+   "confidence": 0.9,
+   "labels": [
+    "completionist"
+   ]
+  }
+ },
+ "appid": 1446780,
+ "finish": [
+  "GC_Award_N_03"
+ ],
+ "has_story": true,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

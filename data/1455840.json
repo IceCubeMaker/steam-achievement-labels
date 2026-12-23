@@ -1,0 +1,521 @@
+{
+ "achievements": {
+  "analyst_00": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "analyst_01": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "analyst_02": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "analyst_03": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "analyst_04": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "analyst_05": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "biomes_00": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "biomes_01": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "biomes_02": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "biomes_03": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "biomes_04": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "biomes_05": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "boat_00": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "boat_01": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "boat_02": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "boat_03": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "deer_00": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "deer_01": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "deer_02": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "deer_03": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "deer_04": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "explorer_00": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "explorer_01": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "explorer_02": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "explorer_03": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "fountain_00": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "fountain_01": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "fountain_02": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "fountain_03": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "granary_00": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "granary_01": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "granary_02": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "granary_03": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "heavyweight_00": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "heavyweight_01": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "heavyweight_02": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "heavyweight_03": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "heavyweight_04": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "heavyweight_05": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "heavyweight_06": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "oldtree_00": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "oldtree_01": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "oldtree_02": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "overachiever_00": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "overachiever_01": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "overachiever_02": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "overachiever_03": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "planner_00": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "planner_01": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "planner_02": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "planner_03": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "planner_04": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "planner_05": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "questmaster_00": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "questmaster_01": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "questmaster_02": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "questmaster_03": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "questmaster_04": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "questmaster_05": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "tower_00": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "tower_01": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "tower_02": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "tower_03": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "tower_04": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "tower_05": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "tower_06": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "train_00": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "train_01": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "train_02": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "train_03": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "watermill_00": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "watermill_01": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "watermill_02": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "watermill_03": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "watermill_04": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "watertrainstation_00": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "watertrainstation_01": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "watertrainstation_02": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "watertrainstation_03": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "watertrainstation_04": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "windmill_00": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "windmill_01": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "windmill_02": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "windmill_03": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "windmill_04": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  }
+ },
+ "appid": 1455840,
+ "finish": [],
+ "has_story": false,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

@@ -1,0 +1,162 @@
+{
+ "achievements": {
+  "ACH_ACCIDENTAL": {
+   "confidence": 0.8,
+   "labels": [
+    "other",
+    "multiplayer"
+   ]
+  },
+  "ACH_ACE": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty",
+    "multiplayer"
+   ]
+  },
+  "ACH_BEEKEEPER": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_CHAMPION": {
+   "confidence": 0.8,
+   "labels": [
+    "grind",
+    "multiplayer"
+   ]
+  },
+  "ACH_DEMON": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_DESTROYER": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_EXPENSIVE": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_FROSTY": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH_HEALER": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_HYPERSONIC": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_IMPENETRABLE": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_INCONTROL": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_JOKER": {
+   "confidence": 0.8,
+   "labels": [
+    "other",
+    "multiplayer"
+   ]
+  },
+  "ACH_PHOENIX": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACH_RADIENT": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_SHARP": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACH_SHIELDMASTERY": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_SHIELDUP": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_STAR": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_TELEPORTER": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_THREE": {
+   "confidence": 0.8,
+   "labels": [
+    "other",
+    "multiplayer"
+   ]
+  },
+  "ACH_TITAN": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH_VICTORY": {
+   "confidence": 0.8,
+   "labels": [
+    "other",
+    "multiplayer"
+   ]
+  },
+  "ACH_WINNER": {
+   "confidence": 0.8,
+   "labels": [
+    "grind",
+    "multiplayer"
+   ]
+  }
+ },
+ "appid": 1557740,
+ "finish": [],
+ "has_story": false,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

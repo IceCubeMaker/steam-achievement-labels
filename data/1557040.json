@@ -1,0 +1,29 @@
+{
+ "achievements": {
+  "PROLOGUE_BRONZE": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "PROLOGUE_GOLD": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "PROLOGUE_SILVER": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  }
+ },
+ "appid": 1557040,
+ "finish": [],
+ "has_story": false,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

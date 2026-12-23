@@ -1,0 +1,216 @@
+{
+ "achievements": {
+  "achievement_01": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "achievement_03": {
+   "confidence": 0.8,
+   "labels": [
+    "missable",
+    "other"
+   ]
+  },
+  "achievement_05": {
+   "confidence": 0.8,
+   "labels": [
+    "grind",
+    "missable"
+   ]
+  },
+  "achievement_06": {
+   "confidence": 0.8,
+   "labels": [
+    "grind",
+    "missable"
+   ]
+  },
+  "achievement_07": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "achievement_08": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "achievement_09": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "achievement_10": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "achievement_11": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "achievement_12": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "achievement_13": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "achievement_14": {
+   "confidence": 0.8,
+   "labels": [
+    "grind",
+    "multiplayer"
+   ]
+  },
+  "achievement_15": {
+   "confidence": 0.8,
+   "labels": [
+    "grind",
+    "multiplayer"
+   ]
+  },
+  "achievement_16": {
+   "confidence": 0.8,
+   "labels": [
+    "grind",
+    "multiplayer"
+   ]
+  },
+  "achievement_17": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty",
+    "multiplayer"
+   ]
+  },
+  "achievement_18": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty",
+    "multiplayer"
+   ]
+  },
+  "achievement_19": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty",
+    "multiplayer"
+   ]
+  },
+  "achievement_21": {
+   "confidence": 0.8,
+   "labels": [
+    "grind",
+    "multiplayer"
+   ]
+  },
+  "achievement_23": {
+   "confidence": 0.8,
+   "labels": [
+    "grind",
+    "multiplayer"
+   ]
+  },
+  "achievement_24": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "missable"
+   ]
+  },
+  "achievement_25": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "achievement_26": {
+   "confidence": 0.8,
+   "labels": [
+    "grind",
+    "missable"
+   ]
+  },
+  "achievement_27": {
+   "confidence": 0.8,
+   "labels": [
+    "grind",
+    "missable"
+   ]
+  },
+  "achievement_28": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "missable"
+   ]
+  },
+  "achievement_29": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "achievement_30": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty",
+    "missable",
+    "multiplayer"
+   ]
+  },
+  "achievement_31": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "missable"
+   ]
+  },
+  "achievement_33": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "achievement_34": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty",
+    "grind"
+   ]
+  },
+  "achievement_35": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "achievement_36": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  }
+ },
+ "appid": 3400930,
+ "finish": [],
+ "has_story": false,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

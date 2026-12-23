@@ -1,0 +1,164 @@
+{
+ "achievements": {
+  "collect_all_stars": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible",
+    "grind"
+   ]
+  },
+  "complete_act_1": {
+   "confidence": 0.9,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "complete_act_2": {
+   "confidence": 0.9,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "complete_act_3": {
+   "confidence": 0.9,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "complete_act_4": {
+   "confidence": 0.9,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "complete_act_5": {
+   "confidence": 0.9,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "complete_act_6": {
+   "confidence": 0.6,
+   "labels": [
+    "finish",
+    "story",
+    "chapter"
+   ]
+  },
+  "complete_all_arcades": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "complete_all_puzzles": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "complete_ancient_adversary": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter",
+    "missable"
+   ]
+  },
+  "complete_arcade": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "complete_arcade_hard": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "complete_enemy_within": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter",
+    "missable"
+   ]
+  },
+  "complete_prologue": {
+   "confidence": 0.9,
+   "labels": [
+    "story",
+    "other"
+   ]
+  },
+  "complete_puzzle": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "create_custom_map": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "play_downloaded_map": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "srank_every_mission": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty",
+    "completionist"
+   ]
+  },
+  "unlock_all_gallery": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible",
+    "completionist"
+   ]
+  },
+  "use_every_groove": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "use_groove": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "win_quickplay": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "win_skirmish": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  }
+ },
+ "appid": 607050,
+ "finish": [
+  "complete_act_6"
+ ],
+ "has_story": true,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

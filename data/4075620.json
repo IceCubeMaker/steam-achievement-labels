@@ -1,0 +1,138 @@
+{
+ "achievements": {
+  "UnlockArcane": {
+   "confidence": 0.85,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "UnlockRogues": {
+   "confidence": 0.85,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "WinAgricultural": {
+   "confidence": 0.85,
+   "labels": [
+    "other"
+   ]
+  },
+  "WinAll21Combos": {
+   "confidence": 0.85,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "WinAll21CombosRank10": {
+   "confidence": 0.85,
+   "labels": [
+    "completionist",
+    "difficulty"
+   ]
+  },
+  "WinAmbassador": {
+   "confidence": 0.85,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "WinChancellor": {
+   "confidence": 0.85,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "WinCitizen": {
+   "confidence": 0.85,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "WinCivic": {
+   "confidence": 0.85,
+   "labels": [
+    "other"
+   ]
+  },
+  "WinCommercial": {
+   "confidence": 0.85,
+   "labels": [
+    "other"
+   ]
+  },
+  "WinConsul": {
+   "confidence": 0.85,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "WinEnvoy": {
+   "confidence": 0.85,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "WinFrontier": {
+   "confidence": 0.85,
+   "labels": [
+    "other"
+   ]
+  },
+  "WinGovernor": {
+   "confidence": 0.85,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "WinIndustrial": {
+   "confidence": 0.85,
+   "labels": [
+    "other"
+   ]
+  },
+  "WinMarine": {
+   "confidence": 0.85,
+   "labels": [
+    "other"
+   ]
+  },
+  "WinMartial": {
+   "confidence": 0.85,
+   "labels": [
+    "other"
+   ]
+  },
+  "WinRegent": {
+   "confidence": 0.85,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "WinViceroy": {
+   "confidence": 0.85,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "WinVillager": {
+   "confidence": 0.85,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "WinYeoman": {
+   "confidence": 0.85,
+   "labels": [
+    "difficulty"
+   ]
+  }
+ },
+ "appid": 4075620,
+ "finish": [],
+ "has_story": false,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

@@ -1,0 +1,307 @@
+{
+ "achievements": {
+  "Kudo_001": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Kudo_002": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Kudo_003": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Kudo_004": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Kudo_005": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Kudo_006": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Kudo_007": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Kudo_008": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Kudo_009": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist",
+    "other"
+   ]
+  },
+  "Kudo_016": {
+   "confidence": 0.9,
+   "labels": [
+    "finish",
+    "story"
+   ]
+  },
+  "Kudo_018": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "Kudo_019": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "Kudo_020": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "Kudo_021": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "Kudo_022": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "Kudo_023": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "Kudo_027": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible",
+    "other"
+   ]
+  },
+  "Kudo_032": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "other"
+   ]
+  },
+  "Kudo_034": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "Kudo_037": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "Kudo_043": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "Kudo_045": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "Kudo_046": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "Kudo_047": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible",
+    "difficulty"
+   ]
+  },
+  "Kudo_051": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible",
+    "grind"
+   ]
+  },
+  "Kudo_052": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible",
+    "completionist"
+   ]
+  },
+  "Kudo_053": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Kudo_054": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Kudo_055": {
+   "confidence": 0.8,
+   "labels": [
+    "grind",
+    "other"
+   ]
+  },
+  "Kudo_056": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "Kudo_057": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Kudo_058": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Kudo_059": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Kudo_066": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "Kudo_082": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "Kudo_083": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Kudo_084": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Kudo_085": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "Kudo_091": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible",
+    "missable"
+   ]
+  },
+  "Kudo_092": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible",
+    "missable"
+   ]
+  },
+  "Kudo_095": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Kudo_096": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty",
+    "completionist"
+   ]
+  },
+  "Kudo_098": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Kudo_099": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "Kudo_104": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "Kudo_105": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Kudo_106": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  }
+ },
+ "appid": 745920,
+ "finish": [
+  "Kudo_016"
+ ],
+ "has_story": true,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

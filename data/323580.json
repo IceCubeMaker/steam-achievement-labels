@@ -1,0 +1,238 @@
+{
+ "achievements": {
+  "fire_kill": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter",
+    "story"
+   ]
+  },
+  "fire_near_death": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "fire_no_damage": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "fire_no_power": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "fire_time_trial": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "global_all_apples": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "global_all_shrines": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "global_completionist": {
+   "confidence": 0.9,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "loot_kill": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter",
+    "story"
+   ]
+  },
+  "loot_no_axe_damage": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "loot_no_damage": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "loot_no_power": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "loot_time_trial": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "nature_kill": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter",
+    "story"
+   ]
+  },
+  "nature_no_damage": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "nature_no_power": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "nature_no_vine_killed": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "nature_time_trial": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "odin_kill": {
+   "confidence": 0.7,
+   "labels": [
+    "finish",
+    "story",
+    "chapter"
+   ]
+  },
+  "odin_no_damage": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "odin_no_power": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "odin_no_spear_destroyed": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "odin_time_trial": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "storm_kill": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter",
+    "story"
+   ]
+  },
+  "storm_no_damage": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "storm_no_ko": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "storm_no_power": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "storm_time_trial": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "valhalla_complete": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "valhalla_no_damage": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist",
+    "difficulty"
+   ]
+  },
+  "valhalla_no_power": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist",
+    "difficulty"
+   ]
+  },
+  "winter_icebergs_only": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "winter_kill": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter",
+    "story"
+   ]
+  },
+  "winter_no_damage": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "winter_no_power": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "winter_time_trial": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  }
+ },
+ "appid": 323580,
+ "finish": [
+  "odin_kill"
+ ],
+ "has_story": true,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

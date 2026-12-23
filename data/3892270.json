@@ -1,0 +1,354 @@
+{
+ "achievements": {
+  "ACH_CHA_F1_BIGSPENDER": {
+   "confidence": 0.6,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_CHA_F1_BLACKJACK": {
+   "confidence": 0.6,
+   "labels": [
+    "chapter",
+    "difficulty"
+   ]
+  },
+  "ACH_CHA_F1_BLACKJACK2": {
+   "confidence": 0.6,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_CHA_F1_CRAPS": {
+   "confidence": 0.6,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_CHA_F1_DUCKRACE": {
+   "confidence": 0.6,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_CHA_F1_HIGHROLLER": {
+   "confidence": 0.6,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_CHA_F1_LUCKYSTREAK": {
+   "confidence": 0.6,
+   "labels": [
+    "chapter",
+    "difficulty"
+   ]
+  },
+  "ACH_CHA_F1_ROULETTE": {
+   "confidence": 0.6,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_CHA_F1_SLOTS": {
+   "confidence": 0.6,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_CHA_F1_WHEELOFFORTUNE": {
+   "confidence": 0.6,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_CHA_F2_BIGSPENDER2": {
+   "confidence": 0.6,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_CHA_F2_CRASH": {
+   "confidence": 0.6,
+   "labels": [
+    "chapter",
+    "difficulty"
+   ]
+  },
+  "ACH_CHA_F2_CROSSYROAD": {
+   "confidence": 0.6,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_CHA_F2_DICE": {
+   "confidence": 0.6,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_CHA_F2_HIGHROLLER2": {
+   "confidence": 0.6,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_CHA_F2_KENO": {
+   "confidence": 0.6,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_CHA_F2_LUCKYSTREAK2": {
+   "confidence": 0.6,
+   "labels": [
+    "chapter",
+    "difficulty"
+   ]
+  },
+  "ACH_CHA_F2_MONEYWHEEL": {
+   "confidence": 0.6,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_CHA_F2_PLINKO": {
+   "confidence": 0.6,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_CHA_F3_BIGSPENDER3": {
+   "confidence": 0.6,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_CHA_F3_CRAPS": {
+   "confidence": 0.6,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_CHA_F3_CROSSYROAD": {
+   "confidence": 0.6,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_CHA_F3_DICE": {
+   "confidence": 0.6,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_CHA_F3_DRAGONTOWER": {
+   "confidence": 0.6,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_CHA_F3_HIGHROLLER3": {
+   "confidence": 0.6,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_CHA_F3_LUCKYSTREAK3": {
+   "confidence": 0.6,
+   "labels": [
+    "chapter",
+    "difficulty"
+   ]
+  },
+  "ACH_CHA_F3_MINESWEEPER": {
+   "confidence": 0.6,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_CHA_F3_POKER": {
+   "confidence": 0.6,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_CHA_F3_WHEELOFFORTUNE": {
+   "confidence": 0.6,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_CHA_F4_BIGSPENDER4": {
+   "confidence": 0.6,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_CHA_F4_BLACKJACK": {
+   "confidence": 0.6,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_CHA_F4_CRASH": {
+   "confidence": 0.6,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_CHA_F4_CROSSYROAD": {
+   "confidence": 0.6,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_CHA_F4_DRAGONTOWER": {
+   "confidence": 0.6,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_CHA_F4_DUCKRACE": {
+   "confidence": 0.6,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_CHA_F4_HIGHROLLER4": {
+   "confidence": 0.6,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_CHA_F4_KENO": {
+   "confidence": 0.6,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_CHA_F4_LUCKYSTREAK4": {
+   "confidence": 0.6,
+   "labels": [
+    "chapter",
+    "difficulty"
+   ]
+  },
+  "ACH_CHA_F4_MINESWEEPER": {
+   "confidence": 0.6,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_CHA_F4_MONEYWHEEL": {
+   "confidence": 0.6,
+   "labels": [
+    "chapter",
+    "difficulty"
+   ]
+  },
+  "ACH_CHA_F4_PLINKO": {
+   "confidence": 0.6,
+   "labels": [
+    "chapter",
+    "difficulty"
+   ]
+  },
+  "ACH_CHA_F4_ROULETTE": {
+   "confidence": 0.6,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_ENDING_COINFLIP_LOST": {
+   "confidence": 0.8,
+   "labels": [
+    "ending"
+   ]
+  },
+  "ACH_ENDING_COINFLIP_WON": {
+   "confidence": 0.5,
+   "labels": [
+    "ending",
+    "finish"
+   ]
+  },
+  "ACH_ENDING_DEBT_PAID": {
+   "confidence": 0.8,
+   "labels": [
+    "ending",
+    "finish"
+   ]
+  },
+  "ACH_MISC_GETHELP": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_MISC_NOTOGAMBLE": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_MISC_PEAK": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_MISC_YESTOGAMBLELOSE": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_MISC_YESTOGAMBLEWIN": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_MONEY_100B": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH_MONEY_100M": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH_MONEY_10B": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH_MONEY_10M": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH_MONEY_1B": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  }
+ },
+ "appid": 3892270,
+ "finish": [
+  "ACH_ENDING_COINFLIP_WON",
+  "ACH_ENDING_DEBT_PAID"
+ ],
+ "has_story": true,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

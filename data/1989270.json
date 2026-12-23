@@ -1,0 +1,821 @@
+{
+ "achievements": {
+  "ACH_ADVERSARY": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACH_ADV_AGILE": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_ADV_BAIT": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_ADV_FREE": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_ADV_NO_DIE": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_ADV_PACIFISM": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ACH_ADV_UNARMED": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ACH_ALONE": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_APOTHEOSIS": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACH_APOTH_BATTLE": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ACH_APOTH_BLIND": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_APOTH_BOUND": {
+   "confidence": 0.5,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACH_APOTH_GRACE": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_APOTH_THREADS": {
+   "confidence": 0.6,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACH_BEAST": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACH_BEAST_AHAB": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_BEAST_DISSOLVE": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACH_BEAST_DUSTIN": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_BEAST_FIGHT": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_BEAST_FLIGHT": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_BEAST_FREEZE": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_CAGE": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACH_CAGE_DROP": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_CAGE_FREE": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_CAGE_RIDDLE": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_CAGE_TRAP": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_CLARITY": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACH_CREDITS": {
+   "confidence": 0.95,
+   "labels": [
+    "finish",
+    "ending"
+   ]
+  },
+  "ACH_DAMSEL": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACH_DAMSEL_DEREAL": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACH_DAMSEL_DEREALIZE": {
+   "confidence": 0.6,
+   "labels": [
+    "finish",
+    "ending"
+   ]
+  },
+  "ACH_DAMSEL_FREE": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACH_DAMSEL_SLAY": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_DEN": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACH_DEN_COUP": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_DEN_EAT": {
+   "confidence": 0.5,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACH_DEN_LION": {
+   "confidence": 0.5,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACH_DEN_STARVE": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_DEN_STRIKE": {
+   "confidence": 0.5,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACH_DRAGON": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACH_DRAGON_ABANDON": {
+   "confidence": 0.7,
+   "labels": [
+    "missable"
+   ]
+  },
+  "ACH_DRAGON_FREE": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACH_DRAGON_FUSE": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_DRAGON_FUSE_HEART": {
+   "confidence": 0.5,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACH_DRAGON_LOOP": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_DRAGON_OOPS": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_END_CABIN": {
+   "confidence": 0.7,
+   "labels": [
+    "finish",
+    "ending"
+   ]
+  },
+  "ACH_END_FREE1": {
+   "confidence": 0.7,
+   "labels": [
+    "finish",
+    "ending"
+   ]
+  },
+  "ACH_END_FREE2": {
+   "confidence": 0.7,
+   "labels": [
+    "finish",
+    "ending"
+   ]
+  },
+  "ACH_END_LOOP": {
+   "confidence": 0.7,
+   "labels": [
+    "finish",
+    "ending"
+   ]
+  },
+  "ACH_END_SLAY": {
+   "confidence": 0.8,
+   "labels": [
+    "finish",
+    "ending"
+   ]
+  },
+  "ACH_END_SLAY_ALT": {
+   "confidence": 0.8,
+   "labels": [
+    "finish",
+    "ending"
+   ]
+  },
+  "ACH_END_VOID": {
+   "confidence": 0.7,
+   "labels": [
+    "finish",
+    "ending"
+   ]
+  },
+  "ACH_EXORCIST_III": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_FURY": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACH_FURY_FREE": {
+   "confidence": 0.5,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACH_FURY_HEART": {
+   "confidence": 0.5,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACH_FURY_SAD_SLAY": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_FURY_TOWER": {
+   "confidence": 0.5,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACH_FURY_UNARMED": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ACH_GALLERY_FIXED": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACH_GOOD": {
+   "confidence": 0.85,
+   "labels": [
+    "finish",
+    "ending"
+   ]
+  },
+  "ACH_GOOD2": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACH_GRAY_BURN": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACH_GRAY_DROWN": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACH_GREY_DAMSEL": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACH_GREY_PRISONER": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACH_HAPPY": {
+   "confidence": 0.6,
+   "labels": [
+    "finish",
+    "ending"
+   ]
+  },
+  "ACH_HAPPY_DANCE": {
+   "confidence": 0.5,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACH_HAPPY_FLAMES": {
+   "confidence": 0.6,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACH_HAPPY_GAMES": {
+   "confidence": 0.6,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACH_HAPPY_SHADOWS": {
+   "confidence": 0.6,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACH_HAPPY_SLAY": {
+   "confidence": 0.6,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACH_MIRROR1": {
+   "confidence": 0.6,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACH_MIRROR2": {
+   "confidence": 0.6,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACH_MIRROR3": {
+   "confidence": 0.6,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACH_MIRROR4": {
+   "confidence": 0.6,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACH_MIRROR5": {
+   "confidence": 0.6,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACH_MIRRORQUEST": {
+   "confidence": 0.6,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACH_MIRROR_BREAK": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACH_MOUND_WAIT": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACH_NEEDLE": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACH_NIGHTMARE": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACH_NIGHT_FALL": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_NIGHT_FREE": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACH_NIGHT_MONOLITH": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACH_NIGHT_STUCK": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACH_PASSENGER": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACH_PRISONER_FREE": {
+   "confidence": 0.6,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACH_PRISONER_FULL": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACH_PRISONER_HEAD": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACH_PRISONER_RESTLESS": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACH_PRISONER_SLAY": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_PRISONER_STUCK": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACH_RAZOR": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACH_RAZORHEART": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACH_RAZOR_FINAL": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACH_RAZOR_PACIFISM": {
+   "confidence": 0.5,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ACH_SOULS": {
+   "confidence": 0.6,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACH_SPECTRE": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACH_SPECTRE_EXORCIST": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_SPECTRE_HEART": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACH_SPECTRE_HITCH": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_STRANGER": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACH_STRANGER_FINISH": {
+   "confidence": 0.5,
+   "labels": [
+    "story",
+    "ending"
+   ]
+  },
+  "ACH_STRANGE_END": {
+   "confidence": 0.6,
+   "labels": [
+    "ending"
+   ]
+  },
+  "ACH_THORN": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACH_THORN_ABANDON": {
+   "confidence": 0.7,
+   "labels": [
+    "missable"
+   ]
+  },
+  "ACH_THORN_KISS": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_THORN_LEAF": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACH_THORN_TRAP": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACH_TOWER": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACH_TOWER_OBEDIENT": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACH_TOWER_SLAY": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACH_TOWER_WITNESS": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACH_VOID1": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACH_VOID2": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACH_VOID3": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACH_VOID4": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACH_VOID5": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACH_WILD_FREE": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACH_WILD_NERVES": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACH_WILD_RIFT": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACH_WILD_WOUND": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACH_WITCH": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACH_WITCH_ABANDON": {
+   "confidence": 0.7,
+   "labels": [
+    "missable"
+   ]
+  },
+  "ACH_WITCH_ATTACK": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACH_WITCH_BETRAY": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACH_WITCH_FOOL": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_WITCH_SACRIFICE": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACH_WRAITH": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  }
+ },
+ "appid": 1989270,
+ "finish": [
+  "ACH_CREDITS",
+  "ACH_GOOD",
+  "ACH_END_LOOP",
+  "ACH_END_VOID",
+  "ACH_END_SLAY",
+  "ACH_END_SLAY_ALT",
+  "ACH_END_FREE1",
+  "ACH_END_FREE2",
+  "ACH_END_CABIN",
+  "ACH_DAMSEL_DEREALIZE",
+  "ACH_HAPPY"
+ ],
+ "has_story": true,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

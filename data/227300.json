@@ -1,0 +1,698 @@
+{
+ "achievements": {
+  "5_jobs_in_a_row": {
+   "confidence": 0.8,
+   "labels": [
+    "grind",
+    "difficulty"
+   ]
+  },
+  "999_km_with_each_brand": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "aca_book3": {
+   "confidence": 0.6,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "aca_consecutive": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "aca_first": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "aca_interior": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "aca_manual_transmission": {
+   "confidence": 0.6,
+   "labels": [
+    "grind"
+   ]
+  },
+  "aca_no_forward": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "aca_pass_conditions": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "aca_stars": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "aca_stars_consecutive": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "aca_truck_driving": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ba_concrete": {
+   "confidence": 0.6,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ba_farm": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ba_industry": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ba_job_countries": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ba_to_russia": {
+   "confidence": 0.6,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ba_visit_cities": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "be_black_sea": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "be_blke_ferry": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "be_border_crossings": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "be_express": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "be_istanbul_jobs": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "be_landmarks": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "be_visit_cities": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "bus_job_satisfaction": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "bus_jobs_consecutive": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "bus_jobs_owned_distance": {
+   "confidence": 0.6,
+   "labels": [
+    "grind"
+   ]
+  },
+  "bus_skills": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "buy_truck_online": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "bw_coastline": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "bw_cutscenes": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "bw_ore_caravans": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "bw_pristina_bijelo_polje": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "bw_visit_cities": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "daily_profit": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "discover_all_agencies": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "fr_airports": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "fr_landmarks": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "fr_nucplants": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "fr_truckstop": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "fr_visit_cities": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "fr_visit_corsica": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "garage_in_every_city": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "garages_in_hq_country": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "gr_cutscenes": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "gr_hotels": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "gr_marble": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "gr_olive": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "gr_visit_cities": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "hc_1000xps": {
+   "confidence": 0.6,
+   "labels": [
+    "grind"
+   ]
+  },
+  "hc_250t5jobs": {
+   "confidence": 0.6,
+   "labels": [
+    "grind"
+   ]
+  },
+  "hc_allcargos": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "hc_firstjob": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "hc_threeperf": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ib_a_coruna": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ib_container_ports": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ib_cutscenes": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ib_shipyards": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ib_solar_power_plants": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ib_visit_cities": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "is_cutscenes": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "is_ringroad": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "is_sheep": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "is_visit_cities": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "it_garages": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "it_quarry": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "it_roads_to_rome": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "it_shipyards": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "it_visit_cities": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "it_visit_sardinia": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "it_volcanoes": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "job_15_companies": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "job_2000_km": {
+   "confidence": 0.6,
+   "labels": [
+    "grind"
+   ]
+  },
+  "job_all_trailer_types": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "job_no_ferry": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "job_urgent": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "jobs_20k_xp": {
+   "confidence": 0.6,
+   "labels": [
+    "grind"
+   ]
+  },
+  "jobs_30_cargo": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "large_garage_productivity": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "map_discover_100": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible",
+    "grind"
+   ]
+  },
+  "map_discover_60": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible",
+    "grind"
+   ]
+  },
+  "maxed_male_female": {
+   "confidence": 0.6,
+   "labels": [
+    "grind"
+   ]
+  },
+  "metallic_multi_color_paint": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "pc_cutscenes": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "pc_polar_circle": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "pc_salm_fillet": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "pc_visit_cities": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "perfect_delivery": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "productivity_all_garages": {
+   "confidence": 0.6,
+   "labels": [
+    "grind"
+   ]
+  },
+  "quick_travel_to_hq": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "sc_container_ports": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "sc_cows_to_farm": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "sc_deliver_marinas": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "sc_oresund_bridge": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "sc_quarries_cargo": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "sc_scania_cargo": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "sc_visit_cities": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "sc_volvo_cargo": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "st_all_cargos": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "st_all_routes": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "st_cat_785c": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "st_first_cargo": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "st_mass": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "st_no_damage": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "st_pilot_boat": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "st_silo": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "unload_difficulty": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "use_all_ports": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "use_automatic_parking": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "use_boat": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "use_gas_station": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "use_rest_stop": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "use_train": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  }
+ },
+ "appid": 227300,
+ "finish": [],
+ "has_story": false,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

@@ -1,0 +1,769 @@
+{
+ "achievements": {
+  "aa_aleph_null": {
+   "confidence": 0.6,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "aa_alice": {
+   "confidence": 0.6,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "aa_cube": {
+   "confidence": 0.7,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "aa_helia": {
+   "confidence": 0.6,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "aa_lamento_mori": {
+   "confidence": 0.7,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "aa_lenna": {
+   "confidence": 0.6,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "aa_morgante": {
+   "confidence": 0.6,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "aa_puppet": {
+   "confidence": 0.7,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "aa_tower": {
+   "confidence": 0.7,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "ability_climb": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "ability_dash": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "ability_flight": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "ability_fusion_radar": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ability_glide": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "ability_magnetism": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "ability_swim": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "bootleg_air": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "bootleg_astral": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "bootleg_beast": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "bootleg_earth": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "bootleg_fire": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "bootleg_glass": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "bootleg_glitter": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "bootleg_ice": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "bootleg_lightning": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "bootleg_metal": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "bootleg_plant": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "bootleg_plastic": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "bootleg_poison": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "bootleg_water": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "captain_buffy": {
+   "confidence": 0.8,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "captain_cleeo": {
+   "confidence": 0.8,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "captain_codey": {
+   "confidence": 0.8,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "captain_cybil": {
+   "confidence": 0.8,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "captain_dreadful": {
+   "confidence": 0.8,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "captain_gladiola": {
+   "confidence": 0.8,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "captain_heather": {
+   "confidence": 0.8,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "captain_judas": {
+   "confidence": 0.8,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "captain_lodestein": {
+   "confidence": 0.8,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "captain_skip": {
+   "confidence": 0.8,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "captain_wallace": {
+   "confidence": 0.8,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "captain_zedd": {
+   "confidence": 0.8,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "defeat_ghost": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "defeat_ianthe": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "ending": {
+   "confidence": 0.7,
+   "labels": [
+    "finish",
+    "ending"
+   ]
+  },
+  "gambit_win": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "ghostly_win": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "head_skip": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "intermission": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "investigate_rumor": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "kuneko_altars_1": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "kuneko_altars_2": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "kuneko_altars_3": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "kuneko_altars_4": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "maxed_tape_species_120": {
+   "confidence": 0.9,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "met_npc_amber": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "met_npc_magikrab": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "met_npc_merline": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "noticeboard_100": {
+   "confidence": 0.9,
+   "labels": [
+    "grind",
+    "completionist"
+   ]
+  },
+  "noticeboard_20": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "noticeboard_5": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "noticeboard_50": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "observe_species_120": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible",
+    "grind"
+   ]
+  },
+  "obtain_bansheep": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "obtain_candevil": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "obtain_magikrab": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "obtain_rare_sticker": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "obtain_rumor": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "obtain_species_10": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "obtain_species_100": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible",
+    "grind"
+   ]
+  },
+  "obtain_species_120": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible",
+    "grind"
+   ]
+  },
+  "obtain_species_20": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "obtain_species_50": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible",
+    "grind"
+   ]
+  },
+  "offices_cleared_1": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "offices_cleared_2": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "offices_cleared_3": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "offices_cleared_4": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "offices_cleared_5": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "orb_fusion": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "overworld_chunks": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "partner_dog": {
+   "confidence": 0.9,
+   "labels": [
+    "story"
+   ]
+  },
+  "partner_eugene": {
+   "confidence": 0.9,
+   "labels": [
+    "story"
+   ]
+  },
+  "partner_felix": {
+   "confidence": 0.9,
+   "labels": [
+    "story"
+   ]
+  },
+  "partner_kayleigh": {
+   "confidence": 0.9,
+   "labels": [
+    "story"
+   ]
+  },
+  "partner_meredith": {
+   "confidence": 0.9,
+   "labels": [
+    "story"
+   ]
+  },
+  "partner_viola": {
+   "confidence": 0.9,
+   "labels": [
+    "story"
+   ]
+  },
+  "preemptive_win": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "quest_dog_complete": {
+   "confidence": 0.9,
+   "labels": [
+    "story"
+   ]
+  },
+  "quest_eugene_complete": {
+   "confidence": 0.9,
+   "labels": [
+    "story"
+   ]
+  },
+  "quest_felix1": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "quest_felix_complete": {
+   "confidence": 0.9,
+   "labels": [
+    "story"
+   ]
+  },
+  "quest_hoylake": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "quest_kayleigh1": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "quest_kayleigh_complete": {
+   "confidence": 0.9,
+   "labels": [
+    "story"
+   ]
+  },
+  "quest_meredith1": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "quest_meredith_complete": {
+   "confidence": 0.9,
+   "labels": [
+    "story"
+   ]
+  },
+  "quest_overtime": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "quest_sunny": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "quest_viola1": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "quest_viola_complete": {
+   "confidence": 0.9,
+   "labels": [
+    "story"
+   ]
+  },
+  "relationship_level_5_dog": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "relationship_level_5_eugene": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "relationship_level_5_felix": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "relationship_level_5_kayleigh": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "relationship_level_5_meredith": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "relationship_level_5_viola": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "remaster": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "reopened_stations_all": {
+   "confidence": 0.7,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "reopened_stations_final": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "rogue_fusion": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "rogue_fusion_10": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "rogue_fusion_20": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "rogue_fusion_5": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "rogue_fusion_50": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "romantic_relationship": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "sign_up_rangers": {
+   "confidence": 0.9,
+   "labels": [
+    "story"
+   ]
+  },
+  "song_parts_8": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "swarm_fusion": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "train_frankie": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "train_vin": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "traveling_merchant": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "tutorial": {
+   "confidence": 0.9,
+   "labels": [
+    "story"
+   ]
+  },
+  "unstable_fusion": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  }
+ },
+ "appid": 1321440,
+ "finish": [
+  "ending"
+ ],
+ "has_story": true,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

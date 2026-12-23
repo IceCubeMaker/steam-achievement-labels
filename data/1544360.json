@@ -1,0 +1,148 @@
+{
+ "achievements": {
+  "ACH_ARTHOUSE_01": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACH_ARTHOUSE_02": {
+   "confidence": 0.8,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "ACH_ARTHOUSE_03": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACH_ARTHOUSE_04": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_ARTHOUSE_05": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACH_ARTHOUSE_06": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACH_ARTHOUSE_07": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACH_ARTHOUSE_08": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACH_ARTHOUSE_09": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACH_ARTHOUSE_10": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACH_ARTHOUSE_11": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACH_ARTHOUSE_12": {
+   "confidence": 0.95,
+   "labels": [
+    "finish",
+    "story",
+    "ending"
+   ]
+  },
+  "ACH_ARTHOUSE_14": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_ARTHOUSE_15": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_ARTHOUSE_16": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACH_ARTHOUSE_17": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_ARTHOUSE_18": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_ARTHOUSE_19": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACH_ARTHOUSE_20": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_ARTHOUSE_21": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_ARTHOUSE_22": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "ACH_FTUE": {
+   "confidence": 0.8,
+   "labels": [
+    "story"
+   ]
+  }
+ },
+ "appid": 1544360,
+ "finish": [
+  "ACH_ARTHOUSE_12"
+ ],
+ "has_story": true,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

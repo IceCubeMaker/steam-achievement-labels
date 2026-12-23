@@ -1,0 +1,412 @@
+{
+ "achievements": {
+  "CATAPULT_KILL_UNIT": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "CLUBBER_KILL_UNIT": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "FINISH_ALL": {
+   "confidence": 0.9,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "FINISH_ALL_NO_DEFEAT": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty",
+    "completionist"
+   ]
+  },
+  "FINISH_DYNASTY": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "FINISH_DYNASTY_NO_DEFEAT": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "FINISH_FANTASY_EVIL": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "FINISH_FANTASY_EVIL_NO_DEFEAT": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "FINISH_FANTASY_GOOD": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "FINISH_FANTASY_GOOD_NO_DEFEAT": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "FINISH_LEGACY": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "FINISH_LEGACY_NO_DEFEAT": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "FINISH_NO_POSSESS": {
+   "confidence": 0.85,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "FINISH_PIRATE": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "FINISH_PIRATE_NO_DEFEAT": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "FINISH_RENAISSANCE": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "FINISH_RENAISSANCE_NO_DEFEAT": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "FINISH_SIMULATION": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "FINISH_SIMULATION_NO_DEFEAT": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "FINISH_SPOOKY": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "FINISH_SPOOKY_NO_DEFEAT": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "FINISH_THE_ADVENTURE": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "FINISH_THE_ADVENTURE_NO_DEFEAT": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "FINISH_THE_CHALLENGE": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "FINISH_THE_CHALLENGE_NO_DEFEAT": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "FINISH_THE_INTRODUCTION": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "FINISH_THE_INTRODUCTION_NO_DEFEAT": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "FINISH_WILD_WEST": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "FINISH_WILD_WEST_NO_DEFEAT": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "FLY_MAMMOTH": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "FLY_UNIT": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "FREEZE_ICE_GIANT": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "HWACHA_KILL_MAMMOTH": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "KILL_GODS": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "KNIGHT_KILL_VAMPIRE": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "LOSE_STREAK": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "QUICKDRAW_KILL_UNIT": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "TREEGIANT_KILL_UNIT": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "TWISTED_TWISTER": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "UNLOCKED_ALL_LEGACY": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible",
+    "completionist"
+   ]
+  },
+  "UNLOCKED_ALL_SECRET": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible",
+    "completionist"
+   ]
+  },
+  "WIN_ALL_ANCIENT": {
+   "confidence": 0.85,
+   "labels": [
+    "completionist",
+    "collectible"
+   ]
+  },
+  "WIN_ALL_FANTASY_EVIL": {
+   "confidence": 0.85,
+   "labels": [
+    "completionist",
+    "collectible"
+   ]
+  },
+  "WIN_ALL_FANTASY_GOOD": {
+   "confidence": 0.85,
+   "labels": [
+    "completionist",
+    "collectible"
+   ]
+  },
+  "WIN_ALL_FARMER": {
+   "confidence": 0.85,
+   "labels": [
+    "completionist",
+    "collectible"
+   ]
+  },
+  "WIN_ALL_LEGACY": {
+   "confidence": 0.85,
+   "labels": [
+    "completionist",
+    "collectible"
+   ]
+  },
+  "WIN_ALL_MEDIEVAL": {
+   "confidence": 0.85,
+   "labels": [
+    "completionist",
+    "collectible"
+   ]
+  },
+  "WIN_ALL_PIRATE": {
+   "confidence": 0.85,
+   "labels": [
+    "completionist",
+    "collectible"
+   ]
+  },
+  "WIN_ALL_RENAISSANCE": {
+   "confidence": 0.85,
+   "labels": [
+    "completionist",
+    "collectible"
+   ]
+  },
+  "WIN_ALL_SECRET": {
+   "confidence": 0.85,
+   "labels": [
+    "completionist",
+    "collectible"
+   ]
+  },
+  "WIN_ALL_SPOOKY": {
+   "confidence": 0.85,
+   "labels": [
+    "completionist",
+    "collectible"
+   ]
+  },
+  "WIN_ALL_TRIBAL": {
+   "confidence": 0.85,
+   "labels": [
+    "completionist",
+    "collectible"
+   ]
+  },
+  "WIN_ALL_VIKING": {
+   "confidence": 0.85,
+   "labels": [
+    "completionist",
+    "collectible"
+   ]
+  },
+  "WIN_ALL_WILDWEST": {
+   "confidence": 0.85,
+   "labels": [
+    "completionist",
+    "collectible"
+   ]
+  },
+  "WIN_CLERGY": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "WIN_EQUAL_ARMIES": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "WIN_HALF_BUDGET": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "WIN_NO_DAMAGE": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "WIN_NO_DAMAGE_PROGRESSIVE": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty",
+    "grind"
+   ]
+  },
+  "WIN_SINGLE_MUSKETEER": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "WIN_SINLGE_REAPER": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "WIN_SINLGE_UNIT": {
+   "confidence": 0.85,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "WIN_TANK": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ZEUS_KILL_UNITS": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  }
+ },
+ "appid": 508440,
+ "finish": [],
+ "has_story": true,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

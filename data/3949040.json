@@ -1,0 +1,600 @@
+{
+ "achievements": {
+  "ACH_BREAKOUT_4_ICECUBES": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_BRING_AUSTIN": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible",
+    "missable"
+   ]
+  },
+  "ACH_COLLECT_ALL_COSMETICS_MABUTTS": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible",
+    "completionist"
+   ]
+  },
+  "ACH_COLLECT_ALL_COSMETICS_SNOW": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible",
+    "completionist"
+   ]
+  },
+  "ACH_CONNECT_50_PLANKS": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH_COOK_MOOSE": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_DEFUSE_MINE": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_DESTROY_HELICOPTER": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_DIE_25_TIMES": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH_DRINK_100_BEERS": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH_DRIVE_1KM_WITH_SINGLE_TURBO_FUEL": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ACH_HEADSHOT_10_SNOWBALLS": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_ICECUBE_MONSTER": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_LEVEL3_01": {
+   "confidence": 0.6,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "ACH_LEVEL3_02": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_LEVEL3_03": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_LEVEL3_04": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH_LEVEL3_05": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_LEVEL3_06": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_LEVEL3_07": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_LEVEL3_08": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible",
+    "completionist"
+   ]
+  },
+  "ACH_LEVEL3_09": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible",
+    "completionist"
+   ]
+  },
+  "ACH_LEVEL3_10": {
+   "confidence": 0.85,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_LEVEL3_11": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_LEVEL3_12": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_LEVEL3_13": {
+   "confidence": 0.85,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_LEVEL3_14": {
+   "confidence": 0.85,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_LEVEL3_15": {
+   "confidence": 0.85,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_LEVEL3_16": {
+   "confidence": 0.85,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH_LEVEL3_17": {
+   "confidence": 0.85,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_LEVEL3_18": {
+   "confidence": 0.85,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_LISTEN_ALL_TAPES_MABUTTS": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible",
+    "completionist"
+   ]
+  },
+  "ACH_LISTEN_ALL_TAPES_SNOW": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible",
+    "completionist"
+   ]
+  },
+  "ACH_REACH_CHECKPOINT_1": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_REACH_CHECKPOINT_10": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_REACH_CHECKPOINT_11": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_REACH_CHECKPOINT_12": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_REACH_CHECKPOINT_13": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_REACH_CHECKPOINT_14": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_REACH_CHECKPOINT_15": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_REACH_CHECKPOINT_16": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_REACH_CHECKPOINT_2": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_REACH_CHECKPOINT_3": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_REACH_CHECKPOINT_4": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_REACH_CHECKPOINT_5": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_REACH_CHECKPOINT_6": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_REACH_CHECKPOINT_7": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_REACH_CHECKPOINT_8": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_REACH_CHECKPOINT_9": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_REACH_CHECKPOINT_LEVEL3_1": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_REACH_CHECKPOINT_LEVEL3_10": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_REACH_CHECKPOINT_LEVEL3_11": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_REACH_CHECKPOINT_LEVEL3_12": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_REACH_CHECKPOINT_LEVEL3_13": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_REACH_CHECKPOINT_LEVEL3_14": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_REACH_CHECKPOINT_LEVEL3_15": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_REACH_CHECKPOINT_LEVEL3_16": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_REACH_CHECKPOINT_LEVEL3_17": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_REACH_CHECKPOINT_LEVEL3_2": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_REACH_CHECKPOINT_LEVEL3_20": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_REACH_CHECKPOINT_LEVEL3_21": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_REACH_CHECKPOINT_LEVEL3_22": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_REACH_CHECKPOINT_LEVEL3_3": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_REACH_CHECKPOINT_LEVEL3_4": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_REACH_CHECKPOINT_LEVEL3_5": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_REACH_CHECKPOINT_LEVEL3_6": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_REACH_CHECKPOINT_LEVEL3_7": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_REACH_CHECKPOINT_LEVEL3_8": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_REACH_CHECKPOINT_LEVEL3_9": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_REACH_CHECKPOINT_SNOW_1": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_REACH_CHECKPOINT_SNOW_10": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_REACH_CHECKPOINT_SNOW_11": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_REACH_CHECKPOINT_SNOW_12": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_REACH_CHECKPOINT_SNOW_13": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_REACH_CHECKPOINT_SNOW_2": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_REACH_CHECKPOINT_SNOW_3": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_REACH_CHECKPOINT_SNOW_4": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_REACH_CHECKPOINT_SNOW_5": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_REACH_CHECKPOINT_SNOW_6": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_REACH_CHECKPOINT_SNOW_7": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_REACH_CHECKPOINT_SNOW_8": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_REACH_CHECKPOINT_SNOW_9": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_REACH_CREDITS": {
+   "confidence": 0.9,
+   "labels": [
+    "finish",
+    "story",
+    "ending"
+   ]
+  },
+  "ACH_REACH_CREDITS_LEVEL3": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter",
+    "ending"
+   ]
+  },
+  "ACH_REACH_CREDITS_SNOW": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter",
+    "ending"
+   ]
+  },
+  "ACH_REMOTE_COMMANDER": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH_RV_ON_TURD_MOUNTAIN": {
+   "confidence": 0.85,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_SMOKE_512_CIGARETTES": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH_SNOWBALL_LEOPARD": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_SWEEP_5_MINES": {
+   "confidence": 0.85,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ACH_THROW_15_NITROGLYCERIN": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH_TRAVEL_500M_TRACTOR_TUBE": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_USE_100_SCRAPS": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH_USE_10_SNOW_CHAINS": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH_USE_20_EPIPENS": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACH_VEHICLE_TRHOWN_BY_SNOW_MONSTER": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  }
+ },
+ "appid": 3949040,
+ "finish": [
+  "ACH_REACH_CREDITS"
+ ],
+ "has_story": true,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

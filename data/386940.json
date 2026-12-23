@@ -1,0 +1,202 @@
+{
+ "achievements": {
+  "A_New_Friend_Appears": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "Animal_Cruelty": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Archer": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Back_to_the_Basics": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "Building_A_Community": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible",
+    "completionist"
+   ]
+  },
+  "Clutch_Performer": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "Comeback_Kid": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Craftsperson": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "Droppin_Bills": {
+   "confidence": 0.85,
+   "labels": [
+    "other"
+   ]
+  },
+  "Engineer": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "Full_Wardrobe": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible",
+    "completionist"
+   ]
+  },
+  "Gettin_Fancy": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "Gettin_the_Hang_of_It": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Goon": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Greedy_McGreedster": {
+   "confidence": 0.85,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "Magellan": {
+   "confidence": 0.85,
+   "labels": [
+    "chapter",
+    "completionist"
+   ]
+  },
+  "Neat_and_Nimble": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Necromancer_Dancer": {
+   "confidence": 0.85,
+   "labels": [
+    "other"
+   ]
+  },
+  "Not_So_Sharp": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "Seasoned_Vet": {
+   "confidence": 0.95,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Showoff": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "Solo_Master": {
+   "confidence": 0.85,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Space_Time_Cadet": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Spaghetti_Award": {
+   "confidence": 0.85,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Takin_On_the_World": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "Techie": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "Threat_to_Public_Security": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Trappist": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Ultimate_Expert": {
+   "confidence": 0.95,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Wilhelm_Audition": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Young_Explorer": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  }
+ },
+ "appid": 386940,
+ "finish": [],
+ "has_story": false,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

@@ -1,0 +1,105 @@
+{
+ "achievements": {
+  "PORTAL_BEAT_2ADVANCEDMAPS": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "PORTAL_BEAT_4ADVANCEDMAPS": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "PORTAL_BEAT_6ADVANCEDMAPS": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "completionist"
+   ]
+  },
+  "PORTAL_BEAT_GAME": {
+   "confidence": 0.95,
+   "labels": [
+    "finish"
+   ]
+  },
+  "PORTAL_DETACH_ALL_CAMERAS": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "PORTAL_ESCAPE_TESTCHAMBERS": {
+   "confidence": 0.6,
+   "labels": [
+    "story"
+   ]
+  },
+  "PORTAL_GET_ALLBRONZE": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "PORTAL_GET_ALLGOLD": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty",
+    "completionist"
+   ]
+  },
+  "PORTAL_GET_ALLSILVER": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "PORTAL_GET_PORTALGUNS": {
+   "confidence": 0.9,
+   "labels": [
+    "story"
+   ]
+  },
+  "PORTAL_HIT_TURRET_WITH_TURRET": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "PORTAL_INFINITEFALL": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "PORTAL_KILL_COMPANIONCUBE": {
+   "confidence": 0.7,
+   "labels": [
+    "missable"
+   ]
+  },
+  "PORTAL_LONGJUMP": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "PORTAL_TRANSMISSION_RECEIVED": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  }
+ },
+ "appid": 2012840,
+ "finish": [
+  "PORTAL_BEAT_GAME"
+ ],
+ "has_story": true,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

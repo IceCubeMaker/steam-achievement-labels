@@ -1,0 +1,213 @@
+{
+ "achievements": {
+  "AllJobs": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "CollectAllAmmo": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "CollectAllChest": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible",
+    "completionist"
+   ]
+  },
+  "CollectAllHeart": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "CollectAllIngredient": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible",
+    "completionist"
+   ]
+  },
+  "CollectAllPouch": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible",
+    "completionist"
+   ]
+  },
+  "CollectAllSamAbility": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "CollectAllWeaponUp": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible",
+    "completionist"
+   ]
+  },
+  "CollectFoodAll": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "CollectGachaAll": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible",
+    "completionist"
+   ]
+  },
+  "CollectGachaFirst": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "CollectGachaHalf": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "CollectRecipeAll": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible",
+    "completionist"
+   ]
+  },
+  "CollectRecipeFirst": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "FightCooperation": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "FightStoneKill": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "MainEndCH1": {
+   "confidence": 0.9,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "MainEndCH2": {
+   "confidence": 0.9,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "MainEndCH3": {
+   "confidence": 0.9,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "MainEndCH4": {
+   "confidence": 0.9,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "MainEndCH5": {
+   "confidence": 0.9,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "MainEndCH6": {
+   "confidence": 0.9,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "MainEndCH7": {
+   "confidence": 0.9,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "MainEndCH8": {
+   "confidence": 0.95,
+   "labels": [
+    "finish",
+    "ending",
+    "story",
+    "chapter"
+   ]
+  },
+  "MiniEndFake": {
+   "confidence": 0.8,
+   "labels": [
+    "ending",
+    "story"
+   ]
+  },
+  "MiniEndTrue": {
+   "confidence": 0.9,
+   "labels": [
+    "ending",
+    "completionist",
+    "story"
+   ]
+  },
+  "NPC100": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible",
+    "completionist"
+   ]
+  },
+  "NPC50": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "SaltBug": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "SideQuests": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  }
+ },
+ "appid": 977880,
+ "finish": [
+  "MainEndCH8"
+ ],
+ "has_story": true,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

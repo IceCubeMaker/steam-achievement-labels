@@ -1,0 +1,736 @@
+{
+ "achievements": {
+  "Builders: A for Effort": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Builders: Arise Ye Workers": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "Builders: Before Christmass": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "Builders: Bonus Pater Familias": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "Builders: Builder": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "Builders: Ducks in a Row": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "Builders: Emission reduction": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "Builders: Fisher King": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "Builders: Iron man (The Last Autumn)": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "Builders: It was me": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "Builders: Messrs Gabriel": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Builders: No Crunch": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "Builders: Not great, not terrible": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "Builders: One More Day Syndrome": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Builders: Perfectionist": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "Builders: Survivor mode": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "Builders: Watchtower": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "Builders: Waterfront": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Builders: Weathering the Storm": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "Builders: Winter Ready": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "Economy: Advanced designs": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "Economy: Autonomous city": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "Economy: Better than London": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "Economy: Built to serve": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "Economy: Carnivore": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "Economy: Central heating": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "Economy: Charcoaled": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "Economy: City of man": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Economy: City of steam": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Economy: Expats": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "Economy: Holy heal": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "Economy: Hyperefficient": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "Economy: Oxbridge": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "Economy: Power overwhelming": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "Economy: Sattelites": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "Economy: Summoning Shai Hulud": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "Economy: Unqualified labor": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "Economy: Urban planner": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Economy: Vegetarian": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "Economy: Worse than London": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "Endless: A Tomb for Memories": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "Endless: Backup Plan": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Endless: By the Sweat of their Brow": {
+   "confidence": 0.7,
+   "labels": [
+    "grind",
+    "difficulty"
+   ]
+  },
+  "Endless: Clever Negotiator": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Endless: Endless Slave Driver": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Endless: Endless Social Activist": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Endless: Full House": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Endless: Hi Marek": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty",
+    "missable"
+   ]
+  },
+  "Endless: Hyde Park Corner": {
+   "confidence": 0.5,
+   "labels": [
+    "collectible",
+    "completionist"
+   ]
+  },
+  "Endless: Let There Be Light": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Endless: Marathon Extreme": {
+   "confidence": 0.9,
+   "labels": [
+    "grind",
+    "difficulty"
+   ]
+  },
+  "Endless: Marathon Hard": {
+   "confidence": 0.9,
+   "labels": [
+    "grind",
+    "difficulty"
+   ]
+  },
+  "Endless: Marathon Medium": {
+   "confidence": 0.9,
+   "labels": [
+    "grind",
+    "difficulty"
+   ]
+  },
+  "Endless: Master Archivist": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "Endless: Notting Hollow": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Endless: Rise of the Machines": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Endless: There was no Waldo": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "Endless: Ultramarathon Extreme": {
+   "confidence": 0.9,
+   "labels": [
+    "grind",
+    "difficulty"
+   ]
+  },
+  "Endless: Ultramarathon Hard": {
+   "confidence": 0.9,
+   "labels": [
+    "grind",
+    "difficulty"
+   ]
+  },
+  "Endless: Ultramarathon Medium": {
+   "confidence": 0.9,
+   "labels": [
+    "grind",
+    "difficulty"
+   ]
+  },
+  "Endless: Walk on the Grass": {
+   "confidence": 0.5,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "New Home: Banksy": {
+   "confidence": 0.8,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "New Home: Compassionate": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "New Home: Golden path": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty",
+    "missable"
+   ]
+  },
+  "New Home: Iron mam": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty",
+    "chapter"
+   ]
+  },
+  "New Home: Leader": {
+   "confidence": 0.7,
+   "labels": [
+    "finish",
+    "story",
+    "chapter"
+   ]
+  },
+  "New Home: Lost souls": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "New Home: My turn to speak": {
+   "confidence": 0.6,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "New Home: Negotiator": {
+   "confidence": 0.7,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "New Home: Survivor mode": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "New Home: The Iron savior": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "New Home: The savior": {
+   "confidence": 0.6,
+   "labels": [
+    "chapter",
+    "difficulty"
+   ]
+  },
+  "New Home: United": {
+   "confidence": 0.6,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "Reconquest: All Your Base Are Connect To Us": {
+   "confidence": 0.7,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "Reconquest: Bald Mountain": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "Reconquest: First Steps": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Reconquest: Frostland Explorer": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "Reconquest: I Feel Lucky": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty",
+    "missable"
+   ]
+  },
+  "Reconquest: Iron Man (On the Edge)": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "Reconquest: On the Edge Survivor": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "Reconquest: Slave Driver": {
+   "confidence": 0.7,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "Reconquest: Social Activist": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Reconquest: The Babysitter": {
+   "confidence": 0.6,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "Reconquest: The Contractor": {
+   "confidence": 0.6,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "Reconquest: The Defender of the Oppressed": {
+   "confidence": 0.6,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "Reconquest: The Gardener": {
+   "confidence": 0.6,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "Reconquest: This is New London, Over": {
+   "confidence": 0.6,
+   "labels": [
+    "story"
+   ]
+  },
+  "Reconquest: Unforgiven": {
+   "confidence": 0.6,
+   "labels": [
+    "missable"
+   ]
+  },
+  "Reconquest: We are In This Together": {
+   "confidence": 0.6,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "Reconquest: You Had To Do It": {
+   "confidence": 0.6,
+   "labels": [
+    "missable",
+    "other"
+   ]
+  },
+  "Refugee: Iron man (Refugees)": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "Refugee: Refugee": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "Refugee: Search and rescue": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "Refugee: The Union": {
+   "confidence": 0.6,
+   "labels": [
+    "chapter",
+    "missable"
+   ]
+  },
+  "Refugee: Uknown Ship": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible",
+    "missable"
+   ]
+  },
+  "Refugees: Survivor mode": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "Society: Bad at politics": {
+   "confidence": 0.7,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "Society: Bread and games": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "Society: Consolation prize": {
+   "confidence": 0.8,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "Society: Once more into the breach": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "Society: Politician": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Society: Promised land": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "Society: The scientific method": {
+   "confidence": 0.6,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "Society: The scientific method, vol 2": {
+   "confidence": 0.6,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "Tech Haven: Everybody lived for once": {
+   "confidence": 0.5,
+   "labels": [
+    "chapter",
+    "missable"
+   ]
+  },
+  "Tech Haven: Iron man (Tech Haven)": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty",
+    "chapter"
+   ]
+  },
+  "Tech Haven: Preserver": {
+   "confidence": 0.6,
+   "labels": [
+    "chapter",
+    "missable"
+   ]
+  },
+  "Tech Haven: Sprinter": {
+   "confidence": 0.6,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "Tech Haven: Survivor mode": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "Tech Haven: Technocrat": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "Winterhome: All children on board": {
+   "confidence": 0.6,
+   "labels": [
+    "chapter",
+    "missable"
+   ]
+  },
+  "Winterhome: Full Dreadnought": {
+   "confidence": 0.6,
+   "labels": [
+    "completionist",
+    "missable"
+   ]
+  },
+  "Winterhome: Iron man (Winterhome)": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "Winterhome: Survivor mode": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "Winterhome: Winterhome": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  }
+ },
+ "appid": 323190,
+ "finish": [
+  "New Home: Leader"
+ ],
+ "has_story": true,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

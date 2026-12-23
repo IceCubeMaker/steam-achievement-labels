@@ -1,0 +1,171 @@
+{
+ "achievements": {
+  "Achiv_Better": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "Achiv_BloodyMess": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Achiv_BulletHell": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Achiv_Butterhands": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Achiv_ChosenOne": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Achiv_CloseAndPersonal": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Achiv_Faster": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "Achiv_FitnessClub": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Achiv_GgEz": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "Achiv_Harder": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "Achiv_ItsHighNoon": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Achiv_MindBlown": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Achiv_NewPerspective": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "Achiv_NiceCombo": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Achiv_NoSweat": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "Achiv_Rougelike": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "Achiv_Savage": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Achiv_SliceAndDice": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Achiv_TakeYourTime": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "Achiv_TooCoolToLook": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Achiv_TreasureHunter": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible",
+    "completionist"
+   ]
+  },
+  "Achiv_TriggerHappy": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Achiv_WhatsWrongWithYou": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "Achiv_WhoNeedsGuns": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "Achiv_YouAreNowFree": {
+   "confidence": 0.8,
+   "labels": [
+    "finish",
+    "story"
+   ]
+  },
+  "Achiv_YouArePrepared": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  }
+ },
+ "appid": 617830,
+ "finish": [
+  "Achiv_YouAreNowFree"
+ ],
+ "has_story": true,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

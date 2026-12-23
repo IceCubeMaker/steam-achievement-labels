@@ -1,0 +1,156 @@
+{
+ "achievements": {
+  "ACH_LEVEL_0_ESCAPE": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_LEVEL_0_ESCAPE_PURGATORY": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty",
+    "chapter"
+   ]
+  },
+  "ACH_LEVEL_1_ESCAPE": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_LEVEL_1_ESCAPE_PURGATORY": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty",
+    "chapter"
+   ]
+  },
+  "ACH_LEVEL_232_ESCAPE": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter",
+    "collectible"
+   ]
+  },
+  "ACH_LEVEL_232_ESCAPE_PURGATORY": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty",
+    "chapter"
+   ]
+  },
+  "ACH_LEVEL_2_ESCAPE": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_LEVEL_2_ESCAPE_PURGATORY": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty",
+    "chapter"
+   ]
+  },
+  "ACH_LEVEL_37_ESCAPE": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_LEVEL_37_ESCAPE_PURGATORY": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty",
+    "chapter"
+   ]
+  },
+  "ACH_LEVEL_3_ESCAPE": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_LEVEL_3_ESCAPE_PURGATORY": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty",
+    "chapter"
+   ]
+  },
+  "ACH_LEVEL_4_ESCAPE": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_LEVEL_4_ESCAPE_PURGATORY": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty",
+    "chapter"
+   ]
+  },
+  "ACH_LEVEL_6_ESCAPE": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_LEVEL_6_ESCAPE_PURGATORY": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty",
+    "chapter"
+   ]
+  },
+  "ACH_LEVEL_FUN_ESCAPE": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_LEVEL_FUN_ESCAPE_PURGATORY": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty",
+    "chapter"
+   ]
+  },
+  "ACH_LEVEL_NEG1_ESCAPE": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter",
+    "collectible"
+   ]
+  },
+  "ACH_LEVEL_NEG1_ESCAPE_PURGATORY": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty",
+    "chapter"
+   ]
+  },
+  "ACH_LEVEL_RUN_ESCAPE": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACH_LEVEL_RUN_ESCAPE_PURGATORY": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty",
+    "chapter"
+   ]
+  }
+ },
+ "appid": 2141730,
+ "finish": [],
+ "has_story": false,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

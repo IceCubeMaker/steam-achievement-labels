@@ -1,0 +1,96 @@
+{
+ "achievements": {
+  "ACH_ABSURDISM": {
+   "confidence": 0.5,
+   "labels": [
+    "ending"
+   ]
+  },
+  "ACH_ARGUE": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_COLLATERAL": {
+   "confidence": 0.4,
+   "labels": [
+    "ending"
+   ]
+  },
+  "ACH_DEJABUS": {
+   "confidence": 0.5,
+   "labels": [
+    "ending"
+   ]
+  },
+  "ACH_DEONTOLOGY": {
+   "confidence": 0.7,
+   "labels": [
+    "ending",
+    "story"
+   ]
+  },
+  "ACH_EPISTEMOLOGY": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACH_OMNI": {
+   "confidence": 0.5,
+   "labels": [
+    "ending"
+   ]
+  },
+  "ACH_PHILOSOPHER": {
+   "confidence": 0.7,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "ACH_ROMANTIC": {
+   "confidence": 0.5,
+   "labels": [
+    "ending"
+   ]
+  },
+  "ACH_SOLUTION": {
+   "confidence": 0.6,
+   "labels": [
+    "finish",
+    "story"
+   ]
+  },
+  "ACH_TRUEDEONTOLOGY": {
+   "confidence": 0.6,
+   "labels": [
+    "ending",
+    "completionist"
+   ]
+  },
+  "ACH_TRUEUTILITARIANISM": {
+   "confidence": 0.6,
+   "labels": [
+    "ending",
+    "completionist"
+   ]
+  },
+  "ACH_UTILITARIANISM": {
+   "confidence": 0.7,
+   "labels": [
+    "ending",
+    "story"
+   ]
+  }
+ },
+ "appid": 3219410,
+ "finish": [
+  "ACH_SOLUTION"
+ ],
+ "has_story": true,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

@@ -1,0 +1,103 @@
+{
+ "achievements": {
+  "ACH_ART": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible",
+    "completionist"
+   ]
+  },
+  "ACH_BRIG": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ACH_CHECKMATE": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_CHECKMATE?": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ACH_CLOUD": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ACH_HANGMAN": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_ICBM": {
+   "confidence": 0.85,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ACH_LELOUCH": {
+   "confidence": 0.85,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_SCHOLAR": {
+   "confidence": 0.85,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ACH_SET": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible",
+    "completionist"
+   ]
+  },
+  "ACH_STALEMATE": {
+   "confidence": 0.85,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_STONEWALL": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ACH_THREE": {
+   "confidence": 0.85,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_TRIPLE": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ACH_WITS": {
+   "confidence": 0.6,
+   "labels": [
+    "grind"
+   ]
+  }
+ },
+ "appid": 3830210,
+ "finish": [],
+ "has_story": false,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

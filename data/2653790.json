@@ -1,0 +1,27 @@
+{
+ "achievements": {
+  "ACH_0": {
+   "confidence": 0.8,
+   "labels": [
+    "finish",
+    "ending"
+   ]
+  },
+  "ACH_1": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible",
+    "completionist"
+   ]
+  }
+ },
+ "appid": 2653790,
+ "finish": [
+  "ACH_0"
+ ],
+ "has_story": true,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

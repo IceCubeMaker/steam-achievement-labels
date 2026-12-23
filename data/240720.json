@@ -1,0 +1,33 @@
+{
+ "achievements": {
+  "ASCENDED_LOTS": {
+   "confidence": 0.9,
+   "labels": [
+    "grind",
+    "completionist"
+   ]
+  },
+  "ASCENDED_ONCE": {
+   "confidence": 0.9,
+   "labels": [
+    "finish"
+   ]
+  },
+  "ASCENDED_TWICE": {
+   "confidence": 0.8,
+   "labels": [
+    "grind",
+    "completionist"
+   ]
+  }
+ },
+ "appid": 240720,
+ "finish": [
+  "ASCENDED_ONCE"
+ ],
+ "has_story": true,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

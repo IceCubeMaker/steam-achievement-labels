@@ -1,0 +1,82 @@
+{
+ "achievements": {
+  "clock_run": {
+   "confidence": 0.5,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "kill_tutorial": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "pointclicker_basic": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "pointclicker_expert": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "progress_complete": {
+   "confidence": 0.85,
+   "labels": [
+    "finish",
+    "story"
+   ]
+  },
+  "progress_csec": {
+   "confidence": 0.9,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "progress_entropy": {
+   "confidence": 0.9,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "rude_response": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "secret_path_complete": {
+   "confidence": 0.6,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "themeswitch_run": {
+   "confidence": 0.95,
+   "labels": [
+    "other"
+   ]
+  },
+  "trace_close": {
+   "confidence": 0.85,
+   "labels": [
+    "difficulty"
+   ]
+  }
+ },
+ "appid": 365450,
+ "finish": [
+  "progress_complete"
+ ],
+ "has_story": true,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

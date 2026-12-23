@@ -1,0 +1,175 @@
+{
+ "achievements": {
+  "10ConvoysDelivered_DLC1": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "10PortalPairsAllUsed_DLC1": {
+   "confidence": 0.7,
+   "labels": [
+    "other",
+    "difficulty"
+   ]
+  },
+  "20ConvoysDelivered": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "20ConvoysDelivered_DLC1": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "30ConvoysDelivered_DLC1": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "40ConvoysDelivered": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "60ConvoysDelivered": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ChapterFiveAccomplished": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ChapterFourAccomplished": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ChapterOneAccomplished": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "other"
+   ]
+  },
+  "ChapterOneAccomplished_DLC1": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ChapterSixAccomplished": {
+   "confidence": 0.5,
+   "labels": [
+    "finish",
+    "story",
+    "chapter"
+   ]
+  },
+  "ChapterThreeAccomplished": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ChapterThreeAccomplished_DLC1": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ChapterTwoAccomplished": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ChapterTwoAccomplished_DLC1": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "CrashTestDummies": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "CrashTestDummies1_DLC1": {
+   "confidence": 0.6,
+   "labels": [
+    "grind",
+    "missable"
+   ]
+  },
+  "CrashTestDummies2_DLC1": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "FirstTurretDestroyed": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "GotSomeValidationProblems_DLC1": {
+   "confidence": 0.6,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "PortalBackAndForthXTimes": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "PortalTransitions01": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "PortalTransitions02": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "SamePortalXTransitions": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "SameVehicleBouncedXTimes": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  }
+ },
+ "appid": 684410,
+ "finish": [
+  "ChapterSixAccomplished"
+ ],
+ "has_story": true,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

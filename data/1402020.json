@@ -1,0 +1,68 @@
+{
+ "achievements": {
+  "096FACE": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "096PICTURE": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "173DIES": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "3DGLASSES": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "999CANDY": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "BEATAPOLLYON": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "BEATGAME": {
+   "confidence": 0.8,
+   "labels": [
+    "finish",
+    "story"
+   ]
+  },
+  "LOADSAVE": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "TESLADEATH": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  }
+ },
+ "appid": 1402020,
+ "finish": [
+  "BEATGAME"
+ ],
+ "has_story": true,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

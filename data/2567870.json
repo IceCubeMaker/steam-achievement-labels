@@ -1,0 +1,111 @@
+{
+ "achievements": {
+  "HELLCLIFFS_ACHIEVEMENT": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "LAVA_ACHIEVEMENT": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty",
+    "completionist"
+   ]
+  },
+  "OVERTHEBUILDINGS_ACHIEVEMENT": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "THEASIANSHRINE_ACHIEVEMENT": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "THECARRACE_ACHIEVEMENT": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "THECITY_ACHIEVEMENT": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "THEDEITIES_ACHIEVEMENT": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "THEGARDEN_ACHIEVEMENT": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "THEHARBOR_ACHIEVEMENT": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "THEMYSTERIOUSCAVE_ACHIEVEMENT": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "THESUBWAYSTATION_ACHIEVEMENT": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "THETEMPLE_ACHIEVEMENT": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "THEWAREHOUSE_ACHIEVEMENT": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "TIME_ACHIEVEMENT": {
+   "confidence": 0.8,
+   "labels": [
+    "finish",
+    "difficulty"
+   ]
+  },
+  "UNDERWORLD_ACHIEVEMENT": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "WINGS_ACHIEVEMENT": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  }
+ },
+ "appid": 2567870,
+ "finish": [
+  "TIME_ACHIEVEMENT"
+ ],
+ "has_story": true,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

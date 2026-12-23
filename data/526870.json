@@ -1,0 +1,283 @@
+{
+ "achievements": {
+  "BUILD_FOUNDATIONS": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "BUILT_CONVEYOR_BELT": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "BUILT_MANUFACTURERS": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "BUILT_SPACE_ELEVATOR": {
+   "confidence": 0.85,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "COMPLETE_ALL_RESEARCH_TREES": {
+   "confidence": 0.9,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "COMPLETE_FIRST_RESEARCH_TREE": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "COMPLETE_GAMEPHASE1": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "COMPLETE_GAMEPHASE2": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "COMPLETE_GAMEPHASE3": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "COMPLETE_GAMEPHASE4": {
+   "confidence": 0.9,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "COMPLETE_GAMEPHASE5": {
+   "confidence": 0.95,
+   "labels": [
+    "finish",
+    "story",
+    "ending"
+   ]
+  },
+  "COMPLETE_ONBOARDING": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "DESTROY_FOLIAGE": {
+   "confidence": 0.95,
+   "labels": [
+    "grind"
+   ]
+  },
+  "DRINK_COFFEE": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "ENTERED_CYBERWAGON": {
+   "confidence": 0.85,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "FLOOR_IS_LAVA": {
+   "confidence": 0.85,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "FUSE_RESET": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "GATHERED_ALL_SLUG_TYPES": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible",
+    "completionist"
+   ]
+  },
+  "GATHERED_HARDDRIVES": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible",
+    "grind"
+   ]
+  },
+  "JUMPED_ON_SPACE_GIRAFFE": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "KNOCKED_CREATURE_WITH_VEHICLE": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "NUM_PLAYER_KNOCKED_OVER": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "PETTED_MANTA": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "PICKED_UP_BOOMTAPE": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "PICKED_UP_CONSUMABLES": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "PICKED_UP_FIRST_MERCER": {
+   "confidence": 0.95,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "PICKED_UP_FIRST_SOMERSLOOP": {
+   "confidence": 0.95,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "PICKED_UP_SLUG": {
+   "confidence": 0.95,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "PICKED_UP_X_MERCER": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible",
+    "grind"
+   ]
+  },
+  "PICKED_UP_X_SOMERSLOOP": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible",
+    "grind"
+   ]
+  },
+  "PIPELINE_PLACED": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "PLACED_PORTABLE_MINER": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "PRINTED_COUPON": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "PURCHASED_NUT": {
+   "confidence": 0.85,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "RAILWAY_PLACED": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "REACHED_HIGHEST_PEAK": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "REACH_MAX_WORLD_HEIGHT": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "SETUP_TRAIN_SCHEDULE": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "SURVIVED_FALL_1HP": {
+   "confidence": 0.9,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "TAMED_LIZARD_DOGGO": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "TOO_FAST": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "UNLOCK_ALL_MILESTONES": {
+   "confidence": 0.9,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "UNLOCK_FIRST_ALT_RECIPE": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "VISIT_STARTING_BIOMES": {
+   "confidence": 0.85,
+   "labels": [
+    "other"
+   ]
+  }
+ },
+ "appid": 526870,
+ "finish": [
+  "COMPLETE_GAMEPHASE5"
+ ],
+ "has_story": true,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

@@ -1,0 +1,236 @@
+{
+ "achievements": {
+  "backingSerenity": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "bgCells": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "bgGrid": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "bgInfinity": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "bgRipple": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible",
+    "grind"
+   ]
+  },
+  "bgSoup": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "bgStars": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "bgTransparent": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "bgVortex": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty",
+    "collectible",
+    "grind"
+   ]
+  },
+  "challengeMode": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "charCheat": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "charLaser": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "charMage": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "charMelee": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "charPointer": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "charSwarm": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "cursorInfected": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "cursorRainbow": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "cursorSword": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "friend": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "musicBreak": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "musicChill": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "musicShatter": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "skinConstellation": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "skinCrown": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "skinHector": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "skinXD": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "timedMode": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "windowCute": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "windowMacos10": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "windowMacos11": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "windowMacosClassic": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "windowShard": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "windowVaporwave": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "windowWin31": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "windowWin98": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "windowWinXP": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  }
+ },
+ "appid": 2726450,
+ "finish": [],
+ "has_story": false,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

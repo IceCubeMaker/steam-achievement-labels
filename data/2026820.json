@@ -1,0 +1,370 @@
+{
+ "achievements": {
+  "ACHIEVEMENT_RELEASE_AK_ENEMY_15HP": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ACHIEVEMENT_RELEASE_BREAK_25_GLASS": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACHIEVEMENT_RELEASE_COLLECT_8_RELICS": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACHIEVEMENT_RELEASE_COMPLETE_30CHALLENGES_TOTAL": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACHIEVEMENT_RELEASE_COMPLETE_5CHALLENGES_RUN": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACHIEVEMENT_RELEASE_DEAL_25_DAMAGE": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACHIEVEMENT_RELEASE_DEAL_999_DAMAGE": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACHIEVEMENT_RELEASE_DEAL_99_DAMAGE": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACHIEVEMENT_RELEASE_DEFEAT_100_ENEMIES": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACHIEVEMENT_RELEASE_DEFEAT_2ENEMIES_1HIT": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACHIEVEMENT_RELEASE_DEFEAT_AREA1BOSS_ULTIMATEKILL": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ACHIEVEMENT_RELEASE_DEFEAT_AREA2BOSS_ULTIMATEKILL": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ACHIEVEMENT_RELEASE_DEFEAT_BOSS_CHEF": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACHIEVEMENT_RELEASE_DEFEAT_BOSS_DUKE": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACHIEVEMENT_RELEASE_DEFEAT_BOSS_MANTISDUO": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACHIEVEMENT_RELEASE_DEFEAT_BOSS_QUEENBEE": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACHIEVEMENT_RELEASE_DEFEAT_BOSS_RAIN": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACHIEVEMENT_RELEASE_DEFEAT_BOSS_SCORPION": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACHIEVEMENT_RELEASE_DEFEAT_FIRST_ENEMY": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACHIEVEMENT_RELEASE_DEFEAT_ROACH_NOAK": {
+   "confidence": 0.7,
+   "labels": [
+    "missable"
+   ]
+  },
+  "ACHIEVEMENT_RELEASE_DIE_FIRST_TIME": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACHIEVEMENT_RELEASE_FILL_ALL_BOARD": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACHIEVEMENT_RELEASE_MAXLEVEL_ALLCHARACTERS": {
+   "confidence": 0.8,
+   "labels": [
+    "grind",
+    "completionist"
+   ]
+  },
+  "ACHIEVEMENT_RELEASE_POTION_CODEX": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "ACHIEVEMENT_RELEASE_REACH_AREA_2": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACHIEVEMENT_RELEASE_REACH_AREA_3": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACHIEVEMENT_RELEASE_REACH_FINAL_BATTLE": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACHIEVEMENT_RELEASE_REACH_LOOP1_ENDLESS": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "ACHIEVEMENT_RELEASE_REACH_LOOP2_ENDLESS": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "ACHIEVEMENT_RELEASE_REMOVE_INITIAL_RELIC": {
+   "confidence": 0.7,
+   "labels": [
+    "missable"
+   ]
+  },
+  "ACHIEVEMENT_RELEASE_SPEND_1000_COINS": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACHIEVEMENT_RELEASE_SPEND_300_COINS": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACHIEVEMENT_RELEASE_SPEND_50_COINS": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ACHIEVEMENT_RELEASE_START_BATTLE_40HP": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACHIEVEMENT_RELEASE_UNLOCK_CHALLENGES": {
+   "confidence": 0.7,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "ACHIEVEMENT_RELEASE_UPGRADE_DICE_GOLD": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACHIEVEMENT_RELEASE_WIN_10BATTLES_NODMG": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ACHIEVEMENT_RELEASE_WIN_3BATTLES_NODMG": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ACHIEVEMENT_RELEASE_WIN_5BATTLES_NODMG": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ACHIEVEMENT_RELEASE_WIN_BOSS_NO_DAMAGE": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ACHIEVEMENT_RELEASE_WIN_LISVER_EVENT": {
+   "confidence": 0.6,
+   "labels": [
+    "missable"
+   ]
+  },
+  "ACHIEVEMENT_RELEASE_WIN_RUN_20DICE": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACHIEVEMENT_RELEASE_WIN_RUN_30MINS": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ACHIEVEMENT_RELEASE_WIN_RUN_CINDER": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACHIEVEMENT_RELEASE_WIN_RUN_D1": {
+   "confidence": 0.5,
+   "labels": [
+    "finish",
+    "difficulty"
+   ]
+  },
+  "ACHIEVEMENT_RELEASE_WIN_RUN_D2": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ACHIEVEMENT_RELEASE_WIN_RUN_D3": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ACHIEVEMENT_RELEASE_WIN_RUN_D4": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ACHIEVEMENT_RELEASE_WIN_RUN_D5": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ACHIEVEMENT_RELEASE_WIN_RUN_D6": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ACHIEVEMENT_RELEASE_WIN_RUN_D7": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ACHIEVEMENT_RELEASE_WIN_RUN_D8": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty",
+    "completionist"
+   ]
+  },
+  "ACHIEVEMENT_RELEASE_WIN_RUN_HP1": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ACHIEVEMENT_RELEASE_WIN_RUN_LISVER": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACHIEVEMENT_RELEASE_WIN_RUN_MANGO": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACHIEVEMENT_RELEASE_WIN_RUN_NERA": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACHIEVEMENT_RELEASE_WIN_RUN_NOFAIL_CHALLENGES": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ACHIEVEMENT_RELEASE_WIN_RUN_NOHEAL": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ACHIEVEMENT_UNLOCK_ENDLESS": {
+   "confidence": 0.6,
+   "labels": [
+    "grind"
+   ]
+  }
+ },
+ "appid": 2026820,
+ "finish": [
+  "ACHIEVEMENT_RELEASE_WIN_RUN_D1"
+ ],
+ "has_story": true,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

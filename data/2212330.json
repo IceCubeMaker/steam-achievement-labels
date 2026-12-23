@@ -1,0 +1,149 @@
+{
+ "achievements": {
+  "ACH_5000_DAMAGE": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ACH_CHESS": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_DRAW_GAME": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "ACH_GRATUITOUS": {
+   "confidence": 0.7,
+   "labels": [
+    "multiplayer",
+    "difficulty"
+   ]
+  },
+  "ACH_HUSTLE": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "ACH_JUMPSCARE": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_LOSE_ONCE": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "ACH_RELENTLESS": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer",
+    "difficulty"
+   ]
+  },
+  "ACH_SNEAKY": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_SPARK_JUMP": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_STERNUM_EXPLODER": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ACH_STYLISH": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_SUGARCOAT": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "ACH_TELEPORTS_BEHIND_YOU": {
+   "confidence": 0.7,
+   "labels": [
+    "multiplayer",
+    "difficulty"
+   ]
+  },
+  "ACH_TOUCH_OF_DEATH": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ACH_ULTIMATE_POWER": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "ACH_UNFAIR": {
+   "confidence": 0.7,
+   "labels": [
+    "multiplayer",
+    "difficulty"
+   ]
+  },
+  "ACH_WIN_10_TIMES": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "ACH_WIN_50_TIMES": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "ACH_WIN_BY_FORFEIT": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "ACH_WIN_ONCE": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "ACH_WIN_VS_SADNESS": {
+   "confidence": 0.7,
+   "labels": [
+    "multiplayer"
+   ]
+  }
+ },
+ "appid": 2212330,
+ "finish": [],
+ "has_story": false,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

@@ -1,0 +1,176 @@
+{
+ "achievements": {
+  "15ExpertLevelsFullComboAchievement": {
+   "confidence": 0.8,
+   "labels": [
+    "grind",
+    "difficulty"
+   ]
+  },
+  "15ExpertLevelsRankSAchievement": {
+   "confidence": 0.8,
+   "labels": [
+    "grind",
+    "difficulty"
+   ]
+  },
+  "15HardLevelsFullComboAchievement": {
+   "confidence": 0.8,
+   "labels": [
+    "grind",
+    "difficulty"
+   ]
+  },
+  "15HardLevelsRankSAchievement": {
+   "confidence": 0.8,
+   "labels": [
+    "grind",
+    "difficulty"
+   ]
+  },
+  "24HoursPlayedAchievement": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "AllMissionClearedAchievement": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist",
+    "chapter"
+   ]
+  },
+  "Cleared30MissionsAchievement": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "grind"
+   ]
+  },
+  "ClearedLevel100Achievement": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ClearedLevelWithBatteryEnergyModifierAchievement": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ClearedLevelWithDisappearingArrowsModifierAchievement": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ClearedLevelWithInstaFailModifierAchievement": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ClearedLevelWithSongSpeedFasterModifierAchievement": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "ClearedLevelWithoutModifiersAchievement": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "Combo100HardWithoutModifiersAchievement": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "Combo500ExpertWithoutModifiersAchievement": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "Combo50NormalWithoutModifiersAchievement": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ExpertLevelClearedWithoutModifiersAchievement": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "FinalMissionClearedAchievement": {
+   "confidence": 0.6,
+   "labels": [
+    "finish",
+    "chapter"
+   ]
+  },
+  "FinishTutorialAchievement": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "FullComboExpertWithoutModifiersAchievement": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "GoodCuts10000Achievement": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "KilometersTravelled100Achievement": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ResultMinRankANormalWithoutModifiersAchievement": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ResultMinRankSHardWithoutModifiersAchievement": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ResultMinRankSSExpertWithoutModifiersAchievement": {
+   "confidence": 0.8,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "TotalScore100MilionAchievement": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  }
+ },
+ "appid": 620980,
+ "finish": [
+  "FinalMissionClearedAchievement"
+ ],
+ "has_story": true,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

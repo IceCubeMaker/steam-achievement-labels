@@ -1,0 +1,80 @@
+{
+ "achievements": {
+  "Achievement.BirdBrain": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Achievement.Elementary": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Achievement.Feather": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "Achievement.Judgemental": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "Achievement.Kicking": {
+   "confidence": 0.6,
+   "labels": [
+    "story"
+   ]
+  },
+  "Achievement.Scared": {
+   "confidence": 0.5,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "Achievement.Scream": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "Achievement.Time": {
+   "confidence": 0.5,
+   "labels": [
+    "other"
+   ]
+  },
+  "Achievement.Ugly": {
+   "confidence": 0.9,
+   "labels": [
+    "finish",
+    "story"
+   ]
+  },
+  "Achievement.WarmingUp": {
+   "confidence": 0.6,
+   "labels": [
+    "story"
+   ]
+  },
+  "Achievement.Water": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  }
+ },
+ "appid": 2714620,
+ "finish": [
+  "Achievement.Ugly"
+ ],
+ "has_story": true,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

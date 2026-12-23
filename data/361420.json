@@ -1,0 +1,370 @@
+{
+ "achievements": {
+  "AllAchievements": {
+   "confidence": 0.9,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "BackpackFirework": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "BeatGame": {
+   "confidence": 0.7,
+   "labels": [
+    "finish",
+    "story"
+   ]
+  },
+  "BuildRover": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "BytesConcurrent": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "BytesGain": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "CatalyzeComponent": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "ChamberAll": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist",
+    "collectible"
+   ]
+  },
+  "ChangeSuit": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "CoOpShuttle": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "CollectGas": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "EveryComponent": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible",
+    "completionist"
+   ]
+  },
+  "EveryGas": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible",
+    "completionist"
+   ]
+  },
+  "EveryRaw": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "EverySeed": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible",
+    "completionist"
+   ]
+  },
+  "EverySmelt": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible",
+    "completionist"
+   ]
+  },
+  "FastTravel": {
+   "confidence": 0.7,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "FindChamber": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible",
+    "missable"
+   ]
+  },
+  "FindEngine": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible",
+    "missable"
+   ]
+  },
+  "GoMantle": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "GuestResearch": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "HardTerrain": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "HazardUprooted": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "InstantResearch": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "LandArid": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "LandExoMoon": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "LandExotic": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "LandMoon": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "LandRadiated": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "LandTundra": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "LeaveTerran": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "MPCore": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "MPSession": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "MPTime": {
+   "confidence": 0.9,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "PlanetDance": {
+   "confidence": 0.7,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "PlantSeed": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "PuzzleSolve": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "ResearchChamber": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "RoverAirtime": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "ScrapX": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "SlideTime": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "SoilExtract": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "SolveAllEngines": {
+   "confidence": 0.8,
+   "labels": [
+    "completionist",
+    "chapter"
+   ]
+  },
+  "SolveAridEngine": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "missable"
+   ]
+  },
+  "SolveBarrenEngine": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "missable"
+   ]
+  },
+  "SolveChamber": {
+   "confidence": 0.7,
+   "labels": [
+    "other",
+    "missable"
+   ]
+  },
+  "SolveExomoonEngine": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "missable"
+   ]
+  },
+  "SolveExoticEngine": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "missable"
+   ]
+  },
+  "SolveRadiatedEngine": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "missable"
+   ]
+  },
+  "SolveTerranEngine": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "missable"
+   ]
+  },
+  "SolveTundraEngine": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter",
+    "missable"
+   ]
+  },
+  "TradePlatform": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "TutorialDone": {
+   "confidence": 0.8,
+   "labels": [
+    "chapter"
+   ]
+  },
+  "UseShredder": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "WandererAllProbes": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible",
+    "missable"
+   ]
+  },
+  "WandererFirstProbe": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible",
+    "missable"
+   ]
+  }
+ },
+ "appid": 361420,
+ "finish": [
+  "BeatGame"
+ ],
+ "has_story": true,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

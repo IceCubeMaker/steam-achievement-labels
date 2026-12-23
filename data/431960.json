@@ -1,0 +1,113 @@
+{
+ "achievements": {
+  "FAVORITE_100_WALLPAPERS": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "FAVORITE_10_WALLPAPERS": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "FAVORITE_25_WALLPAPERS": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "FAVORITE_50_WALLPAPERS": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "KON_CODE": {
+   "confidence": 0.85,
+   "labels": [
+    "other"
+   ]
+  },
+  "PEST": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "POST_APP_WALLPAPER": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "POST_SCENE_WALLPAPER": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "POST_VIDEO_WALLPAPER": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "POST_WEB_WALLPAPER": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "SCREENSHOT_WITH_WORKSHOP_WALLPAPER": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "SUBSCRIBE_100_WALLPAPERS": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "SUBSCRIBE_10_WALLPAPERS": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "SUBSCRIBE_25_WALLPAPERS": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "SUBSCRIBE_50_WALLPAPERS": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "USE_TEMPLATE_2D": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "USE_TEMPLATE_3D": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  }
+ },
+ "appid": 431960,
+ "finish": [],
+ "has_story": false,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

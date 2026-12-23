@@ -1,0 +1,322 @@
+{
+ "achievements": {
+  "CHAL01": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "CHAL02": {
+   "confidence": 0.7,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "CHAL03": {
+   "confidence": 0.7,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "CHAL04": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "CHAL05": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "CHAL06": {
+   "confidence": 0.7,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "CHAL07": {
+   "confidence": 0.6,
+   "labels": [
+    "multiplayer",
+    "difficulty"
+   ]
+  },
+  "CHAL08": {
+   "confidence": 0.7,
+   "labels": [
+    "multiplayer",
+    "difficulty"
+   ]
+  },
+  "CHAL09": {
+   "confidence": 0.6,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "CHAL10": {
+   "confidence": 0.7,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "CHAL11": {
+   "confidence": 0.6,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "CHAL12": {
+   "confidence": 0.6,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "CHAL13": {
+   "confidence": 0.7,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "CHAL14": {
+   "confidence": 0.7,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "CHAL15": {
+   "confidence": 0.8,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "CHAL16": {
+   "confidence": 0.7,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "CHAL17": {
+   "confidence": 0.7,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "CHAL18": {
+   "confidence": 0.7,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "FTUE01": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "FTUE02": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "FTUE03": {
+   "confidence": 0.7,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "FTUE04": {
+   "confidence": 0.7,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "FTUE05": {
+   "confidence": 0.7,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "FTUE06": {
+   "confidence": 0.7,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "FTUE07": {
+   "confidence": 0.7,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "FTUE08": {
+   "confidence": 0.7,
+   "labels": [
+    "multiplayer"
+   ]
+  },
+  "FTUE09": {
+   "confidence": 0.7,
+   "labels": [
+    "multiplayer",
+    "grind"
+   ]
+  },
+  "FTUE10": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "FTUE11": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "FUNN01": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "FUNN02": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "FUNN03": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "FUNN04": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "FUNN05": {
+   "confidence": 0.7,
+   "labels": [
+    "other"
+   ]
+  },
+  "FUNN06": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "FUNN07": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "FUNN08": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "FUNN09": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "FUNN10": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "PROG01": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "PROG02": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "PROG03": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "PROG04": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "PROG05": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "PROG06": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "PROG07": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "PROG08": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "PROG09": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "PROG10": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "PROG11": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  }
+ },
+ "appid": 2073850,
+ "finish": [],
+ "has_story": false,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

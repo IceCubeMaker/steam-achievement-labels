@@ -1,0 +1,110 @@
+{
+ "achievements": {
+  "ach1": {
+   "confidence": 0.95,
+   "labels": [
+    "finish",
+    "story"
+   ]
+  },
+  "ach10": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ach11": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "ach12": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "ach13": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "ach14": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "ach15": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "ach16": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "ach2": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "ach3": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "ach4": {
+   "confidence": 0.8,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ach5": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "ach6": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  },
+  "ach7": {
+   "confidence": 0.6,
+   "labels": [
+    "difficulty"
+   ]
+  },
+  "ach8": {
+   "confidence": 0.7,
+   "labels": [
+    "grind"
+   ]
+  },
+  "ach9": {
+   "confidence": 0.6,
+   "labels": [
+    "other"
+   ]
+  }
+ },
+ "appid": 2835570,
+ "finish": [
+  "ach1"
+ ],
+ "has_story": true,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}

@@ -1,0 +1,162 @@
+{
+ "achievements": {
+  "BOSS_DRAMELEON_ENCOUNTER": {
+   "confidence": 0.8,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "BOSS_MOSCHILLAR_ENCOUNTER": {
+   "confidence": 0.8,
+   "labels": [
+    "story",
+    "chapter"
+   ]
+  },
+  "BOSS_TUNASA_ENCOUNTER": {
+   "confidence": 0.3,
+   "labels": [
+    "finish",
+    "story",
+    "chapter"
+   ]
+  },
+  "CAPTURE_1_CREATURE": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "COLLECT_DEV_SKINS": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "COMPLETE_MUSEUM": {
+   "confidence": 0.9,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "COMPLETE_TECH_TREE": {
+   "confidence": 0.9,
+   "labels": [
+    "completionist"
+   ]
+  },
+  "CONNECT_1_BOT": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "CONNECT_40_BOTS": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "CRAFT_1_DIAMOND_DASH": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "DISCOVER_7_ISLANDS": {
+   "confidence": 0.8,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "FIRST_SPACEWALK": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  },
+  "MOUNT_MOSCHY": {
+   "confidence": 0.8,
+   "labels": [
+    "other"
+   ]
+  },
+  "PRODUCE_10000_STEEL": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "PRODUCE_1000_STEEL": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "PRODUCE_1_COMPUTER": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "PRODUCE_1_HYPER_COMPUTER": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "PRODUCE_1_STEEL": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "PRODUCE_1_SUPER_COMPUTER": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "PRODUCE_50_STEEL": {
+   "confidence": 0.9,
+   "labels": [
+    "grind"
+   ]
+  },
+  "SHOOT_ARMANDO_TARGETS": {
+   "confidence": 0.7,
+   "labels": [
+    "collectible"
+   ]
+  },
+  "UNLOCK_25_SKINS": {
+   "confidence": 0.9,
+   "labels": [
+    "collectible",
+    "grind"
+   ]
+  },
+  "UNLOCK_PLAYER_HOUSE": {
+   "confidence": 0.9,
+   "labels": [
+    "other"
+   ]
+  },
+  "VISIT_SPACE_STATION": {
+   "confidence": 0.7,
+   "labels": [
+    "story"
+   ]
+  }
+ },
+ "appid": 1501610,
+ "finish": [
+  "BOSS_TUNASA_ENCOUNTER"
+ ],
+ "has_story": true,
+ "labelled": 1797986513,
+ "model": "claude-haiku-5-5",
+ "reviewed": false,
+ "schema": 1
+}
