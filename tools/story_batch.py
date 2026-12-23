@@ -16,6 +16,9 @@
                                    reviewed shorter rewrites (work/story-short,
                                    work/story-short-reviews)
 
+merge and merge-next take --model NAME: the model that wrote and reviewed
+the run, recorded in the story file (default claude-haiku-5-5).
+
 A result file maps appid -> {"steps": {achievement id: recap}}. The recap of
 a step tells the story up to and including that step, never past it.
 Steps are ordered like Time Left orders them: by share of players, most first.
@@ -214,6 +217,10 @@ def merge_short(appids):
 
 
 if __name__ == "__main__":
+    if "--model" in sys.argv:  # the model that wrote and reviewed this run
+        i = sys.argv.index("--model")
+        MODEL = sys.argv[i + 1]
+        del sys.argv[i : i + 2]
     if sys.argv[1:2] == ["make"]:
         make(int(sys.argv[3]) if sys.argv[2:3] == ["--size"] else 8)
     elif sys.argv[1:2] == ["merge"]:
