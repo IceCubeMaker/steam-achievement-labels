@@ -93,6 +93,20 @@ tells what comes next.
   them); a rejected step simply has no recap. Not yet reviewed by a person:
   report a spoiler as an issue and it will be cut.
 
+## Character art
+
+`characters/index.json` points to one piece of official character art per
+game, for a launcher that shows a character beside the selected game. Keys
+are `steam:<appid>`, or `title:<slug>` for non-Steam games (the name in
+lower case, runs of other characters as `-`). Each entry: `game`,
+`character`, `url` (a transparent PNG/WebP where it is hosted), `page` (where
+it was found), optional `flip` (true: mirror it so the character faces left)
+and `crop` (`[left, top, right, bottom]` as fractions: the figure's box when
+the image has a large empty canvas).
+
+Only links: the images are not copied here and stay with their owners.
+Picked for fun, expressive poses; never the game's cover or capsule art.
+
 ## How it is made
 
 1. `tools/collect.py` reads each game's achievements from Steam's public
@@ -124,6 +138,8 @@ an issue or a pull request that edits a `data/<appid>.json` file and sets
 - Story recaps (`story/`): [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/),
   since they draw on Wikipedia and fan wikis; credit the sources listed in
   each file.
+- Character art index (`characters/`): the list itself is CC0; the linked
+  images belong to their rights holders and are not licensed by this repo.
 - Code (`tools/`): MIT, see `LICENSE`.
 
 Not affiliated with Valve. Steam and the Steam logo are trademarks of Valve
