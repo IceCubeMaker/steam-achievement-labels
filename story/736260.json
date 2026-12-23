@@ -14,43 +14,58 @@
  "steps": {
   "BABA_LAKE": {
    "text": "You have completed the lake, one of the puzzle areas of Baba Is You.",
-   "basis": "fallback"
+   "basis": "fallback",
+   "next": "Complete the solitary isle."
   },
   "BABA_ISLE": {
    "text": "You have completed the solitary isle, one of the puzzle areas of Baba Is You.",
-   "basis": "fallback"
+   "basis": "fallback",
+   "next": "Complete the ruins."
   },
   "BABA_RUINS": {
    "text": "You have completed the ruins, one of the puzzle areas of Baba Is You.",
-   "basis": "fallback"
+   "basis": "fallback",
+   "next": "Complete the forest of fall."
   },
   "BABA_FALL": {
    "text": "You have completed the forest of fall, one of the puzzle areas of Baba Is You.",
-   "basis": "fallback"
+   "basis": "fallback",
+   "next": "Complete the forest."
   },
   "BABA_FOREST": {
    "text": "You have completed the forest, one of the puzzle areas of Baba Is You.",
-   "basis": "fallback"
+   "basis": "fallback",
+   "next": "Complete the space area."
   },
   "BABA_SPACE": {
    "text": "You have completed the space area, one of the puzzle areas of Baba Is You.",
-   "basis": "fallback"
+   "basis": "fallback",
+   "next": "Complete the abstract area."
   },
   "BABA_ABSTRACT": {
    "text": "You have completed the abstract area, one of the puzzle areas of Baba Is You.",
-   "basis": "fallback"
+   "basis": "fallback",
+   "next": "Complete the garden."
   },
   "BABA_GARDEN": {
    "text": "You have completed the garden, one of the puzzle areas of Baba Is You.",
-   "basis": "fallback"
+   "basis": "fallback",
+   "next": "Complete the cavern."
   },
   "BABA_CAVE": {
    "text": "You have completed the cavern, one of the puzzle areas of Baba Is You.",
-   "basis": "fallback"
+   "basis": "fallback",
+   "next": "Complete the mountain."
   },
   "BABA_MOUNTAIN": {
    "text": "You have completed the mountain, one of the puzzle areas of Baba Is You.",
-   "basis": "fallback"
+   "basis": "fallback",
+   "next": "Keep solving the remaining puzzles until you beat the game."
   }
+ },
+ "next_review": {
+  "model": "claude-haiku-5-5",
+  "approved": 10,
+  "rejected": 0
  }
 }

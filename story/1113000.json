@@ -16,31 +16,38 @@
  "steps": {
   "ACHIEVEMENT_034": {
    "text": "You have obtained the Persona Izanagi.",
-   "basis": "fallback"
+   "basis": "fallback",
+   "next": "Rescue Yukiko Amagi from the TV World."
   },
   "ACHIEVEMENT_001": {
    "text": "Yukiko Amagi has been rescued from the TV world, after you fought her shadow on April 27.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Rescue Kanji Tatsumi from the TV World."
   },
   "ACHIEVEMENT_002": {
    "text": "Kanji Tatsumi has been rescued from the TV world on May 22, after Yukiko's rescue in April.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Rescue Rise Kujikawa from the TV World."
   },
   "ACHIEVEMENT_003": {
    "text": "Rise Kujikawa has been rescued from the TV world on June 25, after Kanji's rescue in May.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Secure Mitsuo Kubo."
   },
   "ACHIEVEMENT_004": {
    "text": "You caught Mitsuo Kubo on August 1 and fought his shadow in the TV world.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Rescue Naoto Shirogane from the TV World."
   },
   "ACHIEVEMENT_005": {
    "text": "Naoto Shirogane has been rescued from the TV world on September 22, the same day as the fight with her shadow.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Rescue Nanako Dojima from the TV World."
   },
   "ACHIEVEMENT_006": {
    "text": "Nanako Dojima has been rescued from the TV world on November 11, before the November 20 deadline. Naoto and Mitsuo were dealt with earlier.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Secure Tohru Adachi."
   },
   "ACHIEVEMENT_007": {
    "text": "You caught Tohru Adachi in the TV world on December 22, after the earlier rescues.",
@@ -56,15 +63,23 @@
   },
   "ACHIEVEMENT_048": {
    "text": "You visited Nanako in the hospital three times.",
-   "basis": "fallback"
+   "basis": "fallback",
+   "next": "Create Izanagi-no-Okami."
   },
   "ACHIEVEMENT_035": {
    "text": "You created Izanagi-no-Okami.",
-   "basis": "fallback"
+   "basis": "fallback",
+   "next": "Defeat Margaret."
   },
   "ACHIEVEMENT_023": {
    "text": "You defeated Margaret.",
-   "basis": "fallback"
+   "basis": "fallback",
+   "next": "Head into the TV World to continue the main story."
   }
+ },
+ "next_review": {
+  "model": "claude-haiku-5-5",
+  "approved": 10,
+  "rejected": 3
  }
 }

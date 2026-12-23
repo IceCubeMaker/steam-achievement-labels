@@ -17,27 +17,38 @@
  "steps": {
   "complete_prologue": {
    "text": "You have seen High Vampire Sigrid's night raid on Cherrystone Castle, the opening blow of the war.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Begin Act 1 with the mission The Breach and complete all of Act 1."
   },
   "complete_act_1": {
    "text": "Mercia, now queen, faced the first Felheim attacks, and Valder's Legion overwhelmed Cherrystone's defenses and drove her army into retreat.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Start Act 2 with the mission Beyond the Border."
   },
   "complete_act_2": {
    "text": "Mercia's party pushed through the Gloomwoods, where they clashed with the Floran tribes.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Start Act 3 with the mission We Meet Again."
   },
   "complete_act_3": {
    "text": "Mercia's party pressed on toward Heavensong, facing new enemies along the way.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Start Act 4 with the mission Welcome to Heavensong."
   },
   "complete_act_4": {
    "text": "Mercia's party clashed with the Heavensong border soldiers on the way to Empress Tenri.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Start Act 5 with the mission Here Be Monsters."
   },
   "complete_act_5": {
    "text": "Mercia's party made their way to the port where the Heavensong fleet was meant to meet them.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Start Act 6 with the mission We Must Stop Meeting Like This and complete all of Act 6."
   }
+ },
+ "next_review": {
+  "model": "claude-haiku-5-5",
+  "approved": 6,
+  "rejected": 0
  }
 }

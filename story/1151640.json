@@ -17,56 +17,80 @@
   "https://gameranx.com/features/id/95718/article/horizon-zero-dawn-main-quest-guide-full-story-walkthrough/4/",
   "https://gameranx.com/features/id/95718/article/horizon-zero-dawn-main-quest-guide-full-story-walkthrough/10/",
   "https://gameranx.com/features/id/95718/article/horizon-zero-dawn-main-quest-guide-full-story-walkthrough/15/",
-  "https://gameranx.com/features/id/95718/article/horizon-zero-dawn-main-quest-guide-full-story-walkthrough/20/"
+  "https://gameranx.com/features/id/95718/article/horizon-zero-dawn-main-quest-guide-full-story-walkthrough/20/",
+  "https://gameranx.com/features/id/95718/article/horizon-zero-dawn-main-quest-guide-full-story-walkthrough/5/",
+  "https://gameranx.com/features/id/95718/article/horizon-zero-dawn-main-quest-guide-full-story-walkthrough/6/",
+  "https://gameranx.com/features/id/95718/article/horizon-zero-dawn-main-quest-guide-full-story-walkthrough/8/",
+  "https://gameranx.com/features/id/95718/article/horizon-zero-dawn-main-quest-guide-full-story-walkthrough/11/",
+  "https://gameranx.com/features/id/95718/article/horizon-zero-dawn-main-quest-guide-full-story-walkthrough/12/",
+  "https://gameranx.com/features/id/95718/article/horizon-zero-dawn-main-quest-guide-full-story-walkthrough/13/",
+  "https://gameranx.com/features/id/95718/article/horizon-zero-dawn-main-quest-guide-full-story-walkthrough/21/"
  ],
  "steps": {
   "NEW_ACHIEVEMENT_4_9": {
    "text": "You have learned to hunt and fight alongside Rost, the outcast who raised you.",
-   "basis": "fallback"
+   "basis": "fallback",
+   "next": "Follow the quest markers to take down the Sawtooth threatening the Nora."
   },
   "NEW_ACHIEVEMENT_4_10": {
    "text": "You have taken down the Sawtooth that threatened the Nora, using fire arrows and a tripcaster to bring the machine down.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Follow the quest markers to the corruption inside the Nora valley."
   },
   "NEW_ACHIEVEMENT_4_12": {
    "text": "You have destroyed the corruption inside the Nora valley.",
-   "basis": "fallback"
+   "basis": "fallback",
+   "next": "Follow the quest markers to find the Nora War-Chief."
   },
   "NEW_ACHIEVEMENT_4_20": {
    "text": "You have cleared the enemy camps alongside War-Chief Varl and fought the killers at the Ring of Metal, avenging the fallen Nora warriors.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Follow the quest markers to Maker's End."
   },
   "NEW_ACHIEVEMENT_4_13": {
    "text": "You learned of the ancient past at Maker's End.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Follow the quest markers to find Erend."
   },
   "NEW_ACHIEVEMENT_4_21": {
    "text": "You helped Erend investigate Ersa's fate and foiled a plot against Meridian.",
-   "basis": "fallback"
+   "basis": "fallback",
+   "next": "Follow the quest markers to the Eclipse battle camp."
   },
   "NEW_ACHIEVEMENT_4_14": {
    "text": "You infiltrated the Eclipse battle camp and crashed their network.",
-   "basis": "fallback"
+   "basis": "fallback",
+   "next": "Follow the quest markers to uncover the truth of Zero Dawn."
   },
   "NEW_ACHIEVEMENT_4_15": {
    "text": "You discovered the truth of Zero Dawn.",
-   "basis": "fallback"
+   "basis": "fallback",
+   "next": "Travel to the All-Mother in the Embrace."
   },
   "NEW_ACHIEVEMENT_4_16": {
    "text": "You broke the siege at the All-Mother and went inside the sacred mountain.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Aid the escapes of Uthid and the child king Itamen from the Shadow Carja."
   },
   "NEW_ACHIEVEMENT_4_22": {
    "text": "You aided the escapes of Uthid and the child king Itamen from the Shadow Carja.",
-   "basis": "fallback"
+   "basis": "fallback",
+   "next": "Assault Thunder's Drum."
   },
   "NEW_ACHIEVEMENT_4_28": {
    "text": "You successfully assaulted Thunder's Drum.",
-   "basis": "fallback"
+   "basis": "fallback",
+   "next": "Head up the mountain and drive out the threat within."
   },
   "NEW_ACHIEVEMENT_4_29": {
    "text": "You drove out the threat within the mountain.",
-   "basis": "fallback"
+   "basis": "fallback",
+   "next": "Keep following the main quest markers until the story is finished."
   }
+ },
+ "next_review": {
+  "model": "claude-haiku-5-5",
+  "approved": 12,
+  "rejected": 0
  }
 }

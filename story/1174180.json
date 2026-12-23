@@ -12,48 +12,64 @@
  "license": "CC BY-SA 4.0",
  "sources": [
   "https://en.wikipedia.org/wiki/Red_Dead_Redemption_2 (revision 1392711065)",
-  "https://www.gamepressure.com/red-dead-redemption-2/all-stroryline-quests/z6b77f"
+  "https://www.gamepressure.com/red-dead-redemption-2/all-stroryline-quests/z6b77f",
+  "https://www.powerpyx.com/red-dead-redemption-2-full-walkthrough-all-story-missions/"
  ],
  "steps": {
   "Achievement2": {
    "text": "You have been introduced to Arthur Morgan, whose gang hit Adler's ranch, and you have searched for John while escaping a wolf pack.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Keep working through Colter's story missions until the final one there, Eastward Bound."
   },
   "Achievement1": {
    "text": "You have finished Chapter 1 in Colter: the fights with the O'Driscolls, a train job that turned out to be Leviticus Cornwall's private train, and the trip to the Horseshoe Overlook camp.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Begin Chapter 2 in Valentine with the mission Polite Society, Valentine Style."
   },
   "Achievement3": {
    "text": "In the Horseshoe Overlook chapter you settled near Valentine, collected debts, rescued gang members, and ran a stagecoach job that went badly before finding a new camp.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Begin Chapter 3 with the mission Further Questions of Female Suffrage."
   },
   "Achievement4": {
    "text": "In Clemens Point you talked with Dutch and Hosea, went to Shady Belle, and held peace talks with the O'Driscolls.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Begin Chapter 4 with the mission The Joys of Civilization."
   },
   "Achievement5": {
    "text": "In Saint Denis you learned that Angelo Bronte was holding Jack, negotiated at his mansion, attacked it in retaliation, and joined a final bank job.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Begin Chapter 5 with the mission Welcome to the New World."
   },
   "Achievement6": {
    "text": "You woke up on Guarma, freed workers, defended Cinco Torres, sailed back, and returned to Shady Belle.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Begin Chapter 6 in Beaver Hollow with the mission Icarus and Friends."
   },
   "Achievement7": {
    "text": "In Beaver Hollow you rescued John from Sisika prison, confronted Cornwall in Annesburg, raided military ships and trains, blew up a bridge, and watched Colm O'Driscoll's execution.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Work through the Beaver Hollow missions until the chapter's closing mission, Red Dead Redemption."
   },
   "Achievement8": {
    "text": "You have finished the last Beaver Hollow missions, including a supply-train heist, and freed Abigail in Van Horn after she was captured.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Start the epilogue with The Wheel and carry on to the mission A New Jerusalem."
   },
   "Achievement9": {
    "text": "John Marston, now working as the ranch hand Jim Milton at Pronghorn, has handled raids, helped Sadie, cleared Beecher's Hope, and is building a home there.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Discover the fate of Marko Dragic."
   },
   "Achievement17": {
    "text": "You have discovered the fate of Marko Dragic.",
-   "basis": "fallback"
+   "basis": "fallback",
+   "next": "Keep going through the epilogue missions until the story is complete."
   }
+ },
+ "next_review": {
+  "model": "claude-haiku-5-5",
+  "approved": 10,
+  "rejected": 0
  }
 }

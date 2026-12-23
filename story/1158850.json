@@ -23,39 +23,53 @@
  "steps": {
   "ITEM_002": {
    "text": "You have reached the end of the first case, The Great Departure. Susato brought Jezaille's Report, which pointed to a poison called curare, and the team exposed a dish swap involving Iyesa Nosa. Kyurio Korekuta joined your side after identifying a koban coin.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Begin the second episode, Crash Course Candidate."
   },
   "ITEM_003": {
    "text": "On the steamship Burya you were charged with Kazuma's death, and you worked the case with Susato. Detective Hosonaga was undercover on the ship, Sherlock Sholmes helped you examine the room, and a runaway ballerina was hidden aboard. You learned that Russian ink had been used to frame you, and Pavlova confessed what happened that night.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Play Episode 3, The Realm of the Reaper."
   },
   "ITEM_004": {
    "text": "In London you accepted Stronghart's test and took on Magnus McGilded's defense at the Old Bailey. Your questioning of the witnesses exposed a hidden compartment in the omnibus, and Gina Lestrade's account was challenged. McGilded was found not guilty.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Return to the Old Bailey, then head to the British Supreme Court and talk to Stronghart."
   },
   "ITEM_005": {
    "text": "You returned to the British Supreme Court, where Stronghart told you McGilded's fate and introduced a new case. Tobias Gregson shared information about the case, and you met the defendant Soseki Natsume in prison. At Sholmes's Suite, Iris Wilson introduced herself.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Keep building the case: talk to Tobias Gregson and keep questioning Soseki Natsume in prison."
   },
   "ITEM_006": {
    "text": "You have completed the fifth case, Fleeting Farewell, of The Great Ace Attorney: Adventures. Before it, you had cleared the Burya case and McGilded's trial in London, and you had started the new case with Gregson and Soseki Natsume.",
-   "basis": "fallback"
+   "basis": "fallback",
+   "next": "Begin The Great Ace Attorney 2: Resolve with Episode 1, Susato's Success."
   },
   "ITEM_007": {
    "text": "You have completed Susato's Success, the first episode of The Great Ace Attorney 2: Resolve. Before this, you had cleared the Burya case and McGilded's trial, and you had started the case involving Soseki Natsume.",
-   "basis": "fallback"
+   "basis": "fallback",
+   "next": "Play Episode 2 of Resolve, The Key of Knowledge."
   },
   "ITEM_008": {
    "text": "You have completed The Key of Knowledge, the second episode of The Great Ace Attorney 2: Resolve. Earlier in the series you had worked through the Burya case and won McGilded's acquittal in London.",
-   "basis": "fallback"
+   "basis": "fallback",
+   "next": "Play Episode 3 of Resolve, The Demasking."
   },
   "ITEM_009": {
    "text": "You have completed The Demasking, the third episode of The Great Ace Attorney 2: Resolve. Earlier in the series you had cleared the Burya murder case and McGilded's trial in London.",
-   "basis": "fallback"
+   "basis": "fallback",
+   "next": "Play Episode 4 of Resolve, The Legendary Pair."
   },
   "ITEM_010": {
    "text": "You have completed The Legendary Pair, the fourth episode of The Great Ace Attorney 2: Resolve. Earlier in the series you had cleared the Burya case and McGilded's trial in London.",
-   "basis": "fallback"
+   "basis": "fallback",
+   "next": "Play the final chapter of Resolve to finish the story."
   }
+ },
+ "next_review": {
+  "model": "claude-haiku-5-5",
+  "approved": 9,
+  "rejected": 0
  }
 }
