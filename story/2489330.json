@@ -1,0 +1,27 @@
+{
+ "appid": 2489330,
+ "schema": 1,
+ "model": "claude-sonnet-5-5",
+ "generated": 1798040794,
+ "reviewed": false,
+ "ai_review": {
+  "model": "claude-sonnet-5-5",
+  "approved": 1,
+  "rejected": 0
+ },
+ "license": "CC BY-SA 4.0",
+ "sources": [
+  "https://store.steampowered.com/app/2489330/Whiskerwood/"
+ ],
+ "steps": {
+  "ACH.010.EMBARK": {
+   "text": "Mice, subjects of the cat rulers, have sailed to a new island to build a colony from scratch.",
+   "basis": "fallback"
+  }
+ },
+ "next_review": {
+  "model": "claude-sonnet-5-5",
+  "approved": 0,
+  "rejected": 1
+ }
+}

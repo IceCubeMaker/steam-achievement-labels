@@ -1,0 +1,54 @@
+{
+ "appid": 504230,
+ "schema": 1,
+ "model": "claude-sonnet-5-5",
+ "generated": 1798040794,
+ "reviewed": false,
+ "ai_review": {
+  "model": "claude-sonnet-5-5",
+  "approved": 6,
+  "rejected": 0
+ },
+ "license": "CC BY-SA 4.0",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Celeste_(video_game) (revision 1392479915)",
+  "https://www.ludo.guide/guide/celeste/walkthrough"
+ ],
+ "steps": {
+  "CH1": {
+   "text": "Madeline ignores Granny's warning and starts up Celeste Mountain. She crosses the abandoned Forsaken City and meets Theo.",
+   "basis": "wiki",
+   "next": "Climb Chapter 2, Old Site."
+  },
+  "CH2": {
+   "text": "After the Forsaken City, Madeline has a nightmare in the Old Site. A part of herself in a mirror, later called Badeline, chases her out and says she'll stop her climbing.",
+   "basis": "wiki",
+   "next": "Climb Chapter 3, Celestial Resort."
+  },
+  "CH3": {
+   "text": "In the abandoned Celestial Resort, Madeline agrees to help the ghost Oshiro. Badeline turns him against her, and he chases Madeline out of the resort.",
+   "basis": "wiki",
+   "next": "Climb Chapter 4, Golden Ridge."
+  },
+  "CH4": {
+   "text": "After a windy ridge, Madeline reaches Theo at a gondola lift. Badeline stops the gondola and Madeline has a panic attack, which Theo helps calm.",
+   "basis": "wiki",
+   "next": "Climb Chapter 5, Mirror Temple."
+  },
+  "CH5": {
+   "text": "At the ancient temple, Madeline frees Theo from a crystal. She tells Badeline she wants to abandon her, and Badeline throws her down the mountain.",
+   "basis": "wiki",
+   "next": "Climb Chapter 6, Reflection."
+  },
+  "CH6": {
+   "text": "Granny tells Madeline to seek resolution, not abandonment. After a chase Madeline apologizes to Badeline, and they vow to climb the mountain together.",
+   "basis": "wiki",
+   "next": "Climb Celeste Mountain to the summit."
+  }
+ },
+ "next_review": {
+  "model": "claude-sonnet-5-5",
+  "approved": 6,
+  "rejected": 0
+ }
+}

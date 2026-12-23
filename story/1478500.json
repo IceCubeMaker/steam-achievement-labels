@@ -1,0 +1,28 @@
+{
+ "appid": 1478500,
+ "schema": 1,
+ "model": "claude-sonnet-5-5",
+ "generated": 1798040794,
+ "reviewed": false,
+ "ai_review": {
+  "model": "claude-sonnet-5-5",
+  "approved": 1,
+  "rejected": 0
+ },
+ "license": "CC BY-SA 4.0",
+ "sources": [
+  "https://store.steampowered.com/app/1478500/Big_Walk/"
+ ],
+ "steps": {
+  "Wall": {
+   "text": "You and your friends are exploring a large open world together. You have gone beyond the wall.",
+   "basis": "fallback",
+   "next": "Finish the game."
+  }
+ },
+ "next_review": {
+  "model": "claude-sonnet-5-5",
+  "approved": 1,
+  "rejected": 0
+ }
+}

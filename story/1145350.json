@@ -1,0 +1,29 @@
+{
+ "appid": 1145350,
+ "schema": 1,
+ "model": "claude-sonnet-5-5",
+ "generated": 1798040794,
+ "reviewed": false,
+ "ai_review": {
+  "model": "claude-sonnet-5-5",
+  "approved": 1,
+  "rejected": 0
+ },
+ "license": "CC BY-SA 4.0",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Hades_II (revision 1391653003)",
+  "https://www.hades-ii.wiki/progression/hades-2-true-ending"
+ ],
+ "steps": {
+  "AchEpilogue": {
+   "text": "Chronos returned and took over the Underworld. Melinoe, raised by Hecate, descended to Tartarus and defeated him, but he keeps coming back to life.",
+   "basis": "wiki",
+   "next": "Complete the Princess's lifelong task."
+  }
+ },
+ "next_review": {
+  "model": "claude-sonnet-5-5",
+  "approved": 1,
+  "rejected": 0
+ }
+}

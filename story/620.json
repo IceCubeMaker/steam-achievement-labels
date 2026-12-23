@@ -1,0 +1,60 @@
+{
+ "appid": 620,
+ "schema": 1,
+ "model": "claude-sonnet-5-5",
+ "generated": 1798040794,
+ "reviewed": false,
+ "ai_review": {
+  "model": "claude-sonnet-5-5",
+  "approved": 7,
+  "rejected": 0
+ },
+ "license": "CC BY-SA 4.0",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Portal_2 (revision 1392812260)",
+  "https://combineoverwiki.net/wiki/Portal_2_Achievements_and_Trophies",
+  "https://theportalwiki.com/wiki/Portal_2"
+ ],
+ "steps": {
+  "ACH.SURVIVE_CONTAINER_RIDE": {
+   "text": "Chell wakes in a stasis chamber that looks like a motel room, in a decayed Aperture Science. Wheatley, a personality core, guides her.",
+   "basis": "wiki",
+   "next": "Complete the first Discouragement Beam test."
+  },
+  "ACH.LASER": {
+   "text": "Wheatley guides Chell through old test chambers, and they accidentally reactivate GLaDOS. She separates them and begins rebuilding the facility.",
+   "basis": "wiki",
+   "next": "Complete the first Hard Light Bridge test."
+  },
+  "ACH.BRIDGE": {
+   "text": "GLaDOS, reactivated by accident, has separated Chell from Wheatley and subjects her to new tests as she rebuilds the facility.",
+   "basis": "wiki",
+   "next": "Master the Repulsion Gel."
+  },
+  "ACH.BLUE_GEL": {
+   "text": "A core transfer makes Wheatley the controller, and he puts GLaDOS on a potato battery. He destroys the lift, and Chell and GLaDOS fall to the lowest levels.",
+   "basis": "wiki",
+   "next": "Master the Propulsion Gel."
+  },
+  "ACH.ORANGE_GEL": {
+   "text": "Chell retrieves GLaDOS as a potato battery. The two form a reluctant partnership to stop Wheatley, and head up through the old laboratories.",
+   "basis": "wiki",
+   "next": "Complete the first Conversion Gel test."
+  },
+  "ACH.WHITE_GEL": {
+   "text": "Climbing through the older laboratories, Chell and GLaDOS find recordings by Aperture founder Cave Johnson about how the company lost money and prestige.",
+   "basis": "wiki",
+   "next": "Master the Excursion Funnel."
+  },
+  "ACH.TRACTOR_BEAM": {
+   "text": "Chell and GLaDOS return to the higher levels, where Wheatley's incompetence has the facility near failure. He keeps them alive as test subjects.",
+   "basis": "wiki",
+   "next": "Finish the story."
+  }
+ },
+ "next_review": {
+  "model": "claude-sonnet-5-5",
+  "approved": 7,
+  "rejected": 0
+ }
+}
