@@ -16,15 +16,15 @@
  ],
  "steps": {
   "ACH_MIRROR1": {
-   "text": "You have reached the ending called 'The Body', whose one line is 'It's you.' You began as a nameless hero whom a narrator sent into the forest to slay the princess in the cabin basement.",
+   "text": "You reached the ending 'The Body', whose one line is 'It's you.' You began as a nameless hero sent into the forest to slay the princess in the cabin basement.",
    "basis": "fallback"
   },
   "ACH_SOULS": {
-   "text": "You have reached 'The Real Slay the Princess Starts Here', a sign that this is the true start of the story. You are still the nameless hero sent by the narrator to slay the princess in the cabin basement.",
+   "text": "You reached 'The Real Slay the Princess Starts Here', a sign this is the true start. You are still the nameless hero sent to slay the princess in the basement.",
    "basis": "fallback"
   },
   "ACH_MIRROR2": {
-   "text": "You have reached the ending 'The Bloat', whose line is 'You've grown.' The narrator's order to slay the princess in the cabin basement is still the starting point of your journey.",
+   "text": "You reached the ending 'The Bloat', whose line is 'You've grown.' The narrator's order to slay the princess in the cabin basement is still where your journey started.",
    "basis": "fallback"
   },
   "ACH_MIRROR3": {
@@ -52,11 +52,11 @@
    "basis": "fallback"
   },
   "ACH_STRANGER_FINISH": {
-   "text": "You have reached 'The Illusion of Choice', whose line is 'When everything is possible, nothing is.' You started as a nameless hero sent into the forest to slay the princess.",
+   "text": "You reached 'The Illusion of Choice': 'When everything is possible, nothing is.' You started as a nameless hero sent into the forest to slay the princess.",
    "basis": "fallback"
   },
   "ACH_VOID1": {
-   "text": "You have reached 'Denial', which tells you to return to your destined path or face the consequences. You began as a nameless hero sent by a narrator to slay the princess in the cabin basement.",
+   "text": "You reached 'Denial', which tells you to return to your destined path or face the consequences. You began as a nameless hero sent to slay the princess.",
    "basis": "fallback"
   },
   "ACH_RAZOR_FINAL": {
@@ -96,7 +96,7 @@
    "basis": "fallback"
   },
   "ACH_THORN_LEAF": {
-   "text": "You have reached 'Turning Over a New Leaf', where you work through some issues and learn to trust again. You began as a nameless hero sent to slay the princess in the basement.",
+   "text": "You reached 'Turning Over a New Leaf', where you work through some issues and learn to trust again. You began as a nameless hero sent to slay the princess.",
    "basis": "fallback"
   },
   "ACH_SPECTRE_HEART": {
@@ -116,7 +116,7 @@
    "basis": "fallback"
   },
   "ACH_NIGHT_STUCK": {
-   "text": "You have reached 'House of... No... Leave', where you are stuck in a dream with no stair to be seen. You began as a nameless hero sent into the forest to slay the princess.",
+   "text": "You reached 'House of... No... Leave', where you are stuck in a dream with no stair to be seen. You began as a nameless hero sent to slay the princess.",
    "basis": "fallback"
   },
   "ACH_MIRROR_BREAK": {
@@ -124,7 +124,7 @@
    "basis": "fallback"
   },
   "ACH_PASSENGER": {
-   "text": "You have reached 'The Passenger', where you are taken against your will and witness your enemy's freedom. You began as a nameless hero sent into the forest to slay the princess.",
+   "text": "You reached 'The Passenger', where you are taken against your will and witness your enemy's freedom. You began as a nameless hero sent to slay the princess.",
    "basis": "fallback"
   },
   "ACH_TOWER_WITNESS": {
@@ -136,7 +136,7 @@
    "basis": "fallback"
   },
   "ACH_WITCH_ATTACK": {
-   "text": "You have reached 'Knives Out and Masks Off', where you directly attack a suspicious character. You began as a nameless hero sent to slay the princess in the cabin basement.",
+   "text": "You reached 'Knives Out and Masks Off', where you directly attack a suspicious character. You began as a nameless hero sent to slay the princess.",
    "basis": "fallback"
   },
   "ACH_VOID2": {
@@ -156,11 +156,11 @@
    "basis": "fallback"
   },
   "ACH_HAPPY_SHADOWS": {
-   "text": "You have reached 'Shadows on the Walls', where you work out the identity of a shadowy figure with a questioning voice. You started as a nameless hero sent to slay the princess.",
+   "text": "You reached 'Shadows on the Walls', where you work out who a shadowy figure with a questioning voice is. You began as a nameless hero sent to slay the princess.",
    "basis": "fallback"
   },
   "ACH_DRAGON_FREE": {
-   "text": "You have reached 'What Once Was One, Then Was Two', a quiet moment shared after really getting to know each other. You began as a nameless hero sent by a narrator to slay the princess.",
+   "text": "You reached 'What Once Was One, Then Was Two', a quiet moment shared after really getting to know each other. You began as a nameless hero sent to slay the princess.",
    "basis": "fallback"
   },
   "ACH_THORN_TRAP": {
@@ -192,7 +192,7 @@
    "basis": "fallback"
   },
   "ACH_APOTH_THREADS": {
-   "text": "You have reached 'A Goddess Unraveled', where you share your darkest pain and paranoia with a divine being. You began as a nameless hero sent by a narrator to slay the princess.",
+   "text": "You reached 'A Goddess Unraveled', where you share your darkest pain and paranoia with a divine being. You began as a nameless hero sent to slay the princess.",
    "basis": "fallback"
   }
  }

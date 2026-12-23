@@ -15,7 +15,7 @@
  ],
  "steps": {
   "progress_entropy": {
-   "text": "Bit contacted you about his death and taught you the basics of hacking. You passed Entropy's test by finding their proxy and shutting down a tabloid server that spoke against them, and Entropy accepted you into its ranks.",
+   "text": "Bit contacted you about his death and taught you hacking. You passed Entropy's test by finding their proxy and shutting down a tabloid server; Entropy accepted you.",
    "basis": "fallback"
   },
   "progress_csec": {

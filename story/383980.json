@@ -15,7 +15,7 @@
  ],
  "steps": {
   "Story_Kragg": {
-   "text": "You have finished Kragg's story mode. As a Wallbuilder guarding the Rock Wall, you ran into intruders at a giant breach in the wall, and you suspect the forest folk of betrayal.",
+   "text": "You finished Kragg's story. As a Wallbuilder guarding the Rock Wall, you met intruders at a giant breach and suspect the forest folk of betrayal.",
    "basis": "fallback"
   },
   "Story_Zetterburn": {
@@ -23,19 +23,19 @@
    "basis": "fallback"
   },
   "Story_Orcane": {
-   "text": "You have finished Orcane's story mode. As a noble thief, you took on a job for the Water Trade Company to recover stolen goods from the Air Armada, to improve life in Merchant Port.",
+   "text": "You finished Orcane's story. As a noble thief, you took a job from the Water Trade Company to recover goods stolen by the Air Armada.",
    "basis": "fallback"
   },
   "Story_Maypul": {
-   "text": "You have finished Maypul's story mode. As the guardian of the Aetherian Forest, you went looking for the cause of the plant sickness and met Forsburn, and the two of you agreed to work together.",
+   "text": "You finished Maypul's story. As guardian of the Aetherian Forest, you sought the cause of the plant sickness, met Forsburn and agreed to work together.",
    "basis": "fallback"
   },
   "Story_Wrastor": {
-   "text": "You have finished Wrastor's story mode. As an Air Armada wingman, you found a giant breach in the Rock Wall, and your wingman Bradshaw was badly hurt in the fight that followed.",
+   "text": "You finished Wrastor's story. As an Air Armada wingman you found a giant breach in the Rock Wall, and your wingman Bradshaw was badly hurt in the fight.",
    "basis": "fallback"
   },
   "Story_Forsburn": {
-   "text": "Accused of the Emperor's murder and claiming you were framed, you fled to the wastelands, were taken in by the Smoke Clan, and then teamed up with Maypul to look into the shadows.",
+   "text": "Accused of the Emperor's murder, you claimed you were framed, fled to the wastelands, were taken in by the Smoke Clan, and teamed up with Maypul.",
    "basis": "fallback"
   },
   "Story_Modes_Fast": {

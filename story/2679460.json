@@ -25,54 +25,54 @@
  ],
  "steps": {
   "ACHIEVEMENT_3": {
-   "text": "The Resistance sent you to find the mercenary Arvid Grius. At the Northern Border Fort something is wrong and a human has attacked. You have joined forces with Leon Strohl and fought your first boss, the Homo Gorleo.",
+   "text": "The Resistance sent you to find the mercenary Arvid Grius. At the Northern Border Fort a human attacked. With Leon Strohl you fought your first boss, the Homo Gorleo.",
    "basis": "wiki",
-   "next": "Head for the Nord Mines and make your way through them."
+   "next": "Head for the Nord Mines and get through them."
   },
   "ACHIEVEMENT_4": {
-   "text": "You have come through the Nord Mines. After the fort you met Grius, then in a dream you were taken to Akademia and met More, the author of the novel you carry. You also fought Klinger and Homo Fulquilo in the mines.",
+   "text": "You came through the Nord Mines. After the fort you met Grius, then in a dream met More, author of your novel. You fought Klinger and Homo Fulquilo in the mines.",
    "basis": "wiki",
-   "next": "Make your way to the Regalith Grand Cathedral and traverse it."
+   "next": "Cross the Regalith Grand Cathedral."
   },
   "ACHIEVEMENT_5": {
-   "text": "You have cleared the Regalith Grand Cathedral. In Grand Trad, Louis claimed the throne at the king's funeral as the palace rose into the sky, and Louis killed Grius. Eiselin Hulkenberg, a former Kingsguard, has joined you. You defeated the necromancer Zorba, who seems to have fallen to his death as the Royal Sceptre rose into the palace.",
+   "text": "You cleared the Regalith Grand Cathedral. In Grand Trad, Louis claimed the throne at the king's funeral and killed Grius. Eiselin Hulkenberg joined you; you beat Zorba.",
    "basis": "wiki",
    "next": "Head to Martira and traverse Kriegante Castle."
   },
   "ACHIEVEMENT_6": {
-   "text": "You have cleared Kriegante Castle in Martira, beating its time limit and its boss, Homo Jaluzo. You tracked down Heismay Noctule, the rogue knight the party was sent to stop, and he has joined your party. You are competing in the Tournament for the Throne.",
+   "text": "You cleared Kriegante Castle in Martira, beating its time limit and boss Homo Jaluzo. Rogue knight Heismay Noctule joined you. You are in the Tournament for the Throne.",
    "basis": "wiki",
-   "next": "Head to Port Brilehaven and infiltrate the Charadrius, Louis's quarters, on the day of his soiree."
+   "next": "Infiltrate the Charadrius at Port Brilehaven."
   },
   "ACHIEVEMENT_7": {
-   "text": "You have infiltrated the Charadrius, Louis's quarters in Port Brilehaven, on the day of his soiree. You took the formula for the curse, and Junah Cygnus, a nidia performer, revealed herself as a Resistance spy and joined you. Along the way you met Louis's lieutenants, the paripus brothers Fidelio and Basilio Magnus.",
+   "text": "You infiltrated the Charadrius, Louis's quarters in Port Brilehaven, and took the curse formula. Resistance spy Junah Cygnus joined you. You met Fidelio and Basilio.",
    "basis": "wiki",
-   "next": "Travel to Virga Island and traverse the Dragon Temple."
+   "next": "Go to Virga Island and cross the Dragon Temple."
   },
   "ACHIEVEMENT_8": {
-   "text": "You have been through the Dragon Temple on Virga Island, sent to retrieve holy relics from the 'pagan' lands with Fidelio and Basilio. Inside the temple's labyrinth you met the mustari priestess Eupha, who was heading toward a sacrifice at the altar, and you agreed to escort her there.",
+   "text": "You went through the Dragon Temple on Virga Island, sent to retrieve holy relics with Fidelio and Basilio. In its labyrinth you met Eupha and agreed to escort her.",
    "basis": "wiki",
-   "next": "Head to Altabury Heights and get through the Montario Opera House."
+   "next": "Cross Montario Opera House in Altabury Heights."
   },
   "ACHIEVEMENT_9": {
-   "text": "You have made it through the Montario Opera House in Altabury Heights. You infiltrated it during Junah's concert with Eupha at your side, found the Rear Entrance Key, and fought Louis on the rooftop.",
+   "text": "You made it through the Montario Opera House in Altabury Heights. During Junah's concert you found the Rear Entrance Key with Eupha, and fought Louis on the rooftop.",
    "basis": "wiki",
    "next": "Study the Prince Archetype."
   },
   "ACHIEVEMENT_15": {
-   "text": "You have infiltrated the Charadrius and stolen the formula for the curse, gaining Junah Cygnus as a Resistance ally. You have also been through the Dragon Temple on Virga Island. You have studied the Prince Archetype.",
+   "text": "You infiltrated the Charadrius and stole the curse formula, gaining Junah Cygnus as an ally. You also went through the Dragon Temple and studied the Prince Archetype.",
    "basis": "fallback",
-   "next": "Make your way to the Skybound Avatar dungeon and traverse it."
+   "next": "Reach the Skybound Avatar dungeon and cross it."
   },
   "ACHIEVEMENT_10": {
    "text": "You have traversed the Skybound Avatar. Before that you fought through the Charadrius and the Dragon Temple, and fought Louis on the rooftop of the Montario Opera House.",
    "basis": "fallback",
-   "next": "Head back into the Skybound Avatar and overcome all of the trials set for Louis."
+   "next": "Overcome Louis's trials in the Skybound Avatar."
   },
   "ACHIEVEMENT_42": {
-   "text": "You have fought through the Charadrius, the Dragon Temple and the Montario Opera House, where you met Louis on the rooftop. Your goal is to overcome all trials to defeat Louis.",
+   "text": "You fought through the Charadrius, the Dragon Temple and the Montario Opera House, meeting Louis on the rooftop. Your goal is to overcome all trials and defeat Louis.",
    "basis": "fallback",
-   "next": "Face Louis in the Skybound Avatar and defeat him, then keep following the main quest to its finale."
+   "next": "Defeat Louis in the Skybound Avatar."
   }
  },
  "next_review": {

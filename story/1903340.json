@@ -17,29 +17,29 @@
  ],
  "steps": {
   "LUMIERE": {
-   "text": "On the day of the Gommage you said goodbye to Sophie in Lumiere. With only a year left to live, Gustave joined Expedition 33, which sets out each year to slay the Paintress.",
+   "text": "On the day of the Gommage you said goodbye to Sophie in Lumiere. With a year left to live, Gustave joined Expedition 33, which sets out to slay the Paintress.",
    "basis": "wiki",
-   "next": "Head into Spring Meadows and search for survivors of the expedition."
+   "next": "Enter Spring Meadows and search for survivors."
   },
   "SPRING_MEADOWS": {
    "text": "After the expedition was attacked on landfall and most of its members were killed, Gustave searched for survivors. In Spring Meadows he found Lune.",
    "basis": "wiki",
-   "next": "Keep searching Spring Meadows and find your way on toward Flying Waters."
+   "next": "Search Spring Meadows, then go to Flying Waters."
   },
   "FLYING_WATERS": {
    "text": "You have found Maelle, the last survivor, who had been rescued by a mysterious entity called the Curator. You are working out a route through Flying Waters.",
    "basis": "wiki",
-   "next": "Keep working your way through Flying Waters toward the Ancient Sanctuary."
+   "next": "Cross Flying Waters to the Ancient Sanctuary."
   },
   "ANCIENT_SANCTUARY": {
    "text": "You have pushed through the Ancient Sanctuary, searching for the Gestral Village in its middle. Gustave, Lune and Maelle are with you.",
    "basis": "wiki",
-   "next": "Push through the Ancient Sanctuary toward the Gestral Village in its middle."
+   "next": "Push through to the Gestral Village."
   },
   "GESTRAL_VILLAGE": {
    "text": "You reached the Gestral Village, where Golgra, the Gestral Chief, told you to ask him for a way to cross the sea.",
    "basis": "wiki",
-   "next": "Ask Golgra, the Gestral Chief, for a way to cross the sea."
+   "next": "Ask Golgra for a way to cross the sea."
   },
   "ESQUIES_NEST": {
    "text": "You won over Esquie, a portly mythical creature who now serves as your transport across the mainland.",
@@ -49,25 +49,25 @@
   "ESQUIE_UNLOCK": {
    "text": "Esquie, the legendary creature, has joined the party and carries you across the mainland.",
    "basis": "wiki",
-   "next": "Ride Esquie across the mainland to the Stone Wave Cliffs."
+   "next": "Ride Esquie to the Stone Wave Cliffs."
   },
   "STONE_WAVE_CLIFFS": {
    "text": "You have made your way through the Stone Wave Cliffs. Before that you came through Spring Meadows, Flying Waters, Ancient Sanctuary and the Gestral Village.",
    "basis": "fallback",
-   "next": "Make your way through the Stone Wave Cliffs toward the Forgotten Battlefield."
+   "next": "Cross the Cliffs to the Forgotten Battlefield."
   },
   "FORGOTTEN_BATTLEFIELD": {
    "text": "Gustave fell defending Maelle, and Verso stepped in so the others could escape. You are now pushing through the Forgotten Battlefield toward the Monolith.",
    "basis": "wiki",
-   "next": "Push through the Forgotten Battlefield to reach Monoco's Station."
+   "next": "Cross the Battlefield to Monoco's Station."
   },
   "GRANDIS_STATION": {
-   "text": "Verso revealed that he was a member of the first expedition, that Renoir is his father, and that the masked girl Alicia is his sister. At his mountain station you recruited Monoco, a Gestral loyal to Verso.",
+   "text": "Verso revealed he was in the first expedition, that Renoir is his father and the masked girl Alicia his sister. At his mountain station you recruited Monoco, a Gestral.",
    "basis": "wiki",
-   "next": "Head on from Monoco's Station toward Old Lumière."
+   "next": "Head from Monoco's Station to Old Lumière."
   },
   "OLD_LUMIERE": {
-   "text": "The plan to destroy the Paintress' heart at Renoir's mansion failed: Renoir teleported the mansion and the heart away. Lune proposed a new plan, having the Curator forge a weapon from the hearts of powerful beings called Axons to pierce the barrier.",
+   "text": "The plan to destroy the Paintress' heart failed as Renoir teleported the mansion away. Lune proposed forging a weapon from Axon hearts to pierce the barrier.",
    "basis": "wiki",
    "next": "Track down the first Axon and defeat it."
   },
@@ -77,14 +77,14 @@
    "next": "Find and defeat the second Axon."
   },
   "SECOND_AXON": {
-   "text": "You have defeated the second Axon. Before that, Renoir had teleported the Paintress' heart away, and Lune proposed forging a weapon from the Axons' hearts to pierce the barrier.",
+   "text": "You have defeated the second Axon. Renoir had teleported the Paintress' heart away, and Lune proposed forging a weapon from the Axons' hearts to pierce the barrier.",
    "basis": "fallback",
-   "next": "Head to the Monolith and break the barrier protecting the Paintress."
+   "next": "Head to the Monolith and break the barrier."
   },
   "MONOLITH": {
    "text": "The barrier protecting the Paintress is broken, and the Paintress' heart has confronted the expedition and taken it inside the Monolith.",
    "basis": "wiki",
-   "next": "Make your way through the Monolith to reach the Paintress."
+   "next": "Cross the Monolith to reach the Paintress."
   },
   "PAINTRESS": {
    "text": "Inside the Monolith the expedition defeated Renoir and the Paintress herself.",
@@ -94,7 +94,7 @@
   "BACK_TO_LUMIERE": {
    "text": "You have returned to Lumiere as heroes after the Paintress's defeat.",
    "basis": "wiki",
-   "next": "Keep following the main story in Lumière toward the ending."
+   "next": "Follow the main story in Lumière to the end."
   }
  },
  "next_review": {

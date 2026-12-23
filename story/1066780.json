@@ -18,17 +18,17 @@
   "ACH_COMPLETE_FIRST_MISSION": {
    "text": "You have finished the first campaign mission, Mining Miracle, which opens the campaign.",
    "basis": "wiki",
-   "next": "Play the rest of the first era: Coffee and Colonialism, Highlands and Islands, Pacific Paradise, Trans-Siberian Railway, then Baghdad Railway."
+   "next": "Play Coffee and Colonialism, then the rest."
   },
   "ACH_COMPLETE_CAMPAIGN_A": {
    "text": "You have completed the first era of the campaign, the opening stretch of missions that began with Mining Miracle.",
    "basis": "wiki",
-   "next": "Work through the missions of the second era of the campaign."
+   "next": "Complete the second era's missions."
   },
   "ACH_COMPLETE_CAMPAIGN_B": {
    "text": "You have now completed both the first and second eras of the campaign, after finishing the first era.",
    "basis": "fallback",
-   "next": "Keep working through the remaining campaign missions until the entire campaign is complete."
+   "next": "Finish the remaining campaign missions."
   }
  },
  "next_review": {

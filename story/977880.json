@@ -17,7 +17,7 @@
  ],
  "steps": {
   "MainEndCH1": {
-   "text": "You followed miner John and Sam, the girl he adopted, through their underground town of Potcrock. Sam was expelled from school for wanting to see the outside world, and you were both banished on the old train Charon.",
+   "text": "You followed miner John and Sam, his adopted girl, through Potcrock. Sam was expelled from school for wanting to see the outside world; you were both banished on Charon.",
    "basis": "wiki"
   },
   "MainEndCH2": {
@@ -37,7 +37,7 @@
    "basis": "wiki"
   },
   "MainEndCH6": {
-   "text": "You followed Isabel's trail with William and his robot Daniel and rode the train Monkollywood, where the showman Solomon forced you into his game show and revealed his plans for a new humanity.",
+   "text": "You followed Isabel's trail with William and his robot Daniel and rode the train Monkollywood, where showman Solomon forced you into his game show and revealed his plans.",
    "basis": "wiki"
   },
   "MainEndCH7": {

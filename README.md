@@ -92,6 +92,13 @@ tells what comes next.
   each one. Only approved or revised recaps are published (`ai_review` counts
   them); a rejected step simply has no recap. Not yet reviewed by a person:
   report a spoiler as an issue and it will be cut.
+- `next` (optional, per step): a short "next goal", what to do now to reach
+  the next story step, never its outcome. Same rule: only reviewer-approved
+  goals are published (`next_review` counts them).
+- Length: recaps aim for one or two lines (at most ~170 characters) and
+  next goals for one line (at most 48), so a TV panel can show them without
+  scrolling. Longer ones are rewritten shorter by a model and published only
+  when a separate reviewer approves the rewrite (`story_batch.py merge-short`).
 
 ## Character art
 

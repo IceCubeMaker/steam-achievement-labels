@@ -17,17 +17,17 @@
   "achievement_prologue": {
    "text": "You have reached the first crossroads, where your journey on the peninsula begins.",
    "basis": "fallback",
-   "next": "Travel the peninsula's roads to reach the four major crossroads."
+   "next": "Reach the four major crossroads."
   },
   "achievement_crossroads": {
    "text": "You have reached the four major crossroads of the peninsula. Earlier you reached the first crossroads.",
    "basis": "fallback",
-   "next": "Find the enchantress, who lives in a secluded residence on the peninsula."
+   "next": "Find the enchantress's secluded residence."
   },
   "achievement_eudociadeal": {
    "text": "You have taken on a task from the enchantress: carrying the Golem Glove to the city. Earlier you reached the four major crossroads.",
    "basis": "fallback",
-   "next": "Carry the Golem Glove to the city and keep going with your mission."
+   "next": "Carry the Golem Glove to the city."
   }
  },
  "next_review": {

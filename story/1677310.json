@@ -20,7 +20,7 @@
  ],
  "steps": {
   "act1": {
-   "text": "You're in Dormont with Mirabelle, Odile, Bonnie and Isabeau, about to head into the House of Change to stop the King. Before setting out, you make a wish at the Favor Tree.",
+   "text": "You're in Dormont with Mirabelle, Odile, Bonnie and Isabeau, about to enter the House of Change to stop the King. First you wish at the Favor Tree.",
    "basis": "wiki"
   },
   "odilequest_firststrike": {
@@ -28,7 +28,7 @@
    "basis": "fallback"
   },
   "kingdeath": {
-   "text": "The House's trap killed you in its first corridor, and you woke in Dormont the day before, unharmed. Loop explained that you are stuck in a time loop, and you fought through the House's first three floors and their bosses again and again until the King defeated you.",
+   "text": "The House's trap killed you in its first corridor and you woke in Dormont the day before. You looped through the first three floors until the King defeated you.",
    "basis": "wiki"
   },
   "kingvictory": {
@@ -52,7 +52,7 @@
    "basis": "wiki"
   },
   "friendquest1": {
-   "text": "You've now spent time with all four friends, and you're pushing through the House with them. The loops are still going on, and you're trying to get to the end of your journey together.",
+   "text": "You've spent time with all four friends and are pushing through the House with them, still looping, trying to reach the end of your journey together.",
    "basis": "wiki"
   },
   "kingquest": {
@@ -60,7 +60,7 @@
    "basis": "wiki"
   },
   "loopquest": {
-   "text": "You've read books about Wish Craft, including the rituals behind it and how the Favor Tree grants wishes. This helps you understand the power the King used to freeze Vaugarde.",
+   "text": "You've read about Wish Craft, its rituals and how the Favor Tree grants wishes. This helps you understand the power the King used to freeze Vaugarde.",
    "basis": "wiki"
   },
   "epilogue": {

@@ -107,7 +107,7 @@
   "ACH_STORY_COMPLETE_ARMORY": {
    "text": "The queen has asked you to find King Bronner's murderer and the source of the Chaos spreading through Fahrul. You have unlocked the armory.",
    "basis": "fallback",
-   "next": "Head for the top of Frostbite Peak and slay the dragon there."
+   "next": "Climb Frostbite Peak and slay the dragon."
   },
   "ACH_STORY_FROSTBITE_DRAGON": {
    "text": "The queen has asked you to find King Bronner's murderer and the source of the Chaos spreading through Fahrul. You have slain the dragon at the top of Frostbite Peak.",
@@ -157,7 +157,7 @@
   "ACH_STORY_KILL_VEXOR_HARD": {
    "text": "The queen has asked you to find King Bronner's murderer and the source of the Chaos spreading through Fahrul. You have defeated Vexor on Master difficulty.",
    "basis": "fallback",
-   "next": "Keep pushing through the main story until you reach its final confrontation."
+   "next": "Push through the main story to its final fight."
   }
  },
  "next_review": {

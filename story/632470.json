@@ -17,12 +17,12 @@
   "ACH_COP_GOOD": {
    "text": "You have really earned Kim Kitsuragi's trust, making you the goodest of the good cops.",
    "basis": "fallback",
-   "next": "Recruit Detective Kim Kitsuragi, Precinct 57's finest."
+   "next": "Recruit Kim Kitsuragi of Precinct 57."
   },
   "ACH_KIM": {
    "text": "You have recruited Kim Kitsuragi, Precinct 57's finest.",
    "basis": "fallback",
-   "next": "Get a figurine from a Martinaise shop, then find Dolores Dei and offer it to her."
+   "next": "Get a figurine, offer it to Dolores Dei."
   },
   "ACH_DOLORES": {
    "text": "You offered a figurine to Dolores Dei, and the figurines did nothing to win her back.",
@@ -52,7 +52,7 @@
   "ACH_KIM_JACKET": {
    "text": "You have got Kim Kitsuragi to wear The Jacket.",
    "basis": "fallback",
-   "next": "Carry on through the game on Hardcore mode until the story is finished."
+   "next": "Finish the story on Hardcore mode."
   }
  },
  "next_review": {

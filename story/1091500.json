@@ -55,69 +55,69 @@
    "next": "Complete Judy Alvarez's storyline."
   },
   "UnderPressure": {
-   "text": "You have become a mercenary, stolen the Relic, interrogated Anders Hellman, found Alt Cunningham, talked with Hanako Arasaka, completed Panam's storyline and completed Judy's storyline.",
+   "text": "You have become a mercenary, stolen the Relic, found Alt Cunningham, talked with Hanako Arasaka and completed Panam's and Judy's storylines.",
    "basis": "fallback",
    "next": "Complete River Ward's storyline."
   },
   "FollowingTheRiver": {
-   "text": "You have become a mercenary, stolen the Relic, interrogated Anders Hellman, found Alt Cunningham, talked with Hanako Arasaka, completed Panam's storyline, watched Bushido X and completed River's storyline.",
+   "text": "You have stolen the Relic, found Alt Cunningham, talked with Hanako Arasaka, completed Panam's storyline, watched Bushido X and completed River's storyline.",
    "basis": "fallback",
    "next": "Save President Myers."
   },
   "AllThePresidentsMen": {
-   "text": "You have become a mercenary, stolen the Relic, interrogated Anders Hellman, found Alt Cunningham, talked with Hanako Arasaka, completed Panam's storyline, watched Bushido X, completed Judy's storyline and saved President Myers.",
+   "text": "You have found Alt Cunningham, talked with Hanako Arasaka, completed Panam's storyline, watched Bushido X, completed Judy's storyline and saved President Myers.",
    "basis": "fallback",
    "next": "Defeat the Chimera."
   },
   "IHateSpider": {
-   "text": "You have become a mercenary, stolen the Relic, interrogated Anders Hellman, found Alt Cunningham, talked with Hanako Arasaka, completed Panam's storyline, watched Bushido X, completed Judy's storyline, completed River's storyline and defeated the Chimera.",
+   "text": "You have completed Panam's storyline, watched Bushido X, completed Judy's and River's storylines, saved President Myers and defeated the Chimera.",
    "basis": "fallback",
    "next": "Leave Night City with the Aldecaldos."
   },
   "TheStar": {
-   "text": "You have become a mercenary, stolen the Relic, interrogated Anders Hellman, found Alt Cunningham, talked with Hanako Arasaka, completed Panam's storyline, watched Bushido X, completed Judy's storyline, completed River's storyline, saved President Myers and left with the Aldecaldos.",
+   "text": "You have completed Panam's, Judy's and River's storylines, watched Bushido X, saved President Myers, defeated the Chimera and left with the Aldecaldos.",
    "basis": "fallback",
    "next": "Complete Kerry Eurodyne's storyline."
   },
   "BornToBeWild": {
-   "text": "You have become a mercenary, stolen the Relic, interrogated Anders Hellman, found Alt Cunningham, talked with Hanako Arasaka, completed Panam's storyline, watched Bushido X, completed Judy's storyline, completed River's storyline, saved President Myers, defeated the Chimera and completed Kerry's storyline.",
+   "text": "You have completed Judy's and River's storylines, saved President Myers, defeated the Chimera, left with the Aldecaldos and completed Kerry's storyline.",
    "basis": "fallback",
    "next": "Complete “Run This Town”."
   },
   "Kingmaker": {
-   "text": "You have become a mercenary, stolen the Relic, interrogated Anders Hellman, found Alt Cunningham, talked with Hanako Arasaka, completed Panam's storyline, watched Bushido X, completed Judy's storyline, completed River's storyline, saved President Myers, defeated the Chimera, left with the Aldecaldos and completed Run This Town.",
+   "text": "You have saved President Myers, defeated the Chimera, left with the Aldecaldos, completed Kerry's storyline and completed Run This Town.",
    "basis": "fallback",
-   "next": "Take the next step in the Johnny Silverhand storyline."
+   "next": "Continue Johnny Silverhand's storyline."
   },
   "Temperance": {
-   "text": "You have become a mercenary, stolen the Relic, interrogated Anders Hellman, found Alt Cunningham, talked with Hanako Arasaka, completed Panam's storyline, watched Bushido X, completed Judy's storyline, completed River's storyline, saved President Myers, defeated the Chimera, left with the Aldecaldos, completed Kerry's storyline and let Johnny keep your body.",
+   "text": "You have defeated the Chimera, left with the Aldecaldos, completed Kerry's storyline and Run This Town, and let Johnny keep your body.",
    "basis": "fallback",
    "next": "Take Songbird to the stars."
   },
   "KingOfTheWands": {
-   "text": "You have become a mercenary, stolen the Relic, interrogated Anders Hellman, found Alt Cunningham, talked with Hanako Arasaka, completed Panam's storyline, watched Bushido X, completed Judy's storyline, completed River's storyline, saved President Myers, defeated the Chimera, left with the Aldecaldos, completed Kerry's storyline, completed Run This Town and taken Songbird to the stars.",
+   "text": "You have left with the Aldecaldos, completed Kerry's storyline and Run This Town, let Johnny keep your body and taken Songbird to the stars.",
    "basis": "fallback",
-   "next": "Help Takemura avenge the death of Saburo Arasaka."
+   "next": "Help Takemura avenge Saburo Arasaka."
   },
   "TheDevil": {
-   "text": "You have become a mercenary, stolen the Relic, interrogated Anders Hellman, found Alt Cunningham, talked with Hanako Arasaka, completed Panam's storyline, watched Bushido X, completed Judy's storyline, completed River's storyline, saved President Myers, defeated the Chimera, left with the Aldecaldos, completed Kerry's storyline, completed Run This Town, let Johnny keep your body and helped Takemura avenge Saburo.",
+   "text": "You have completed Kerry's storyline and Run This Town, let Johnny keep your body, taken Songbird to the stars and helped Takemura avenge Saburo.",
    "basis": "fallback",
    "next": "Take Songbird home."
   },
   "KingOfTheSwords": {
-   "text": "You have become a mercenary, stolen the Relic, interrogated Anders Hellman, found Alt Cunningham, talked with Hanako Arasaka, completed Panam's storyline, watched Bushido X, completed Judy's storyline, completed River's storyline, saved President Myers, defeated the Chimera, left with the Aldecaldos, completed Kerry's storyline, completed Run This Town, let Johnny keep your body, taken Songbird to the stars and taken Songbird home.",
+   "text": "You have completed Run This Town, let Johnny keep your body, taken Songbird to the stars, helped Takemura avenge Saburo and taken Songbird home.",
    "basis": "fallback",
    "next": "Deal with Songbird's latest request."
   },
   "KingOfThePentacles": {
-   "text": "You have become a mercenary, stolen the Relic, interrogated Anders Hellman, found Alt Cunningham, talked with Hanako Arasaka, completed Panam's storyline, watched Bushido X, completed Judy's storyline, completed River's storyline, saved President Myers, defeated the Chimera, left with the Aldecaldos, completed Kerry's storyline, completed Run This Town, let Johnny keep your body, taken Songbird to the stars, helped Takemura avenge Saburo and refused Songbird's request.",
+   "text": "You have let Johnny keep your body, taken Songbird to the stars, helped Takemura avenge Saburo and refused Songbird's request.",
    "basis": "fallback",
    "next": "Fulfill Songbird's request."
   },
   "KingOfTheCups": {
-   "text": "You have become a mercenary, stolen the Relic, interrogated Anders Hellman, found Alt Cunningham, talked with Hanako Arasaka, completed Panam's storyline, watched Bushido X, completed Judy's storyline, completed River's storyline, saved President Myers, defeated the Chimera, left with the Aldecaldos, completed Kerry's storyline, completed Run This Town, let Johnny keep your body, taken Songbird to the stars, helped Takemura avenge Saburo, taken Songbird home and fulfilled Songbird's request.",
+   "text": "You have let Johnny keep your body, taken Songbird to the stars, helped Takemura avenge Saburo, taken Songbird home and fulfilled her request.",
    "basis": "fallback",
-   "next": "Keep going through the rest of the main storyline until it ends."
+   "next": "Finish the main storyline."
   }
  },
  "next_review": {

@@ -28,7 +28,7 @@
    "next": "Enter the Quarantine Zone."
   },
   "TRACK_A2_QUARANTINE_ENTRANCE": {
-   "text": "Russell rescued you after the arrest and warned that the Combine planned to move Eli to Nova Prospekt. You have entered the Quarantine Zone, an area of City 17 overrun by alien creatures.",
+   "text": "Russell rescued you after the arrest and warned that the Combine planned to move Eli to Nova Prospekt. You entered the Quarantine Zone, overrun by alien creatures.",
    "basis": "wiki",
    "next": "Break open a supply crate with your bare hands."
   },
@@ -53,7 +53,7 @@
    "next": "Enter the explosive Xen infestation."
   },
   "TRACK_A2_DRAINAGE": {
-   "text": "Russell rescued you, you entered the Quarantine Zone, broke a supply crate, installed a pistol upgrade and received a tasty treat. You have entered an explosive Xen infestation.",
+   "text": "Russell rescued you and you entered the Quarantine Zone, broke a supply crate and installed a pistol upgrade. You have entered an explosive Xen infestation.",
    "basis": "fallback",
    "next": "Stop the prisoner transport train."
   },
@@ -68,7 +68,7 @@
    "next": "Get creative turning the power back on."
   },
   "TRACK_A3_HOTEL_LOBBY_BASEMENT": {
-   "text": "You derailed the prisoner train, and Eli told you the Combine are storing a superweapon in the Vault. You reached the Northern Star hotel and got creative turning its power back on.",
+   "text": "You derailed the prisoner train, and Eli said the Combine store a superweapon in the Vault. You reached the Northern Star hotel and got its power back on.",
    "basis": "wiki",
    "next": "Escape the underground pit."
   },
@@ -78,7 +78,7 @@
    "next": "Collect the SMG."
   },
   "TRACK_A3_HOTEL_INTERIOR_ROOFTOP": {
-   "text": "You derailed the prisoner train, and Eli told you about the superweapon in the Vault. You reached the Northern Star hotel and turned its power back on. You have collected the SMG.",
+   "text": "You derailed the prisoner train and Eli told you of the Vault superweapon. You reached the Northern Star hotel, restored its power and collected the SMG.",
    "basis": "fallback",
    "next": "Shut down the substation."
   },
@@ -95,7 +95,7 @@
   "TRACK_A4_C17_ZOO": {
    "text": "You defused explosive barrels at the Holden processing plant. You have reached the aquatic exhibits.",
    "basis": "wiki",
-   "next": "Solve the tanker yard's electrical puzzle and escape."
+   "next": "Solve the tanker yard electrical puzzle."
   },
   "TRACK_A4_C17_TANKER_YARD": {
    "text": "You defused explosive barrels at the Holden processing plant and reached the aquatic exhibits. You have solved the tanker yard's electrical puzzle and escaped.",
@@ -115,7 +115,7 @@
   "TRACK_A5_VAULT": {
    "text": "You have woken the Strider in the parking garage. You have reached the superweapon inside the Vault.",
    "basis": "wiki",
-   "next": "Keep going through the Vault until the main story is finished."
+   "next": "Go through the Vault to the end of the story."
   }
  },
  "next_review": {

@@ -30,17 +30,17 @@
   "NEW_ACHIEVEMENT_4_9": {
    "text": "You have learned to hunt and fight alongside Rost, the outcast who raised you.",
    "basis": "fallback",
-   "next": "Follow the quest markers to take down the Sawtooth threatening the Nora."
+   "next": "Take down the Sawtooth threatening the Nora."
   },
   "NEW_ACHIEVEMENT_4_10": {
    "text": "You have taken down the Sawtooth that threatened the Nora, using fire arrows and a tripcaster to bring the machine down.",
    "basis": "wiki",
-   "next": "Follow the quest markers to the corruption inside the Nora valley."
+   "next": "Reach the corruption in the Nora valley."
   },
   "NEW_ACHIEVEMENT_4_12": {
    "text": "You have destroyed the corruption inside the Nora valley.",
    "basis": "fallback",
-   "next": "Follow the quest markers to find the Nora War-Chief."
+   "next": "Find the Nora War-Chief."
   },
   "NEW_ACHIEVEMENT_4_20": {
    "text": "You have cleared the enemy camps alongside War-Chief Varl and fought the killers at the Ring of Metal, avenging the fallen Nora warriors.",
@@ -55,12 +55,12 @@
   "NEW_ACHIEVEMENT_4_21": {
    "text": "You helped Erend investigate Ersa's fate and foiled a plot against Meridian.",
    "basis": "fallback",
-   "next": "Follow the quest markers to the Eclipse battle camp."
+   "next": "Reach the Eclipse battle camp."
   },
   "NEW_ACHIEVEMENT_4_14": {
    "text": "You infiltrated the Eclipse battle camp and crashed their network.",
    "basis": "fallback",
-   "next": "Follow the quest markers to uncover the truth of Zero Dawn."
+   "next": "Uncover the truth of Zero Dawn."
   },
   "NEW_ACHIEVEMENT_4_15": {
    "text": "You discovered the truth of Zero Dawn.",
@@ -70,7 +70,7 @@
   "NEW_ACHIEVEMENT_4_16": {
    "text": "You broke the siege at the All-Mother and went inside the sacred mountain.",
    "basis": "wiki",
-   "next": "Aid the escapes of Uthid and the child king Itamen from the Shadow Carja."
+   "next": "Help Uthid and Itamen escape the Shadow Carja."
   },
   "NEW_ACHIEVEMENT_4_22": {
    "text": "You aided the escapes of Uthid and the child king Itamen from the Shadow Carja.",
@@ -80,12 +80,12 @@
   "NEW_ACHIEVEMENT_4_28": {
    "text": "You successfully assaulted Thunder's Drum.",
    "basis": "fallback",
-   "next": "Head up the mountain and drive out the threat within."
+   "next": "Head up the mountain and drive out the threat."
   },
   "NEW_ACHIEVEMENT_4_29": {
    "text": "You drove out the threat within the mountain.",
    "basis": "fallback",
-   "next": "Keep following the main quest markers until the story is finished."
+   "next": "Follow the main quest to the story's end."
   }
  },
  "next_review": {

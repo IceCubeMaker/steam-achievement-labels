@@ -11,6 +11,10 @@
                                    add reviewed "next goal" hints
                                    (work/story-next, work/story-next-reviews)
                                    to story/<appid>.json
+  story_batch.py merge-short APPID...
+                                   replace over-long recaps / next goals with
+                                   reviewed shorter rewrites (work/story-short,
+                                   work/story-short-reviews)
 
 A result file maps appid -> {"steps": {achievement id: recap}}. The recap of
 a step tells the story up to and including that step, never past it.
@@ -170,6 +174,45 @@ def merge_next(appids):
         print("story/", appid, f"{added}/{len(story['steps'])} next goals")
 
 
+SHORT = ROOT / "work" / "story-short"
+SHORT_REVIEWS = ROOT / "work" / "story-short-reviews"
+# what fits Time Left's TV panel without scrolling: next goal on one line,
+# recap in one or two lines after "Last time:"
+FIT_CHARS = {"text": 170, "next": 48}
+
+
+def merge_short(appids):
+    """Replace over-long recaps / next goals with shorter rewrites, only where
+    a separate reviewer approved or revised the rewrite and it fits."""
+    for appid in appids:
+        story_path, res_path = STORY / f"{appid}.json", SHORT / f"game-{appid}.json"
+        rev_path = SHORT_REVIEWS / f"game-{appid}.json"
+        if not (story_path.exists() and res_path.exists() and rev_path.exists()):
+            print(f"{appid} skipped (needs story file, rewrites and their review)", file=sys.stderr)
+            continue
+        story = json.loads(story_path.read_text())
+        got = json.loads(res_path.read_text()).get(str(appid), {}).get("steps", {})
+        verdicts = json.loads(rev_path.read_text()).get(str(appid), {}).get("steps", {})
+        counts = {"text": 0, "next": 0, "kept": 0}
+        for a, fields in got.items():
+            step = story["steps"].get(a)
+            for field, new in fields.items():
+                if not step or field not in FIT_CHARS or not step.get(field):
+                    continue
+                v = (verdicts.get(a) or {}).get(field) or {}
+                text = (
+                    str(new).strip() if v.get("verdict") == "approve"
+                    else str(v.get("text", "")).strip() if v.get("verdict") == "revise" else ""
+                )
+                if text and len(text) <= FIT_CHARS[field] and len(text) < len(step[field]):
+                    step[field] = text
+                    counts[field] += 1
+                else:
+                    counts["kept"] += 1
+        story_path.write_text(json.dumps(story, ensure_ascii=False, indent=1) + "\n")
+        print("story/", appid, f"{counts['text']} recaps, {counts['next']} next goals shortened, {counts['kept']} kept")
+
+
 if __name__ == "__main__":
     if sys.argv[1:2] == ["make"]:
         make(int(sys.argv[3]) if sys.argv[2:3] == ["--size"] else 8)
@@ -177,5 +220,7 @@ if __name__ == "__main__":
         merge(sys.argv[2:])
     elif sys.argv[1:2] == ["merge-next"]:
         merge_next(sys.argv[2:])
+    elif sys.argv[1:2] == ["merge-short"]:
+        merge_short(sys.argv[2:])
     else:
         sys.exit(__doc__)

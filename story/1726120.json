@@ -28,7 +28,7 @@
   "B03_Boss": {
    "text": "You have beaten the Forgotten boss, after the Scotsman and the Explorer.",
    "basis": "fallback",
-   "next": "Keep going through Golf Purgatory to finish the main story."
+   "next": "Keep going through Golf Purgatory."
   }
  },
  "next_review": {

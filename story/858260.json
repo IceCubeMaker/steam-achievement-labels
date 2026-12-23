@@ -22,17 +22,17 @@
   "ACH_TUTORIAL_COMPLETE": {
    "text": "You are a Rune Knight fighting back The Calamity. You have now completed the tutorial and reached Rokar.",
    "basis": "fallback",
-   "next": "Defeat the first Boss encounter of the Shattered Woods."
+   "next": "Defeat the first Shattered Woods boss."
   },
   "ACH_SHATTEREDWOODS_BOSS1": {
    "text": "You are a Rune Knight fighting back The Calamity. You have also defeated your first opponent, and now you have beaten the first boss of the Shattered Woods.",
    "basis": "fallback",
-   "next": "Defeat the second Boss encounter of the Shattered Woods."
+   "next": "Defeat the second Shattered Woods boss."
   },
   "ACH_SHATTEREDWOODS_BOSS2": {
    "text": "You are a Rune Knight fighting back The Calamity. You have now defeated the second boss of the Shattered Woods, the Fallen Guardians.",
    "basis": "fallback",
-   "next": "Defeat the final Boss encounter of the Shattered Woods."
+   "next": "Defeat the final Shattered Woods boss."
   }
  },
  "next_review": {

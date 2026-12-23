@@ -16,17 +16,17 @@
  ],
  "steps": {
   "A_PAID_OFF": {
-   "text": "You are a Sleeper, a human mind digitized into a robot body, who escaped indentured servitude and reached the Eye, a station left in anarchy. You have cleared a debt and repaid a favour to your first friend there.",
+   "text": "You are a Sleeper, a human mind in a robot body who reached the Eye, a station in anarchy. You have cleared a debt and repaid a favour to your first friend there.",
    "basis": "fallback",
    "next": "Help Ankhita get a new shipmind for her ship."
   },
   "A_MINDCRAFT": {
-   "text": "You are a Sleeper, a human mind digitized into a robot body, who escaped indentured servitude and reached the Eye, a station left in anarchy. You have built a shipmind from scattered fragments.",
+   "text": "You are a Sleeper, a human mind in a robot body who reached the Eye, a station in anarchy. You have built a shipmind from scattered fragments.",
    "basis": "fallback",
    "next": "Look for a place of your own on the station."
   },
   "A_SQUATTERS_RIGHTS": {
-   "text": "You are a Sleeper, a human mind digitized into a robot body, who escaped indentured servitude and reached the Eye, a station left in anarchy. You have found a place on the station and made it your own.",
+   "text": "You are a Sleeper, a human mind in a robot body who reached the Eye, a station in anarchy. You have found a place on the station and made it yours.",
    "basis": "fallback",
    "next": "Stop the signal."
   },
@@ -36,14 +36,14 @@
    "next": "Meet Castor about getting a ticket off the Eye."
   },
   "A_THE_RUNNING_GAME": {
-   "text": "You are a Sleeper, a human mind digitized into a robot body, who escaped indentured servitude and reached the Eye, a station left in anarchy. You have done whatever it took to get that ticket.",
+   "text": "You are a Sleeper, a human mind in a robot body who reached the Eye, a station in anarchy. You have done whatever it took to get that ticket.",
    "basis": "fallback",
-   "next": "Witness a lifetime of bad decisions catching up with someone."
+   "next": "Witness bad decisions catching up with someone."
   },
   "A_FOR_A_FEW_CHITS_MORE": {
-   "text": "You are a Sleeper, a human mind digitized into a robot body, who escaped indentured servitude and reached the Eye, a station left in anarchy. You have watched a lifetime of bad decisions catch up with someone.",
+   "text": "You are a Sleeper, a human mind in a robot body who reached the Eye, a station in anarchy. You have watched a lifetime of bad decisions catch up with someone.",
    "basis": "fallback",
-   "next": "Keep going with the story until it reaches its end."
+   "next": "Follow the story to its end."
   }
  },
  "next_review": {

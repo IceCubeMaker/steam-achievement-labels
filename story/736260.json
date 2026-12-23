@@ -60,7 +60,7 @@
   "BABA_MOUNTAIN": {
    "text": "You have completed the mountain, one of the puzzle areas of Baba Is You.",
    "basis": "fallback",
-   "next": "Keep solving the remaining puzzles until you beat the game."
+   "next": "Solve the remaining puzzles to beat the game."
   }
  },
  "next_review": {

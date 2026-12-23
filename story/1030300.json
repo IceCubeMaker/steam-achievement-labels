@@ -26,7 +26,7 @@
   "FIRST_SILK_SKILL": {
    "text": "Hornet has been captured by veiled bugs, has escaped into the depths of Pharloom, and is heading for the Citadel. You have bound your first Silk Skill.",
    "basis": "fallback",
-   "next": "Head into The Marrow and defeat the Bell Beast there."
+   "next": "Defeat the Bell Beast in The Marrow."
   },
   "DEFEATED_BELLBEAST": {
    "text": "You have come through Moss Grotto and Bone Bottom, picked up Silkspear at Mosshome, and freed and defeated the Bell Beast in The Marrow. That unlocked Bellway travel.",
@@ -39,9 +39,9 @@
    "next": "Head to the Deep Docks and defeat Lace there."
   },
   "DEFEATED_LACE_1": {
-   "text": "You have reached the Deep Docks and defeated Lace, a child-like fencer who taunts Hornet as she heads for the Citadel. Your route so far has run through Moss Grotto, Bone Bottom and The Marrow.",
+   "text": "You reached the Deep Docks and defeated Lace, who taunts Hornet as she heads for the Citadel, after Moss Grotto, Bone Bottom and The Marrow.",
    "basis": "wiki",
-   "next": "Make your way to the Far Fields and defeat the Fourth Chorus."
+   "next": "Defeat the Fourth Chorus in the Far Fields."
   },
   "DEFEATED_SONG_GOLEM": {
    "text": "After the Deep Docks you have crossed the Far Fields and defeated the Fourth Chorus. The Citadel is still ahead of you.",
@@ -56,7 +56,7 @@
   "FIRST_SILK_SPOOL": {
    "text": "Hornet has been captured by veiled bugs, has escaped into the depths of Pharloom, and is heading for the Citadel. You have acquired 2 Spool Fragments.",
    "basis": "fallback",
-   "next": "Head through Shellwood to Bellhart and defeat Widow there."
+   "next": "Defeat Widow at Bellhart, via Shellwood."
   },
   "DEFEATED_WIDOW": {
    "text": "Hornet has been captured by veiled bugs, has escaped into the depths of Pharloom, and is heading for the Citadel. You have defeated Widow.",
@@ -66,22 +66,22 @@
   "FIRST_MASK": {
    "text": "Hornet has been captured by veiled bugs, has escaped into the depths of Pharloom, and is heading for the Citadel. You have acquired 4 Mask Shards.",
    "basis": "fallback",
-   "next": "Head to Blasted Steps and defeat the Last Judge there."
+   "next": "Defeat the Last Judge in Blasted Steps."
   },
   "DEFEATED_LAST_JUDGE_1": {
-   "text": "You have passed through Moss Grotto, The Marrow, the Deep Docks, the Far Fields, Greymoor, Bellhart and Shellwood to Blasted Steps, where you defeated the Last Judge. That ends Act 1.",
+   "text": "You passed through Moss Grotto, The Marrow, the Deep Docks, Far Fields, Greymoor, Bellhart and Shellwood to Blasted Steps and defeated the Last Judge. Act 1 ends.",
    "basis": "wiki",
-   "next": "Enter the Underworks and head to the Choral Chambers, where the Cogwork Dancers block the way."
+   "next": "Defeat the Cogwork Dancers in Choral Chambers."
   },
   "DEFEATED_COGWORK_DANCERS": {
    "text": "Act 2 has begun in the Underworks. You have pushed through the Choral Chambers and defeated the Cogwork Dancers that blocked the way.",
    "basis": "wiki",
-   "next": "Make your way to The Stage in the Whispering Vaults and defeat Trobbio."
+   "next": "Defeat Trobbio at The Stage."
   },
   "DEFEATED_TROBBIO": {
    "text": "You have reached the Underworks, the start of Act 2, and defeated Trobbio on The Stage in the Whispering Vaults.",
    "basis": "wiki",
-   "next": "Travel along the western path of Sinner's Road and through The Mist to the Exhaust Organ, and defeat the optional Phantom there."
+   "next": "Defeat the optional Phantom at Exhaust Organ."
   },
   "DEFEATED_PHANTOM_1": {
    "text": "You have defeated Phantom, an optional boss from Act 1 found in the Exhaust Organ, which is reached along the western path of Sinner's Road and through The Mist.",
@@ -96,42 +96,42 @@
   "SHAKRA_FINAL_QUEST": {
    "text": "Hornet has been captured by veiled bugs, has escaped into the depths of Pharloom, and is heading for the Citadel. You have granted Shakra's wish.",
    "basis": "fallback",
-   "next": "Head to The Slab and defeat First Sinner, an optional boss there."
+   "next": "Defeat the optional First Sinner in The Slab."
   },
   "DEFEATED_FIRST_SINNER": {
    "text": "You have defeated First Sinner, an optional boss in The Slab, after using the Key of the Apostate.",
    "basis": "wiki",
-   "next": "Reach the Coral Tower in the Sands of Karak, which requires the Elegy of the Deep, and defeat Crust King Khann."
+   "next": "Defeat Crust King Khann at the Coral Tower."
   },
   "DEFEATED_CORAL_KING": {
    "text": "You have defeated Crust King Khann, the Tyrant, in the Coral Tower in the Sands of Karak, which requires the Elegy of the Deep to reach.",
    "basis": "wiki",
-   "next": "Find the hidden passage west of the Underworks and defeat Nyleth at the Grand Gate."
+   "next": "Defeat Nyleth at the Grand Gate."
   },
   "DEFEATED_FLOWER_QUEEN": {
    "text": "You have defeated Nyleth, the Seed, at the Grand Gate, which is reached through a hidden passage west of the Underworks.",
    "basis": "wiki",
-   "next": "Return to the Far Fields and follow a newly opened path to defeat Skarrsinger Karmelita."
+   "next": "Defeat Skarrsinger Karmelita in the Far Fields."
   },
   "DEFEATED_HUNTER_QUEEN": {
    "text": "You have defeated Skarrsinger Karmelita, the Diva, in the Far Fields, which you reach through a newly opened path there.",
    "basis": "wiki",
-   "next": "Claim the Everbloom from within a distant memory."
+   "next": "Claim the Everbloom from a distant memory."
   },
   "WHITE_FLOWER_GAINED": {
-   "text": "Hornet has been captured by veiled bugs, has escaped into the depths of Pharloom, and is heading for the Citadel. You have claimed the Everbloom from within a distant memory.",
+   "text": "Hornet escaped into the depths of Pharloom and is heading for the Citadel. You have claimed the Everbloom from within a distant memory.",
    "basis": "fallback",
-   "next": "Unlock the Fatal Resolve wish, then head to Mount Fay and defeat Pinstress."
+   "next": "Unlock Fatal Resolve; beat Pinstress, Mount Fay."
   },
   "PINSTRESS_WISH": {
    "text": "You have defeated Pinstress on Mount Fay, which was unlocked through the Fatal Resolve wish.",
    "basis": "wiki",
-   "next": "Unlock the Hero's Call wish, then head to the Blasted Steps and defeat Lost Garmond."
+   "next": "Unlock Hero's Call; defeat Lost Garmond."
   },
   "GARMOND_FINAL_QUEST": {
    "text": "You have defeated Lost Garmond at the Blasted Steps, which was unlocked through the Hero's Call wish.",
    "basis": "wiki",
-   "next": "Reach Lost Verdania, which requires the Elegy of the Deep, and defeat the Clover Dancers."
+   "next": "Defeat the Clover Dancers in Lost Verdania."
   },
   "DEFEATED_GREEN_PRINCE": {
    "text": "You have defeated the Clover Dancers in Lost Verdania, which requires the Elegy of the Deep to reach.",
@@ -141,7 +141,7 @@
   "EVA_FINAL_QUEST": {
    "text": "Hornet has been captured by veiled bugs, has escaped into the depths of Pharloom, and is heading for the Citadel. You have bound Eva.",
    "basis": "fallback",
-   "next": "Keep pressing on through Pharloom toward the Citadel and follow the main story to its finish."
+   "next": "Head for the Citadel and finish the story."
   }
  },
  "next_review": {
