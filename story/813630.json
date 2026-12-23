@@ -1,0 +1,87 @@
+{
+ "appid": 813630,
+ "schema": 1,
+ "model": "claude-haiku-5-5",
+ "generated": 1797992639,
+ "reviewed": false,
+ "ai_review": {
+  "model": "claude-haiku-5-5",
+  "approved": 17,
+  "rejected": 0
+ },
+ "license": "CC BY-SA 4.0",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Supraland (revision 1381496954)",
+  "https://en.wikipedia.org/wiki/Supraland"
+ ],
+ "steps": {
+  "Out_of_bed": {
+   "text": "You have made your first step into the playdough sandbox of Supraland.",
+   "basis": "fallback"
+  },
+  "The_Blues": {
+   "text": "You have set out to find out what the Blues are up to.",
+   "basis": "fallback"
+  },
+  "Hillclimb": {
+   "text": "You have climbed to the top of the hill.",
+   "basis": "fallback"
+  },
+  "MacGuffin": {
+   "text": "You have driven the plot forward.",
+   "basis": "fallback"
+  },
+  "True_Holy_Spirit": {
+   "text": "You have infiltrated the unholy spirit.",
+   "basis": "fallback"
+  },
+  "WelcometoOrangeburg": {
+   "text": "You have arrived in Orangeburg, a temporary stop on the way.",
+   "basis": "fallback"
+  },
+  "WrinkleInSpacetime": {
+   "text": "You have got your translocator back.",
+   "basis": "fallback"
+  },
+  "Holy_Sword": {
+   "text": "You have found the upgrade for the holy sword.",
+   "basis": "fallback"
+  },
+  "Freed_from_Prison": {
+   "text": "You have freed yourself with the new gun.",
+   "basis": "fallback"
+  },
+  "BeatTheBigOne": {
+   "text": "You have defeated the Rattle Hag, who was just big.",
+   "basis": "fallback"
+  },
+  "Robbed": {
+   "text": "Your stuff has been taken from you, and you have lost it all.",
+   "basis": "fallback"
+  },
+  "Infiltrated": {
+   "text": "You have sneaked into Blue Ville.",
+   "basis": "fallback"
+  },
+  "BlueKing": {
+   "text": "You have arrived in the throne room of the Blue King's lair.",
+   "basis": "fallback"
+  },
+  "GunBack": {
+   "text": "You have got the gun back, your favourite of all the MacGuffins.",
+   "basis": "fallback"
+  },
+  "CoinsBack": {
+   "text": "You have got your coins back.",
+   "basis": "fallback"
+  },
+  "Translocator": {
+   "text": "You have got your cousin's mysterious gun.",
+   "basis": "fallback"
+  },
+  "Deserved": {
+   "text": "You have reached the end of the story.",
+   "basis": "fallback"
+  }
+ }
+}

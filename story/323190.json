@@ -1,0 +1,22 @@
+{
+ "appid": 323190,
+ "schema": 1,
+ "model": "claude-haiku-5-5",
+ "generated": 1797992766,
+ "reviewed": false,
+ "ai_review": {
+  "model": "claude-haiku-5-5",
+  "approved": 1,
+  "rejected": 0
+ },
+ "license": "CC BY-SA 4.0",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Frostpunk (revision 1384325823)"
+ ],
+ "steps": {
+  "Reconquest: This is New London, Over": {
+   "text": "You have made contact with New London, the city that London refugees built around their generator in the frozen North.",
+   "basis": "fallback"
+  }
+ }
+}

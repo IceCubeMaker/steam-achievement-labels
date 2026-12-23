@@ -1,0 +1,40 @@
+{
+ "appid": 323580,
+ "schema": 1,
+ "model": "claude-haiku-5-5",
+ "generated": 1797992766,
+ "reviewed": false,
+ "ai_review": {
+  "model": "claude-haiku-5-5",
+  "approved": 5,
+  "rejected": 0
+ },
+ "license": "CC BY-SA 4.0",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Jotun_(video_game) (revision 1354040919)",
+  "https://www.wikipedia.org/wiki/Jotun_(video_game)",
+  "https://medium.com/gaminglinkmedia/jera-boss-walkthrough-jotun-valhalla-edition-4ee14dd15aa4"
+ ],
+ "steps": {
+  "nature_kill": {
+   "text": "You have defeated Jera, the plant giant. Thora, a Viking woman with an inglorious death, has been sent across the realms by Odin to prove herself worthy of Valhalla.",
+   "basis": "wiki"
+  },
+  "loot_kill": {
+   "text": "You have defeated Fé, the warrior giant of the cave, after Jera. Odin's trials continue, and you have one step closer to Valhalla.",
+   "basis": "wiki"
+  },
+  "winter_kill": {
+   "text": "You have defeated Isa, the ice giant, after Jera and Fé. You are still on Odin's trials to prove yourself and enter Valhalla.",
+   "basis": "wiki"
+  },
+  "storm_kill": {
+   "text": "You have defeated Hagalaz, the lightning giant, after Jera, Fé and Isa, and you press on toward Valhalla.",
+   "basis": "wiki"
+  },
+  "fire_kill": {
+   "text": "You have defeated Kaunan, the fire giant, the last of the five Jotnar Odin set you to defeat. You are close to proving yourself for Valhalla.",
+   "basis": "wiki"
+  }
+ }
+}

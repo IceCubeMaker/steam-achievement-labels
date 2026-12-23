@@ -52,11 +52,20 @@ def is_game_article(title):
     return any("video games" in c["title"].lower() for c in page.get("categories", []))
 
 
+def same_title(title, name):
+    """The article is about this game, not a sequel or sibling: its title,
+    without a "(video game)"-style suffix, has exactly the game's words
+    (Frostpunk is not Frostpunk 2)."""
+    norm = lambda s: re.findall(r"[a-z0-9]+", re.sub(r"\s*\([^)]*\)\s*$", "", s).lower())
+    edition = r"\b((complete|definitive|valhalla|deluxe|enhanced|game of the year|goty)\s+)?edition\b|\bthe (final|pristine) cut\b"
+    return norm(title) == norm(re.sub(edition, "", name, flags=re.I))
+
+
 def find_article(name):
     for query in (f"{name} video game", name):
         hits = api(action="query", list="search", srsearch=query, srlimit=5)["query"]["search"]
         for hit in hits:
-            if is_game_article(hit["title"]):
+            if same_title(hit["title"], name) and is_game_article(hit["title"]):
                 return hit["title"]
     return None
 

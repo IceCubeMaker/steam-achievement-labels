@@ -1,0 +1,50 @@
+{
+ "appid": 1045840,
+ "schema": 1,
+ "model": "claude-haiku-5-5",
+ "generated": 1797992639,
+ "reviewed": false,
+ "ai_review": {
+  "model": "claude-haiku-5-5",
+  "approved": 8,
+  "rejected": 0
+ },
+ "license": "CC BY-SA 4.0",
+ "sources": [
+  "https://steamah.com/intruders-hide-and-seek-all-collectibles/"
+ ],
+ "steps": {
+  "ACH_MENUCHO": {
+   "text": "You restored power in the laundry room, talked with your father in the kitchen, set the table, and made your way toward Irene's room.",
+   "basis": "wiki"
+  },
+  "ACH_HIJOSCASA": {
+   "text": "You have completed chapter 2.",
+   "basis": "fallback"
+  },
+  "ACH_CATACIEGA": {
+   "text": "You joined your parents in the cellar and reached Irene's room by way of the terrace and the laundry room.",
+   "basis": "wiki"
+  },
+  "ACH_NIMALO": {
+   "text": "You used your father's computer and entered a password to open his files.",
+   "basis": "wiki"
+  },
+  "ACH_TECUIDO": {
+   "text": "You talked with your parents in the cellar and broke a ventilation shaft to reach a room below.",
+   "basis": "wiki"
+  },
+  "ACH_EXAMVEZ": {
+   "text": "You have completed chapter 8.",
+   "basis": "wiki"
+  },
+  "ACH_PRUEBAS": {
+   "text": "You searched the second-floor laboratory for clues and took an elevator down to a secret basement to find pills.",
+   "basis": "wiki"
+  },
+  "ACH_REUFAM": {
+   "text": "You have reached the family meeting in chapter 7.",
+   "basis": "fallback"
+  }
+ }
+}

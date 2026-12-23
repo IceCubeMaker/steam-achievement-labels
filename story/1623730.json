@@ -1,0 +1,87 @@
+{
+ "appid": 1623730,
+ "schema": 1,
+ "model": "claude-haiku-5-5",
+ "generated": 1797992887,
+ "reviewed": false,
+ "ai_review": {
+  "model": "claude-haiku-5-5",
+  "approved": 17,
+  "rejected": 0
+ },
+ "license": "CC BY-SA 4.0",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Palworld (revision 1392335250)",
+  "https://eip.gg/palworld/guides/tower-boss-order-level-strategies/"
+ ],
+ "steps": {
+  "Pal_Achievement_1": {
+   "text": "You washed up on the Palpagos Islands and were sent to the Towers and the World Tree. Zoe Rayne attacked you in her Tower; you defeated her and Grizzbolt, and she dropped a Key Sphere, which the village chief says each Tower leader holds.",
+   "basis": "wiki"
+  },
+  "Pal_Achievement_2": {
+   "text": "You've defeated Lily and Lyleen at the Free Pal Alliance Tower, adding a second Key Sphere to the ones you need for the World Tree. Each Tower leader holds one.",
+   "basis": "wiki"
+  },
+  "Pal_Achievement_4": {
+   "text": "You've defeated Axel and Orserk at the Brothers of the Eternal Pyre Tower, so three Key Spheres are now yours. The World Tree is still ahead.",
+   "basis": "wiki"
+  },
+  "Pal_Achievement_3": {
+   "text": "You've defeated Marcus and Faleris at the PIDF Tower, so four Key Spheres are now yours. The World Tree is still ahead of you.",
+   "basis": "wiki"
+  },
+  "Pal_Achievement_5": {
+   "text": "You've defeated Victor and Shadowbeak at the Pal Genetic Research Unit Tower, adding a fifth Key Sphere. The World Tree is still ahead of you.",
+   "basis": "wiki"
+  },
+  "Pal_Achievement_13": {
+   "text": "You've defeated Saya and Selyne, the Blossom Sovereign. The World Tree is still ahead of you.",
+   "basis": "fallback"
+  },
+  "Pal_Achievement_32": {
+   "text": "You've defeated Bjorn and Bastigor, the Feybreak Sovereign. The World Tree is still ahead of you.",
+   "basis": "fallback"
+  },
+  "Pal_Achievement_72": {
+   "text": "You've defeated Auri and Shaolong, the Sunreach Sovereign. The World Tree is still ahead of you.",
+   "basis": "fallback"
+  },
+  "Pal_Achievement_76": {
+   "text": "You've joined forces with Zoe and Grizzbolt, earning her respect.",
+   "basis": "fallback"
+  },
+  "Pal_Achievement_84": {
+   "text": "You've joined forces with Astralym, the creature that was sealed inside the World Tree.",
+   "basis": "fallback"
+  },
+  "Pal_Achievement_77": {
+   "text": "You've joined forces with Lily and Lyleen, the Forest Sovereign.",
+   "basis": "fallback"
+  },
+  "Pal_Achievement_83": {
+   "text": "You've joined forces with Auri and Shaolong, the Sunreach Sovereign.",
+   "basis": "fallback"
+  },
+  "Pal_Achievement_78": {
+   "text": "You've joined forces with Axel and Orserk, the Volcano Sovereign.",
+   "basis": "fallback"
+  },
+  "Pal_Achievement_79": {
+   "text": "You've joined forces with Marcus and Faleris, the Desert Sovereign.",
+   "basis": "fallback"
+  },
+  "Pal_Achievement_80": {
+   "text": "You've joined forces with Victor and Shadowbeak, the Astral Sovereign.",
+   "basis": "fallback"
+  },
+  "Pal_Achievement_81": {
+   "text": "You've joined forces with Saya and Selyne, the Blossom Sovereign.",
+   "basis": "fallback"
+  },
+  "Pal_Achievement_82": {
+   "text": "You've joined forces with Bjorn and Bastigor, the Feybreak Sovereign.",
+   "basis": "fallback"
+  }
+ }
+}

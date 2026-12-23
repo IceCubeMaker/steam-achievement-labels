@@ -17,6 +17,9 @@ import sys
 import time
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from story_sources import same_title  # noqa: E402
+
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "work" / "story-src"
 BATCHES = ROOT / "work" / "story-batches"
@@ -97,6 +100,10 @@ def merge(files):
             sources = list(entry.get("sources", []))
             src_path = SRC / f"{appid}.json"
             src = json.loads(src_path.read_text()) if src_path.exists() else {}
+            if src.get("plot") and not same_title(src["title"], src["name"]):
+                # the plot came from another game's article (Hades for Hades II)
+                print(f"{f}: {appid} skipped (plot from '{src['title']}', not this game)", file=sys.stderr)
+                continue
             if src.get("plot"):  # the Wikipedia plot was given as background
                 sources.insert(0, f"{src['url']} (revision {src['revid']})")
             (STORY / f"{appid}.json").write_text(

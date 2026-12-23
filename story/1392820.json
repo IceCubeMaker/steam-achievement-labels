@@ -1,0 +1,22 @@
+{
+ "appid": 1392820,
+ "schema": 1,
+ "model": "claude-haiku-5-5",
+ "generated": 1797992887,
+ "reviewed": false,
+ "ai_review": {
+  "model": "claude-haiku-5-5",
+  "approved": 1,
+  "rejected": 0
+ },
+ "license": "CC BY-SA 4.0",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Milk_Inside_a_Bag_of_Milk_Inside_a_Bag_of_Milk (revision 1382302163)"
+ ],
+ "steps": {
+  "Achievement01_O!1": {
+   "text": "The day starts with you walking with the girl to a grocery store to buy milk for her mother. Her walk is hard, and she is stuck on which foot is on the asphalt and which is on the grass.",
+   "basis": "fallback"
+  }
+ }
+}

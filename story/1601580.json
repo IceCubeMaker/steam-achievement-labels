@@ -1,0 +1,76 @@
+{
+ "appid": 1601580,
+ "schema": 1,
+ "model": "claude-haiku-5-5",
+ "generated": 1797992657,
+ "reviewed": false,
+ "ai_review": {
+  "model": "claude-haiku-5-5",
+  "approved": 13,
+  "rejected": 0
+ },
+ "license": "CC BY-SA 4.0",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Frostpunk_2 (revision 1391586886)",
+  "https://www.gamepressure.com/frostpunk-2/all-chapters/ze115eb",
+  "https://www.gamepressure.com/frostpunk-2/chapter-1/z0115de",
+  "https://www.gamepressure.com/frostpunk-2/chapter-2/zc115e0",
+  "https://www.gamepressure.com/frostpunk-2/walkthrough/zd115d2",
+  "https://game8.co/games/Frostpunk-2/archives/473351",
+  "https://www.theclick.gg/frostpunk-2-the-surge-achievements/"
+ ],
+ "steps": {
+  "Machine": {
+   "text": "You have had your first conversation with Tesla's thinking Machine in the vault, which holds the blueprints for electricity and the Tesla Generator.",
+   "basis": "wiki"
+  },
+  "NoEvil": {
+   "text": "You have kept the Wanderers alive through their first hard stretch, saving the seals and keeping the elders in your care.",
+   "basis": "fallback"
+  },
+  "FinishS3Act1": {
+   "text": "You have unlocked Tesla's Legacy, survived the first Whiteout and completed Chapter I.",
+   "basis": "wiki"
+  },
+  "Storm": {
+   "text": "You have decided how to face the frost, choosing to defeat it or embrace it, before the next whiteout arrives.",
+   "basis": "wiki"
+  },
+  "FinishS3Act2": {
+   "text": "You have harnessed your first Whiteout and completed Chapter II.",
+   "basis": "wiki"
+  },
+  "FinishS3Act3": {
+   "text": "You have come through the Storm of the Century and completed Chapter III.",
+   "basis": "wiki"
+  },
+  "FinishS2Act1": {
+   "text": "You have regained access to Aurora.",
+   "basis": "fallback"
+  },
+  "FinishS2Act2": {
+   "text": "You have held on to power in New Edinburgh until the mountain awakes.",
+   "basis": "fallback"
+  },
+  "FinishS2Story": {
+   "text": "You have seen the Breach of Trust scenario through to its end.",
+   "basis": "fallback"
+  },
+  "Apocalyptic": {
+   "text": "You have completed the Apocalyptic Whiteout tale.",
+   "basis": "fallback"
+  },
+  "NLChallenge": {
+   "text": "You have completed the story on Steward difficulty.",
+   "basis": "fallback"
+  },
+  "NLLegacy": {
+   "text": "You have completed the story on Captain difficulty.",
+   "basis": "fallback"
+  },
+  "Democrat": {
+   "text": "You have completed the story on Captain difficulty without passing any Rule laws.",
+   "basis": "fallback"
+  }
+ }
+}

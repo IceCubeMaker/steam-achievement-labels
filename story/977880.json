@@ -1,0 +1,56 @@
+{
+ "appid": 977880,
+ "schema": 1,
+ "model": "claude-haiku-5-5",
+ "generated": 1797992766,
+ "reviewed": false,
+ "ai_review": {
+  "model": "claude-haiku-5-5",
+  "approved": 9,
+  "rejected": 0
+ },
+ "license": "CC BY-SA 4.0",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Eastward_(video_game) (revision 1386377263)",
+  "https://nightlygamingbinge.com/eastward-guides/",
+  "https://wikipedia.com/wiki/Eastward_(video_game)"
+ ],
+ "steps": {
+  "MainEndCH1": {
+   "text": "You followed miner John and Sam, the girl he adopted, through their underground town of Potcrock. Sam was expelled from school for wanting to see the outside world, and you were both banished on the old train Charon.",
+   "basis": "wiki"
+  },
+  "MainEndCH2": {
+   "text": "You reached the small settlement of Greenberg, where a factory released the MIASMA and destroyed the town. Isabel rescued John and Sam and helped them leave on Charon.",
+   "basis": "wiki"
+  },
+  "MainEndCH3": {
+   "text": "You arrived in New Dam City, where you met Isabel and Princess Alva and worked as Alva's lab assistants while building a life in the city.",
+   "basis": "wiki"
+  },
+  "MainEndCH4": {
+   "text": "The MIASMA came back to New Dam City. The Buddha Fan held off the first wave, but during the second attack Alva was lost at the controls.",
+   "basis": "wiki"
+  },
+  "MainEndCH5": {
+   "text": "Grieving Alva, Isabel took her body and set out on a search for a way to bring her back, heading toward Ester City.",
+   "basis": "wiki"
+  },
+  "MainEndCH6": {
+   "text": "You followed Isabel's trail with William and his robot Daniel and rode the train Monkollywood, where the showman Solomon forced you into his game show and revealed his plans for a new humanity.",
+   "basis": "wiki"
+  },
+  "MainEndCH7": {
+   "text": "In Ester City you searched for Isabel and learned about the time loop that keeps the city frozen. You looked for the Flame of Time, the key to the Eternal Tower.",
+   "basis": "wiki"
+  },
+  "MiniEndFake": {
+   "text": "You have made it through the main story, from Potcrock to Ester City, and defeated the Demon King in Earth Born.",
+   "basis": "fallback"
+  },
+  "MiniEndTrue": {
+   "text": "Across seven chapters you followed John and Sam from Potcrock through Greenberg and New Dam City to Ester City. You have now finished the true ending in Earth Born.",
+   "basis": "fallback"
+  }
+ }
+}

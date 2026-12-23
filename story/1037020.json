@@ -1,0 +1,46 @@
+{
+ "appid": 1037020,
+ "schema": 1,
+ "model": "claude-haiku-5-5",
+ "generated": 1797992887,
+ "reviewed": false,
+ "ai_review": {
+  "model": "claude-haiku-5-5",
+  "approved": 7,
+  "rejected": 0
+ },
+ "license": "CC BY-SA 4.0",
+ "sources": [
+  "https://www.levelwinner.com/scourgebringer-guide-tips-tricks-strategies/"
+ ],
+ "steps": {
+  "SB_ACHIEVEMENT_10": {
+   "text": "You are Kyhra, climbing the Ordeal tower, and you have beaten a Judge of The Entangled Ingress.",
+   "basis": "fallback"
+  },
+  "SB_ACHIEVEMENT_11": {
+   "text": "You have now beaten a Judge of The Still Bastion, having already beaten a Judge of The Entangled Ingress.",
+   "basis": "wiki"
+  },
+  "SB_ACHIEVEMENT_12": {
+   "text": "You have now beaten a Judge of The Wasted Pit, after the Judges of The Entangled Ingress and The Still Bastion.",
+   "basis": "fallback"
+  },
+  "SB_ACHIEVEMENT_21": {
+   "text": "You have now beaten the Judge of The Living Walls.",
+   "basis": "fallback"
+  },
+  "SB_ACHIEVEMENT_27": {
+   "text": "You have now beaten the Judge of The Old World.",
+   "basis": "fallback"
+  },
+  "SB_ACHIEVEMENT_37": {
+   "text": "You've accepted Kriterion's Judgment, which your run reached after beating several Judges.",
+   "basis": "fallback"
+  },
+  "SB_ACHIEVEMENT_33": {
+   "text": "You've beaten the Judge of The Beyond, one of the realms in your climb.",
+   "basis": "fallback"
+  }
+ }
+}

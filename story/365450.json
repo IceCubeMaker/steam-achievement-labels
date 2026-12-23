@@ -1,0 +1,26 @@
+{
+ "appid": 365450,
+ "schema": 1,
+ "model": "claude-haiku-5-5",
+ "generated": 1797992766,
+ "reviewed": false,
+ "ai_review": {
+  "model": "claude-haiku-5-5",
+  "approved": 2,
+  "rejected": 0
+ },
+ "license": "CC BY-SA 4.0",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Hacknet (revision 1383424899)"
+ ],
+ "steps": {
+  "progress_entropy": {
+   "text": "Bit contacted you about his death and taught you the basics of hacking. You passed Entropy's test by finding their proxy and shutting down a tabloid server that spoke against them, and Entropy accepted you into its ranks.",
+   "basis": "fallback"
+  },
+  "progress_csec": {
+   "text": "You were invited to CSEC, another hacking group. After stealing a fried chicken chain's recipe for them, you were given an account on their contract hub.",
+   "basis": "fallback"
+  }
+ }
+}

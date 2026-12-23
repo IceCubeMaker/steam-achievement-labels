@@ -1,0 +1,56 @@
+{
+ "appid": 683320,
+ "schema": 1,
+ "model": "claude-haiku-5-5",
+ "generated": 1797992766,
+ "reviewed": false,
+ "ai_review": {
+  "model": "claude-haiku-5-5",
+  "approved": 9,
+  "rejected": 0
+ },
+ "license": "CC BY-SA 4.0",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Gris (revision 1379903469)",
+  "https://gamerwalkthroughs.com/gris/",
+  "https://imdb.com/title/tt9386794/plotsummary"
+ ],
+ "steps": {
+  "Z1_DISCOVER_RED": {
+   "text": "You woke in a grey, colourless world after a statue dropped you, and you have brought back the first colour. Your voice is still lost, so keep walking forward.",
+   "basis": "fallback"
+  },
+  "Z2_DISCOVER_GREEN": {
+   "text": "Another colour has returned as you push on through the grey lands. The world is slowly coming back to life.",
+   "basis": "fallback"
+  },
+  "Z3_DISCOVER_BLUE": {
+   "text": "A third colour has been restored to your world, and you keep gathering the lights that power the strange structures around you.",
+   "basis": "fallback"
+  },
+  "Z4_DISCOVER_YELLOW": {
+   "text": "A fourth colour has come back, and the world is more vivid than the grey one you woke up in.",
+   "basis": "fallback"
+  },
+  "Z5_ACCEPTANCE": {
+   "text": "You have reached the stage of grief called acceptance.",
+   "basis": "fallback"
+  },
+  "Z4_DEPRESSION": {
+   "text": "You have reached the fourth stage of grief, depression, and you carry on through the world you are restoring.",
+   "basis": "fallback"
+  },
+  "Z1_DENIAL": {
+   "text": "You are at the first stage of grief, denial, early in your journey through the grey world.",
+   "basis": "fallback"
+  },
+  "Z2_ANGER": {
+   "text": "You have moved past denial and reached the second stage of grief, anger.",
+   "basis": "fallback"
+  },
+  "Z3_BARGAINING": {
+   "text": "You have reached the third stage of grief, bargaining, and you keep pressing on through the world.",
+   "basis": "fallback"
+  }
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "appid": 2714620,
+ "schema": 1,
+ "model": "claude-haiku-5-5",
+ "generated": 1797992639,
+ "reviewed": false,
+ "ai_review": {
+  "model": "claude-haiku-5-5",
+  "approved": 2,
+  "rejected": 0
+ },
+ "license": "CC BY-SA 4.0",
+ "sources": [
+  "https://intoindiegames.com/walkthrough-hub/duck-detective-the-ghost-of-glamping-walkthrough-solutions-guide/"
+ ],
+ "steps": {
+  "Achievement.WarmingUp": {
+   "text": "You solved your first deducktion, the Old Flame case. Ana's silence turns out to be down to the Duck Detective's own irresponsibility.",
+   "basis": "wiki"
+  },
+  "Achievement.Kicking": {
+   "text": "You have filled out every suspect's name in the case file.",
+   "basis": "fallback"
+  }
+ }
+}

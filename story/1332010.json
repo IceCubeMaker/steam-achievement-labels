@@ -1,0 +1,38 @@
+{
+ "appid": 1332010,
+ "schema": 1,
+ "model": "claude-haiku-5-5",
+ "generated": 1797992754,
+ "reviewed": false,
+ "ai_review": {
+  "model": "claude-haiku-5-5",
+  "approved": 4,
+  "rejected": 0
+ },
+ "license": "CC BY-SA 4.0",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Stray_(video_game) (revision 1384348967)",
+  "https://gamepressure.com/stray-1/list-of-all-chapters/zb1008b",
+  "https://www.pushsquare.com/guides/stray-jail",
+  "https://www.pushsquare.com/guides/stray-midtown-walkthrough",
+  "https://www.powerpyx.com/stray-chapter-11-walkthrough/"
+ ],
+ "steps": {
+  "ACH_012": {
+   "text": "You have met B-12, the small drone whose AI was downloaded into its body in a lab, and you have started activating it in The Flat.",
+   "basis": "wiki"
+  },
+  "ACH_013": {
+   "text": "You fell into a chasm, were separated from your friends and reached an unpopulated underground city. You have also had B-12 translate for you while talking to a robot.",
+   "basis": "fallback"
+  },
+  "ACH_014": {
+   "text": "You have made your way through the Slums, Rooftops, Sewers and Antvillage, and reached Midtown, a large urban area and factory that calls for careful sneaking.",
+   "basis": "wiki"
+  },
+  "ACH_015": {
+   "text": "You have been taken to the jail after Midtown and are locked in a small cage above the water.",
+   "basis": "wiki"
+  }
+ }
+}

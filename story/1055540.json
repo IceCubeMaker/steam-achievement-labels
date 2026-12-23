@@ -1,0 +1,23 @@
+{
+ "appid": 1055540,
+ "schema": 1,
+ "model": "claude-haiku-5-5",
+ "generated": 1797992887,
+ "reviewed": false,
+ "ai_review": {
+  "model": "claude-haiku-5-5",
+  "approved": 1,
+  "rejected": 0
+ },
+ "license": "CC BY-SA 4.0",
+ "sources": [
+  "https://en.wikipedia.org/wiki/A_Short_Hike (revision 1385695002)",
+  "https://en.wikipedia.org/wiki/A_Short_Hike"
+ ],
+ "steps": {
+  "ReachedSummit": {
+   "text": "You're Claire, a young bird who came to Hawk Peak Provincial Park to help your aunt May, the park ranger. Along the trail you did favours for the animals you met and collected golden feathers to reach higher ledges, and now you've made it to the summit of Hawk Peak.",
+   "basis": "wiki"
+  }
+ }
+}

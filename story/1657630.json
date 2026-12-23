@@ -1,0 +1,31 @@
+{
+ "appid": 1657630,
+ "schema": 1,
+ "model": "claude-haiku-5-5",
+ "generated": 1797992766,
+ "reviewed": false,
+ "ai_review": {
+  "model": "claude-haiku-5-5",
+  "approved": 3,
+  "rejected": 0
+ },
+ "license": "CC BY-SA 4.0",
+ "sources": [
+  "https://www.destructoid.com/?p=978156",
+  "https://www.neonlightsmedia.com/blog/slime-rancher-2-100-percent-achievement-guide"
+ ],
+ "steps": {
+  "FarRangeFriends": {
+   "text": "You have used the Comm Station to receive gifts from Mochi, Viktor, Thora, Ogden and BOb.",
+   "basis": "wiki"
+  },
+  "WatchOutForMinotaurs": {
+   "text": "You have opened a door to the Grey Labyrinth, a strange area beyond the ranch.",
+   "basis": "fallback"
+  },
+  "CoreBreach": {
+   "text": "You have entered the Prismacore deep within the Grey Labyrinth.",
+   "basis": "wiki"
+  }
+ }
+}

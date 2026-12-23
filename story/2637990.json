@@ -1,0 +1,26 @@
+{
+ "appid": 2637990,
+ "schema": 1,
+ "model": "claude-haiku-5-5",
+ "generated": 1797992639,
+ "reviewed": false,
+ "ai_review": {
+  "model": "claude-haiku-5-5",
+  "approved": 2,
+  "rejected": 0
+ },
+ "license": "CC BY-SA 4.0",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Duck_Detective:_The_Secret_Salami (revision 1389265796)"
+ ],
+ "steps": {
+  "Achievement.EarlyBird": {
+   "text": "You have solved your first deducktion.",
+   "basis": "fallback"
+  },
+  "Achievement.DucksRow": {
+   "text": "You have filled out every suspect's name in the case file.",
+   "basis": "fallback"
+  }
+ }
+}

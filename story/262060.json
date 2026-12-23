@@ -1,0 +1,34 @@
+{
+ "appid": 262060,
+ "schema": 1,
+ "model": "claude-haiku-5-5",
+ "generated": 1797992766,
+ "reviewed": false,
+ "ai_review": {
+  "model": "claude-haiku-5-5",
+  "approved": 4,
+  "rejected": 0
+ },
+ "license": "CC BY-SA 4.0",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Darkest_Dungeon (revision 1390156042)"
+ ],
+ "steps": {
+  "welcome_home": {
+   "text": "You have inherited an estate from an Ancestor who dug too deep under his manor and released horrors on the land. You have reached the estate and are ready to clean it up.",
+   "basis": "fallback"
+  },
+  "visit_graveyard": {
+   "text": "You have visited the graveyard on the estate, among the dead. Your task is to recruit adventurers and send them on expeditions into the manor and the dungeons below.",
+   "basis": "fallback"
+  },
+  "first_boss": {
+   "text": "You have slain your first boss, one of the evil creatures on the estate. Your expeditions continue into the manor and the dungeons beneath it.",
+   "basis": "fallback"
+  },
+  "dismas_and_reynauld_completed": {
+   "text": "Dismas and Reynauld have made it to the final Darkest Dungeon quest, the source of the land's corruption. The estate's last trials are ahead of your party.",
+   "basis": "fallback"
+  }
+ }
+}

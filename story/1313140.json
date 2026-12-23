@@ -1,0 +1,60 @@
+{
+ "appid": 1313140,
+ "schema": 1,
+ "model": "claude-haiku-5-5",
+ "generated": 1797992639,
+ "reviewed": false,
+ "ai_review": {
+  "model": "claude-haiku-5-5",
+  "approved": 10,
+  "rejected": 0
+ },
+ "license": "CC BY-SA 4.0",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Cult_of_the_Lamb (revision 1391745387)",
+  "https://cult-of-the-lamb.fandom.com/wiki/Bishops_of_the_Old_Faith",
+  "https://thegameslayer.com/guides/cult-of-the-lamb-should-you-bow-or-refuse-the-bishops/"
+ ],
+ "steps": {
+  "DEAL_WITH_THE_DEVIL": {
+   "text": "You have made a deal that cannot be undone.",
+   "basis": "fallback"
+  },
+  "FIRST_FOLLOWER": {
+   "text": "You have gained your first follower, the first devotee of your cult.",
+   "basis": "fallback"
+  },
+  "KILL_FIRST_BOSS": {
+   "text": "You have defeated the first mini-boss, a non-believer.",
+   "basis": "fallback"
+  },
+  "DELIVER_FIRST_SERMON": {
+   "text": "You have delivered your first sermon and let the Word be known.",
+   "basis": "fallback"
+  },
+  "FIRST_RITUAL": {
+   "text": "You have performed your first ritual, and a new world awaits.",
+   "basis": "fallback"
+  },
+  "KILL_BOSS_1": {
+   "text": "You have defeated Leshy.",
+   "basis": "fallback"
+  },
+  "FIX_LIGHTHOUSE": {
+   "text": "You have reignited the lighthouse.",
+   "basis": "fallback"
+  },
+  "KILL_BOSS_2": {
+   "text": "You have defeated Heket.",
+   "basis": "fallback"
+  },
+  "KILL_BOSS_3": {
+   "text": "You have defeated Kallamar.",
+   "basis": "fallback"
+  },
+  "KILL_BOSS_4": {
+   "text": "You have defeated Shamura.",
+   "basis": "fallback"
+  }
+ }
+}

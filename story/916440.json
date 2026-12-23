@@ -1,0 +1,82 @@
+{
+ "appid": 916440,
+ "schema": 1,
+ "model": "claude-haiku-5-5",
+ "generated": 1797992639,
+ "reviewed": false,
+ "ai_review": {
+  "model": "claude-haiku-5-5",
+  "approved": 16,
+  "rejected": 0
+ },
+ "license": "CC BY-SA 4.0",
+ "sources": [
+  "https://www.gamepressure.com/anno-1800/chapter-2-a-sign-of-fire/zbc1e2"
+ ],
+ "steps": {
+  "1": {
+   "text": "You have obtained a ticket home.",
+   "basis": "fallback"
+  },
+  "2": {
+   "text": "You have opened the letter you were asked to deliver to Eli Bleakworth.",
+   "basis": "fallback"
+  },
+  "4": {
+   "text": "You filled Sir Archibald Blake's bulk order by building schooners, gunboats and frigates and selling them at his port.",
+   "basis": "wiki"
+  },
+  "6": {
+   "text": "You have discovered the New World in the campaign.",
+   "basis": "fallback"
+  },
+  "5": {
+   "text": "You recovered your father's journal from a wreck and handed it to Sir Archibald Blake, and you have read it through.",
+   "basis": "wiki"
+  },
+  "7": {
+   "text": "You have set out to rescue Isabel's comrades.",
+   "basis": "fallback"
+  },
+  "8": {
+   "text": "You tracked a smuggler's boat past the lighthouse to a small cove and sank it.",
+   "basis": "wiki"
+  },
+  "3": {
+   "text": "You delivered the letter to Eli Bleakworth without opening it.",
+   "basis": "fallback"
+  },
+  "211": {
+   "text": "You have settled on Manola.",
+   "basis": "fallback"
+  },
+  "20": {
+   "text": "You have obtained The Great Eastern through Archibald's special quest, The Floating City.",
+   "basis": "fallback"
+  },
+  "120": {
+   "text": "You found Sir John Faithful's lost expedition to the Northwest Passage.",
+   "basis": "fallback"
+  },
+  "101": {
+   "text": "You completed the story quest The Great Exhibition in Sunken Treasures.",
+   "basis": "fallback"
+  },
+  "87": {
+   "text": "You published one of Dr. Hugo Mercier's propaganda articles in your newspaper, The Anarchist.",
+   "basis": "fallback"
+  },
+  "9": {
+   "text": "You found all the arsonists and evacuated Bright Sands.",
+   "basis": "fallback"
+  },
+  "90": {
+   "text": "You completed Dr. Hugo Mercier's main arc in The Anarchist.",
+   "basis": "fallback"
+  },
+  "91": {
+   "text": "You defeated Dr. Hugo Mercier, ending the Anarchist threat.",
+   "basis": "fallback"
+  }
+ }
+}
