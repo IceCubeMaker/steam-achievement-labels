@@ -19,83 +19,108 @@
  "steps": {
   "TRACK_A1_INTRO_WORLD_2": {
    "text": "Combine forces arrested you and your father Eli in City 17. You have broken out of the Combine prisoner transport vehicle.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Search a corpse and loot it."
   },
   "TRAINING_LOOT_ZOMBIE": {
    "text": "Combine forces arrested you and your father Eli in City 17. You have looted a corpse.",
-   "basis": "fallback"
+   "basis": "fallback",
+   "next": "Enter the Quarantine Zone."
   },
   "TRACK_A2_QUARANTINE_ENTRANCE": {
    "text": "Russell rescued you after the arrest and warned that the Combine planned to move Eli to Nova Prospekt. You have entered the Quarantine Zone, an area of City 17 overrun by alien creatures.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Break open a supply crate with your bare hands."
   },
   "TRAINING_BREAK_ITEM_CRATE": {
    "text": "Russell rescued you and warned that the Combine planned to move Eli to Nova Prospekt. You have broken open a supply crate with your bare hands.",
-   "basis": "fallback"
+   "basis": "fallback",
+   "next": "Install your first pistol upgrade."
   },
   "TRAINING_FIRST_PISTOL_UPGRADE": {
    "text": "Russell rescued you, and you have entered the Quarantine Zone. You have installed your first pistol upgrade.",
-   "basis": "fallback"
+   "basis": "fallback",
+   "next": "Receive a tasty treat."
   },
   "TRACK_A2_HIDEOUT": {
    "text": "Russell rescued you, you entered the Quarantine Zone and broke a supply crate by hand. You have received a tasty treat.",
-   "basis": "fallback"
+   "basis": "fallback",
+   "next": "Collect the shotgun."
   },
   "TRACK_A2_HEADCRABS_TUNNEL": {
    "text": "Russell rescued you, you entered the Quarantine Zone, broke a supply crate and installed a pistol upgrade. You have collected the shotgun.",
-   "basis": "fallback"
+   "basis": "fallback",
+   "next": "Enter the explosive Xen infestation."
   },
   "TRACK_A2_DRAINAGE": {
    "text": "Russell rescued you, you entered the Quarantine Zone, broke a supply crate, installed a pistol upgrade and received a tasty treat. You have entered an explosive Xen infestation.",
-   "basis": "fallback"
+   "basis": "fallback",
+   "next": "Stop the prisoner transport train."
   },
   "TRACK_A2_TRAIN_YARD": {
    "text": "Combine forces arrested you and Eli, and the prisoner transport train carried him away. You have stopped the train by derailing it.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Reach the Northern Star."
   },
   "TRACK_A3_STATION_STREET": {
    "text": "You derailed the prisoner train, and Eli told you the Combine are storing a superweapon in the Vault. You have reached the Northern Star hotel.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Get creative turning the power back on."
   },
   "TRACK_A3_HOTEL_LOBBY_BASEMENT": {
    "text": "You derailed the prisoner train, and Eli told you the Combine are storing a superweapon in the Vault. You reached the Northern Star hotel and got creative turning its power back on.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Escape the underground pit."
   },
   "TRACK_A3_HOTEL_UNDERGROUND_PIT": {
    "text": "You derailed the prisoner train, and Eli told you about the superweapon in the Vault. You reached the Northern Star hotel. You have escaped the underground pit.",
-   "basis": "fallback"
+   "basis": "fallback",
+   "next": "Collect the SMG."
   },
   "TRACK_A3_HOTEL_INTERIOR_ROOFTOP": {
    "text": "You derailed the prisoner train, and Eli told you about the superweapon in the Vault. You reached the Northern Star hotel and turned its power back on. You have collected the SMG.",
-   "basis": "fallback"
+   "basis": "fallback",
+   "next": "Shut down the substation."
   },
   "TRACK_A3_HOTEL_STREET": {
    "text": "You reached the Northern Star hotel and turned its power back on. You escaped the underground pit. You have shut down a substation.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Defuse a roomful of explosive barrels."
   },
   "TRACK_A3_C17_PROCESSING_PLANT": {
    "text": "You reached the Northern Star hotel and turned its power back on. You have defused a roomful of explosive barrels at the Holden Company processing plant.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Reach the aquatic exhibits."
   },
   "TRACK_A4_C17_ZOO": {
    "text": "You defused explosive barrels at the Holden processing plant. You have reached the aquatic exhibits.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Solve the tanker yard's electrical puzzle and escape."
   },
   "TRACK_A4_C17_TANKER_YARD": {
    "text": "You defused explosive barrels at the Holden processing plant and reached the aquatic exhibits. You have solved the tanker yard's electrical puzzle and escaped.",
-   "basis": "fallback"
+   "basis": "fallback",
+   "next": "Start climbing the water tower."
   },
   "TRACK_A4_C17_WATER_TOWER": {
    "text": "You reached the aquatic exhibits. You have started climbing the water tower.",
-   "basis": "fallback"
+   "basis": "fallback",
+   "next": "Wake the Strider in the parking garage."
   },
   "TRACK_A4_C17_PARKING_GARAGE": {
    "text": "You reached the aquatic exhibits and solved the tanker yard's electrical puzzle. You have woken the Strider in the parking garage.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Get to the superweapon in the Vault."
   },
   "TRACK_A5_VAULT": {
    "text": "You have woken the Strider in the parking garage. You have reached the superweapon inside the Vault.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Keep going through the Vault until the main story is finished."
   }
+ },
+ "next_review": {
+  "model": "claude-haiku-5-5",
+  "approved": 20,
+  "rejected": 0
  }
 }

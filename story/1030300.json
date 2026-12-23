@@ -13,108 +13,140 @@
  "sources": [
   "https://en.wikipedia.org/wiki/Hollow_Knight:_Silksong (revision 1392726174)",
   "https://games.gg/hollow-knight-silksong/guides/hollow-knight-silksong-walkthrough-area-order-acts-1-2-3/",
-  "https://www.nintendolife.com/guides/hollow-knight-silksong-all-bosses-in-order-locations-and-rewards"
+  "https://www.nintendolife.com/guides/hollow-knight-silksong-all-bosses-in-order-locations-and-rewards",
+  "https://en.wikipedia.org/wiki/Hollow_Knight:_Silksong",
+  "https://www.nintendolife.com/guides/hollow-knight-silksong-progression-guide-recommended-route"
  ],
  "steps": {
   "FIRST_TOOL": {
    "text": "Hornet has been captured by veiled bugs, has escaped into the depths of Pharloom, and is heading for the Citadel. You have acquired your first Tool.",
-   "basis": "fallback"
+   "basis": "fallback",
+   "next": "Bind your first Silk Skill."
   },
   "FIRST_SILK_SKILL": {
    "text": "Hornet has been captured by veiled bugs, has escaped into the depths of Pharloom, and is heading for the Citadel. You have bound your first Silk Skill.",
-   "basis": "fallback"
+   "basis": "fallback",
+   "next": "Head into The Marrow and defeat the Bell Beast there."
   },
   "DEFEATED_BELLBEAST": {
    "text": "You have come through Moss Grotto and Bone Bottom, picked up Silkspear at Mosshome, and freed and defeated the Bell Beast in The Marrow. That unlocked Bellway travel.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Grant your first wish."
   },
   "FIRST_WISH": {
    "text": "Hornet has been captured by veiled bugs, has escaped into the depths of Pharloom, and is heading for the Citadel. You have granted your first wish.",
-   "basis": "fallback"
+   "basis": "fallback",
+   "next": "Head to the Deep Docks and defeat Lace there."
   },
   "DEFEATED_LACE_1": {
    "text": "You have reached the Deep Docks and defeated Lace, a child-like fencer who taunts Hornet as she heads for the Citadel. Your route so far has run through Moss Grotto, Bone Bottom and The Marrow.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Make your way to the Far Fields and defeat the Fourth Chorus."
   },
   "DEFEATED_SONG_GOLEM": {
    "text": "After the Deep Docks you have crossed the Far Fields and defeated the Fourth Chorus. The Citadel is still ahead of you.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Claim your first Crest."
   },
   "FIRST_CREST": {
    "text": "You have freed the Bell Beast and defeated Lace in the Deep Docks, and you have claimed your first Crest.",
-   "basis": "fallback"
+   "basis": "fallback",
+   "next": "Acquire 2 Spool Fragments."
   },
   "FIRST_SILK_SPOOL": {
    "text": "Hornet has been captured by veiled bugs, has escaped into the depths of Pharloom, and is heading for the Citadel. You have acquired 2 Spool Fragments.",
-   "basis": "fallback"
+   "basis": "fallback",
+   "next": "Head through Shellwood to Bellhart and defeat Widow there."
   },
   "DEFEATED_WIDOW": {
    "text": "Hornet has been captured by veiled bugs, has escaped into the depths of Pharloom, and is heading for the Citadel. You have defeated Widow.",
-   "basis": "fallback"
+   "basis": "fallback",
+   "next": "Acquire 4 Mask Shards."
   },
   "FIRST_MASK": {
    "text": "Hornet has been captured by veiled bugs, has escaped into the depths of Pharloom, and is heading for the Citadel. You have acquired 4 Mask Shards.",
-   "basis": "fallback"
+   "basis": "fallback",
+   "next": "Head to Blasted Steps and defeat the Last Judge there."
   },
   "DEFEATED_LAST_JUDGE_1": {
    "text": "You have passed through Moss Grotto, The Marrow, the Deep Docks, the Far Fields, Greymoor, Bellhart and Shellwood to Blasted Steps, where you defeated the Last Judge. That ends Act 1.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Enter the Underworks and head to the Choral Chambers, where the Cogwork Dancers block the way."
   },
   "DEFEATED_COGWORK_DANCERS": {
    "text": "Act 2 has begun in the Underworks. You have pushed through the Choral Chambers and defeated the Cogwork Dancers that blocked the way.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Make your way to The Stage in the Whispering Vaults and defeat Trobbio."
   },
   "DEFEATED_TROBBIO": {
    "text": "You have reached the Underworks, the start of Act 2, and defeated Trobbio on The Stage in the Whispering Vaults.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Travel along the western path of Sinner's Road and through The Mist to the Exhaust Organ, and defeat the optional Phantom there."
   },
   "DEFEATED_PHANTOM_1": {
    "text": "You have defeated Phantom, an optional boss from Act 1 found in the Exhaust Organ, which is reached along the western path of Sinner's Road and through The Mist.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Head to The Cradle and defeat Lace there."
   },
   "DEFEATED_LACE_2": {
    "text": "You have reached The Cradle and defeated Lace there, the child-like fencer who has crossed your path again and again.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Grant Shakra's wish."
   },
   "SHAKRA_FINAL_QUEST": {
    "text": "Hornet has been captured by veiled bugs, has escaped into the depths of Pharloom, and is heading for the Citadel. You have granted Shakra's wish.",
-   "basis": "fallback"
+   "basis": "fallback",
+   "next": "Head to The Slab and defeat First Sinner, an optional boss there."
   },
   "DEFEATED_FIRST_SINNER": {
    "text": "You have defeated First Sinner, an optional boss in The Slab, after using the Key of the Apostate.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Reach the Coral Tower in the Sands of Karak, which requires the Elegy of the Deep, and defeat Crust King Khann."
   },
   "DEFEATED_CORAL_KING": {
    "text": "You have defeated Crust King Khann, the Tyrant, in the Coral Tower in the Sands of Karak, which requires the Elegy of the Deep to reach.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Find the hidden passage west of the Underworks and defeat Nyleth at the Grand Gate."
   },
   "DEFEATED_FLOWER_QUEEN": {
    "text": "You have defeated Nyleth, the Seed, at the Grand Gate, which is reached through a hidden passage west of the Underworks.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Return to the Far Fields and follow a newly opened path to defeat Skarrsinger Karmelita."
   },
   "DEFEATED_HUNTER_QUEEN": {
    "text": "You have defeated Skarrsinger Karmelita, the Diva, in the Far Fields, which you reach through a newly opened path there.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Claim the Everbloom from within a distant memory."
   },
   "WHITE_FLOWER_GAINED": {
    "text": "Hornet has been captured by veiled bugs, has escaped into the depths of Pharloom, and is heading for the Citadel. You have claimed the Everbloom from within a distant memory.",
-   "basis": "fallback"
+   "basis": "fallback",
+   "next": "Unlock the Fatal Resolve wish, then head to Mount Fay and defeat Pinstress."
   },
   "PINSTRESS_WISH": {
    "text": "You have defeated Pinstress on Mount Fay, which was unlocked through the Fatal Resolve wish.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Unlock the Hero's Call wish, then head to the Blasted Steps and defeat Lost Garmond."
   },
   "GARMOND_FINAL_QUEST": {
    "text": "You have defeated Lost Garmond at the Blasted Steps, which was unlocked through the Hero's Call wish.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Reach Lost Verdania, which requires the Elegy of the Deep, and defeat the Clover Dancers."
   },
   "DEFEATED_GREEN_PRINCE": {
    "text": "You have defeated the Clover Dancers in Lost Verdania, which requires the Elegy of the Deep to reach.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Bind Eva."
   },
   "EVA_FINAL_QUEST": {
    "text": "Hornet has been captured by veiled bugs, has escaped into the depths of Pharloom, and is heading for the Citadel. You have bound Eva.",
-   "basis": "fallback"
+   "basis": "fallback",
+   "next": "Keep pressing on through Pharloom toward the Citadel and follow the main story to its finish."
   }
+ },
+ "next_review": {
+  "model": "claude-haiku-5-5",
+  "approved": 25,
+  "rejected": 0
  }
 }

@@ -16,7 +16,13 @@
  "steps": {
   "LEAVE_WELL": {
    "text": "You have left the well behind and made it out into the wider world.",
-   "basis": "fallback"
+   "basis": "fallback",
+   "next": "Keep exploring the world outside the well."
   }
+ },
+ "next_review": {
+  "model": "claude-haiku-5-5",
+  "approved": 1,
+  "rejected": 0
  }
 }

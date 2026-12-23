@@ -17,15 +17,23 @@
  "steps": {
   "B01_Boss": {
    "text": "You are a golfer in Golf Purgatory. You have beaten the Scotsman, the first boss.",
-   "basis": "fallback"
+   "basis": "fallback",
+   "next": "Beat the Explorer boss fight."
   },
   "B02_Boss": {
    "text": "You have beaten the Explorer boss in Golf Purgatory, after the Scotsman.",
-   "basis": "fallback"
+   "basis": "fallback",
+   "next": "Beat the Forgotten boss fight."
   },
   "B03_Boss": {
    "text": "You have beaten the Forgotten boss, after the Scotsman and the Explorer.",
-   "basis": "fallback"
+   "basis": "fallback",
+   "next": "Keep going through Golf Purgatory to finish the main story."
   }
+ },
+ "next_review": {
+  "model": "claude-haiku-5-5",
+  "approved": 3,
+  "rejected": 0
  }
 }

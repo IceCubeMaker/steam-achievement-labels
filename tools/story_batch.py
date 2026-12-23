@@ -7,6 +7,10 @@
   story_batch.py merge FILE...     check results (every story step of every
                                    game exactly once, non-empty text) and write
                                    story/<appid>.json
+  story_batch.py merge-next APPID...
+                                   add reviewed "next goal" hints
+                                   (work/story-next, work/story-next-reviews)
+                                   to story/<appid>.json
 
 A result file maps appid -> {"steps": {achievement id: recap}}. The recap of
 a step tells the story up to and including that step, never past it.
@@ -131,10 +135,47 @@ def merge(files):
             print("story/", appid, len(expected), "steps")
 
 
+NEXT = ROOT / "work" / "story-next"
+NEXT_REVIEWS = ROOT / "work" / "story-next-reviews"
+MAX_NEXT_CHARS = 450
+
+
+def merge_next(appids):
+    """Add AI-approved "next goal" hints to published story files: per step,
+    what to do now to reach the next story step. Same rule as the recaps:
+    only steps a separate reviewer approved or revised."""
+    for appid in appids:
+        story_path, res_path = STORY / f"{appid}.json", NEXT / f"game-{appid}.json"
+        rev_path = NEXT_REVIEWS / f"game-{appid}.json"
+        if not (story_path.exists() and res_path.exists() and rev_path.exists()):
+            print(f"{appid} skipped (needs story file, next goals and their review)", file=sys.stderr)
+            continue
+        story = json.loads(story_path.read_text())
+        got = json.loads(res_path.read_text()).get(str(appid), {})
+        verdicts = json.loads(rev_path.read_text()).get(str(appid), {}).get("steps", {})
+        added = 0
+        for a, step in story["steps"].items():
+            step.pop("next", None)
+            v = verdicts.get(a) or {}
+            text = (
+                str(got.get("steps", {}).get(a, {}).get("next", "")).strip() if v.get("verdict") == "approve"
+                else str(v.get("text", "")).strip() if v.get("verdict") == "revise" else ""
+            )
+            if text and len(text) <= MAX_NEXT_CHARS:
+                step["next"] = text
+                added += 1
+        story["sources"] = list(dict.fromkeys(story["sources"] + got.get("sources", [])))
+        story["next_review"] = {"model": MODEL, "approved": added, "rejected": len(story["steps"]) - added}
+        story_path.write_text(json.dumps(story, ensure_ascii=False, indent=1) + "\n")
+        print("story/", appid, f"{added}/{len(story['steps'])} next goals")
+
+
 if __name__ == "__main__":
     if sys.argv[1:2] == ["make"]:
         make(int(sys.argv[3]) if sys.argv[2:3] == ["--size"] else 8)
     elif sys.argv[1:2] == ["merge"]:
         merge(sys.argv[2:])
+    elif sys.argv[1:2] == ["merge-next"]:
+        merge_next(sys.argv[2:])
     else:
         sys.exit(__doc__)

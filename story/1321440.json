@@ -22,204 +22,259 @@
   "https://www.digitaltq.com/cassette-beasts-archangel-babelith-lamento-mori-walkthrough-part-8",
   "https://www.digitaltq.com/cassette-beasts-aleph-ending-walkthrough-part-9",
   "https://www.digitaltq.com/cassette-beasts-quests-sidequests",
-  "https://www.arrpeegeez.com/2023/05/cassette-beasts-walkthrough-land-of_50.html"
+  "https://www.arrpeegeez.com/2023/05/cassette-beasts-walkthrough-land-of_50.html",
+  "https://www.arrpeegeez.com/2023/04/cassette-beasts-walkthrough-quests-take.html"
  ],
  "steps": {
   "partner_kayleigh": {
    "text": "You washed up on New Wirral and met Kayleigh, who led you through a first battle into Harbourtown. She gave you a key for the gate, and at the Harbourtown elevator she joined your party.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Go to the Dominoth switch in Harbourtown Outskirts and catch the Dominoth there to gain Mothwing Glide."
   },
   "ability_glide": {
    "text": "You washed up on New Wirral, met Kayleigh, and reached Harbourtown with her in your party. Catching a Dominoth at a lever taught you Mothwing Glide, which carries you to new areas.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Glide to the underground train station and get through the tutorial fight on the tracks, then return to Harbourtown for a debrief."
   },
   "tutorial": {
    "text": "After you glided to the underground train station, a tutorial-style fight with the Archangel Morgante at the tracks ended with a Stamina boost. You then returned to Harbourtown for a debrief.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Head into New Wirral Park to find the Ranger's Outpost."
   },
   "sign_up_rangers": {
    "text": "Back in New Wirral you met Ianthe at the Ranger's Outpost in New Wirral Park. She explained the Rangers and the Captains you must defeat, and gave you a scorecard.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Find Eugene and unlock him."
   },
   "partner_eugene": {
    "text": "After joining the Rangers, you found Eugene on a hill in New Wirral, west of the bridge. He agreed to join your party.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Talk to townsfolk around Harbourtown to collect rumours, and clear the Landkeeper's Hideout in New Wirral with Eugene."
   },
   "investigate_rumor": {
    "text": "With Eugene, you defeated a Landkeeper's Hideout in New Wirral. Afterwards you collected three rumours from townsfolk around Harbourtown, which point to quests and key items.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Keep Kayleigh in your party and rest at campfires to advance her story and start her quest."
   },
   "quest_kayleigh1": {
    "text": "Following the rumours, you learned more about Kayleigh. She opened up about her past at campfires and decided to revisit her old home, Mourningtown, in Autumn Hills.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Go to Harbourtown and choose a design for the town's sign."
   },
   "quest_overtime": {
    "text": "Your early days in Harbourtown included a side job: you had to choose a design for the town's sign. Kayleigh and Eugene were already in your party, and the Rangers were just getting started.",
-   "basis": "fallback"
+   "basis": "fallback",
+   "next": "Head into New Wirral Park through the Dominoth switch and dirt pit in Harbourtown Outskirts, then find Glowcester Road Station."
   },
   "met_npc_magikrab": {
    "text": "You reached Glowcester Road Station in New Wirral Park, where the station attendant Magikrab can be spoken to for quick travel. Earlier you gained Mothwing Glide, joined the Rangers, and recruited Eugene.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Find and obtain the Bulletino Dash ability."
   },
   "ability_dash": {
    "text": "You gained the Bulletino Dash, which lets you smash through rock and whirlwinds, and used it to reach Eastham Woods. Earlier you met the station attendant Magikrab at Glowcester Road Station.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Find Captain Wallace, one of the Ranger Captains, and defeat him."
   },
   "captain_wallace": {
    "text": "You defeated Captain Wallace, who hides in New Wirral Park and is one of the Captains you must beat to earn Ranger status. Before this you gained the Bulletino Dash and reached Eastham Woods.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Track down a Boltam and obtain the Electromagnetism ability."
   },
   "ability_magnetism": {
    "text": "At Eastham Woods, a Boltam taught you Electromagnetism. Before that you defeated Captain Wallace in New Wirral Park.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Find a Diveal on the sandy islands before Cherry Meadow and record it to learn swimming."
   },
   "ability_swim": {
    "text": "On the sandy islands before Cherry Meadow you captured a Diveal, which taught you the Surf ability. Earlier you learned Electromagnetism and defeated Captain Wallace.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Find and unlock Meredith."
   },
   "partner_meredith": {
    "text": "Meredith asked you to find a missing record in New Wirral Park. Clemence at the Gramophone Cafe sent you to the Rangers, and Ianthe at the Town Hall sent you on to another location. Meredith joined your party after you returned to her house.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Take Kayleigh back to Mourningtown in Autumn Hills. Raise the bridges with levers and switches, and reach the bridge beyond."
   },
   "quest_kayleigh_complete": {
    "text": "You went back to Mourningtown with Kayleigh, where Rangers filled the town and you raised bridges with levers. Past the bridge you found Jacquelin and Dorian, and you fought the Archangel Mourningstar, after which your bond with Kayleigh grew.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Go to The Deadlands and defeat Captain Penny Dreadful, one of the Ranger Captains."
   },
   "captain_dreadful": {
    "text": "In The Deadlands, past Magikrab's statues and a crate-and-rock puzzle, you defeated Captain Penny Dreadful. Before that you had finished the Mourningtown business with Kayleigh.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Go to Autumn Hills, find the sleeping man there, and defeat the five Bulletinos he asks for. Then challenge Captain Zedd to a Ranger Training battle."
   },
   "captain_zedd": {
    "text": "Zedd, a sleeping man in Autumn Hills, asked you to defeat five Bulletinos. You then battled Captain Zedd in a Ranger Training fight. Earlier you visited Mourningtown with Kayleigh.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Find and unlock Felix."
   },
   "partner_felix": {
    "text": "In Eastham Woods you found Felix at a broken cliffside house, and he asked you to meet him at his house in West Harbourtown. There he joined your party.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Defeat Captain Judas, one of the Ranger Captains."
   },
   "captain_judas": {
    "text": "In the Southern Isles below The Deadlands, you used Surf to fight Captain Judas and his team, which includes Manispear and Jellyton. Earlier you gained Surf from a Diveal.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Help Hoylake with his research."
   },
   "quest_hoylake": {
    "text": "You have been helping out Hoylake with his research. Earlier you joined the Rangers and recruited Eugene and Felix.",
-   "basis": "fallback"
+   "basis": "fallback",
+   "next": "Bring Meredith to Falldown Mall."
   },
   "quest_meredith1": {
    "text": "With Meredith in your party, you crossed a red bridge in Eastham Woods and reached Falldown Mall. Inside you explored its shops and solved its lever and crate puzzles.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Finish Falldown Mall with Meredith, then complete her quest."
   },
   "quest_meredith_complete": {
    "text": "At Falldown Mall, after a record store floor collapsed, you fought the Archangel Nowhere Monarch, which summons dummies. Meredith's quest is now finished.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Defeat Captain Skip. You need swimming to reach him, so record a Diveal first."
   },
   "captain_skip": {
    "text": "You have defeated Captain Skip. Earlier you finished the Falldown Mall trip with Meredith and met the Rangers in Harbourtown.",
-   "basis": "fallback"
+   "basis": "fallback",
+   "next": "Track down Captain Clee-O and defeat her."
   },
   "captain_cleeo": {
    "text": "A robot in The Deadlands needed a coin, which was found on a tall mountain reached by a whirlwind. Once you returned the coin, the robot revealed itself as Captain Clee-O, and you defeated her.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Defeat Captain Lodestein, one of the Ranger Captains."
   },
   "captain_lodestein": {
    "text": "In Ham, north of Eastham Woods, you raised tower blocks with a lever and used Electromagnetism to reach Captain Lodestein. You defeated her and her team of Wingloom, Plasmantler and Manispear.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Defeat Captain Buffy, one of the Ranger Captains."
   },
   "captain_buffy": {
    "text": "At Cherry Meadow you broke a rock and raised a bridge with a lever to reach Captain Buffy. You fought her with Liligator and Grampus alongside Ranger Dandylion.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Obtain the Pumpkin Vine Ball ability."
   },
   "ability_climb": {
    "text": "You obtained the Pumpkin Vine Ball ability, which lets you climb vines and walls. Before this you raised a bridge with a lever to reach Captain Buffy and fought the Archangel Nowhere Monarch.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Defeat four Archangels to continue the main story."
   },
   "intermission": {
    "text": "After four Archangels had fallen, Aleph appeared, introduced himself, and teleported you to a strange world.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Explore the strange new world you were teleported to and look for someone who can help you."
   },
   "met_npc_amber": {
    "text": "A mysterious woman north of Harbourtown led you to Ms. Amber, who runs the Amber Lodge, a spaceship that sits between worlds. You were already away from home after Aleph's teleport.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Go to Cherry Meadow with Felix in your party and fight a Kirikuri there."
   },
   "quest_felix1": {
    "text": "At Cherry Meadow, Felix sketched while you fought a Kirikuri. A mysterious catgirl then appeared to protect him, and she was revealed to be Kuneko, a creature from Felix's sketchbook.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Unlock Viola."
   },
   "partner_viola": {
    "text": "You have unlocked Viola as a partner. Earlier you met Felix and Kuneko and defeated Captain Judas.",
-   "basis": "fallback"
+   "basis": "fallback",
+   "next": "Defeat Captain Cybil, one of the Ranger Captains."
   },
   "captain_cybil": {
    "text": "You have defeated Captain Cybil. Earlier you unlocked Felix and met Kuneko.",
-   "basis": "fallback"
+   "basis": "fallback",
+   "next": "Find and unlock Barkley."
   },
   "partner_dog": {
    "text": "You have unlocked Barkley as a partner. Earlier you defeated Captain Judas in the Southern Isles.",
-   "basis": "fallback"
+   "basis": "fallback",
+   "next": "Defeat Captain Heather, one of the Ranger Captains."
   },
   "captain_heather": {
    "text": "You have defeated Captain Heather. Earlier you unlocked Viola and met Kuneko.",
-   "basis": "fallback"
+   "basis": "fallback",
+   "next": "Defeat Captain Gladiola, one of the Ranger Captains."
   },
   "captain_gladiola": {
    "text": "On a sandy island in the bottom left, you used Surf and a whirlwind lever to reach Captain Gladiola. You defeated her and her team of Palangolin, Cryoshear and Southpaw.",
-   "basis": "wiki"
+   "basis": "wiki",
+   "next": "Bring Viola to the shipwreck."
   },
   "quest_viola1": {
    "text": "You have brought Viola to a shipwreck. Earlier you unlocked Viola as a partner.",
-   "basis": "fallback"
+   "basis": "fallback",
+   "next": "Complete Barkley's quest, Come Back and Stay."
   },
   "quest_dog_complete": {
    "text": "You have completed Barkley's quest. Earlier you unlocked him as a partner.",
-   "basis": "fallback"
+   "basis": "fallback",
+   "next": "Complete Felix's quest."
   },
   "quest_felix_complete": {
    "text": "You have completed Felix's quest. Earlier you unlocked him and met Kuneko.",
-   "basis": "fallback"
+   "basis": "fallback",
+   "next": "Complete Viola's quest."
   },
   "quest_viola_complete": {
    "text": "You have completed Viola's quest. Earlier you unlocked her as a partner.",
-   "basis": "fallback"
+   "basis": "fallback",
+   "next": "Defeat Captain Codey, one of the Ranger Captains."
   },
   "captain_codey": {
    "text": "You have defeated Captain Codey. Earlier you unlocked Felix and met Kuneko.",
-   "basis": "fallback"
+   "basis": "fallback",
+   "next": "Complete Eugene's quest."
   },
   "quest_eugene_complete": {
    "text": "You have completed Eugene's quest. Earlier you found him on a hill in New Wirral and he joined your party.",
-   "basis": "fallback"
+   "basis": "fallback",
+   "next": "Help Sunny start a new life."
   },
   "quest_sunny": {
    "text": "You have helped Sunny start a new life. Earlier you joined the Rangers and defeated several Captains.",
-   "basis": "fallback"
+   "basis": "fallback",
+   "next": "Complete Morgante's song."
   },
   "song_parts_8": {
    "text": "You have completed Morgante's song, after defeating the Archangels Mourningstar and Nowhere Monarch.",
-   "basis": "fallback"
+   "basis": "fallback",
+   "next": "Speak with Ianthe at the Town Hall and challenge her to a Ranger Captain battle."
   },
   "defeat_ianthe": {
    "text": "You have defeated Ianthe and become a Ranger Captain. Earlier you joined the Rangers at their outpost.",
-   "basis": "fallback"
+   "basis": "fallback",
+   "next": "Work out the riddle of Morgante's song."
   },
   "reopened_stations_final": {
    "text": "You have solved the riddle of Morgante's song.",
-   "basis": "fallback"
+   "basis": "fallback",
+   "next": "Obtain the Averevoir Flight ability."
   },
   "ability_flight": {
    "text": "You have obtained the Averevoir Flight ability. Earlier you gained Mothwing Glide and Surf.",
-   "basis": "fallback"
+   "basis": "fallback",
+   "next": "Complete Frankie's training."
   },
   "train_frankie": {
    "text": "You have completed Frankie's training.",
-   "basis": "fallback"
+   "basis": "fallback",
+   "next": "Complete Vin's training."
   },
   "train_vin": {
    "text": "You have completed Vin's training. Earlier you completed Frankie's training.",
-   "basis": "fallback"
+   "basis": "fallback",
+   "next": "Seek out the faceless being that lies beneath."
   },
   "met_npc_merline": {
    "text": "You have come face to face with a faceless being.",
-   "basis": "fallback"
+   "basis": "fallback",
+   "next": "Keep following the main story to its ending."
   }
+ },
+ "next_review": {
+  "model": "claude-haiku-5-5",
+  "approved": 49,
+  "rejected": 0
  }
 }
