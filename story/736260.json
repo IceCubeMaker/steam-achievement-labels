@@ -1,0 +1,56 @@
+{
+ "appid": 736260,
+ "schema": 1,
+ "model": "claude-haiku-5-5",
+ "generated": 1797992122,
+ "reviewed": false,
+ "ai_review": {
+  "model": "claude-haiku-5-5",
+  "approved": 10,
+  "rejected": 0
+ },
+ "license": "CC BY-SA 4.0",
+ "sources": [],
+ "steps": {
+  "BABA_LAKE": {
+   "text": "You have completed the lake, one of the puzzle areas of Baba Is You.",
+   "basis": "fallback"
+  },
+  "BABA_ISLE": {
+   "text": "You have completed the solitary isle, one of the puzzle areas of Baba Is You.",
+   "basis": "fallback"
+  },
+  "BABA_RUINS": {
+   "text": "You have completed the ruins, one of the puzzle areas of Baba Is You.",
+   "basis": "fallback"
+  },
+  "BABA_FALL": {
+   "text": "You have completed the forest of fall, one of the puzzle areas of Baba Is You.",
+   "basis": "fallback"
+  },
+  "BABA_FOREST": {
+   "text": "You have completed the forest, one of the puzzle areas of Baba Is You.",
+   "basis": "fallback"
+  },
+  "BABA_SPACE": {
+   "text": "You have completed the space area, one of the puzzle areas of Baba Is You.",
+   "basis": "fallback"
+  },
+  "BABA_ABSTRACT": {
+   "text": "You have completed the abstract area, one of the puzzle areas of Baba Is You.",
+   "basis": "fallback"
+  },
+  "BABA_GARDEN": {
+   "text": "You have completed the garden, one of the puzzle areas of Baba Is You.",
+   "basis": "fallback"
+  },
+  "BABA_CAVE": {
+   "text": "You have completed the cavern, one of the puzzle areas of Baba Is You.",
+   "basis": "fallback"
+  },
+  "BABA_MOUNTAIN": {
+   "text": "You have completed the mountain, one of the puzzle areas of Baba Is You.",
+   "basis": "fallback"
+  }
+ }
+}

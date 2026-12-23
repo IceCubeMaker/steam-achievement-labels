@@ -1,0 +1,43 @@
+{
+ "appid": 1578650,
+ "schema": 1,
+ "model": "claude-haiku-5-5",
+ "generated": 1797992082,
+ "reviewed": false,
+ "ai_review": {
+  "model": "claude-haiku-5-5",
+  "approved": 6,
+  "rejected": 0
+ },
+ "license": "CC BY-SA 4.0",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Citizen_Sleeper (revision 1392297438)",
+  "https://en.wikipedia.org/wiki/Citizen_Sleeper"
+ ],
+ "steps": {
+  "A_PAID_OFF": {
+   "text": "You are a Sleeper, a human mind digitized into a robot body, who escaped indentured servitude and reached the Eye, a station left in anarchy. You have cleared a debt and repaid a favour to your first friend there.",
+   "basis": "fallback"
+  },
+  "A_MINDCRAFT": {
+   "text": "You are a Sleeper, a human mind digitized into a robot body, who escaped indentured servitude and reached the Eye, a station left in anarchy. You have built a shipmind from scattered fragments.",
+   "basis": "fallback"
+  },
+  "A_SQUATTERS_RIGHTS": {
+   "text": "You are a Sleeper, a human mind digitized into a robot body, who escaped indentured servitude and reached the Eye, a station left in anarchy. You have found a place on the station and made it your own.",
+   "basis": "fallback"
+  },
+  "A_REMOTE_CONTROL": {
+   "text": "You are a Sleeper, a human mind digitized into a robot body, who escaped indentured servitude and reached the Eye, a station left in anarchy. You have stopped the signal.",
+   "basis": "fallback"
+  },
+  "A_THE_RUNNING_GAME": {
+   "text": "You are a Sleeper, a human mind digitized into a robot body, who escaped indentured servitude and reached the Eye, a station left in anarchy. You have done whatever it took to get that ticket.",
+   "basis": "fallback"
+  },
+  "A_FOR_A_FEW_CHITS_MORE": {
+   "text": "You are a Sleeper, a human mind digitized into a robot body, who escaped indentured servitude and reached the Eye, a station left in anarchy. You have watched a lifetime of bad decisions catch up with someone.",
+   "basis": "fallback"
+  }
+ }
+}

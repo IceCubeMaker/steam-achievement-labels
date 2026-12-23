@@ -1,0 +1,72 @@
+{
+ "appid": 1151640,
+ "schema": 1,
+ "model": "claude-haiku-5-5",
+ "generated": 1797992155,
+ "reviewed": false,
+ "ai_review": {
+  "model": "claude-haiku-5-5",
+  "approved": 12,
+  "rejected": 0
+ },
+ "license": "CC BY-SA 4.0",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Horizon_Zero_Dawn (revision 1392283094)",
+  "https://www.gamepressure.com/horizon-zero-dawn/main-missions/z79734",
+  "https://gamerant.com/horizon-zero-dawn-main-mission-list/",
+  "https://gameranx.com/features/id/95718/article/horizon-zero-dawn-main-quest-guide-full-story-walkthrough/4/",
+  "https://gameranx.com/features/id/95718/article/horizon-zero-dawn-main-quest-guide-full-story-walkthrough/10/",
+  "https://gameranx.com/features/id/95718/article/horizon-zero-dawn-main-quest-guide-full-story-walkthrough/15/",
+  "https://gameranx.com/features/id/95718/article/horizon-zero-dawn-main-quest-guide-full-story-walkthrough/20/"
+ ],
+ "steps": {
+  "NEW_ACHIEVEMENT_4_9": {
+   "text": "You have learned to hunt and fight alongside Rost, the outcast who raised you.",
+   "basis": "fallback"
+  },
+  "NEW_ACHIEVEMENT_4_10": {
+   "text": "You have taken down the Sawtooth that threatened the Nora, using fire arrows and a tripcaster to bring the machine down.",
+   "basis": "wiki"
+  },
+  "NEW_ACHIEVEMENT_4_12": {
+   "text": "You have destroyed the corruption inside the Nora valley.",
+   "basis": "fallback"
+  },
+  "NEW_ACHIEVEMENT_4_20": {
+   "text": "You have cleared the enemy camps alongside War-Chief Varl and fought the killers at the Ring of Metal, avenging the fallen Nora warriors.",
+   "basis": "wiki"
+  },
+  "NEW_ACHIEVEMENT_4_13": {
+   "text": "You learned of the ancient past at Maker's End.",
+   "basis": "wiki"
+  },
+  "NEW_ACHIEVEMENT_4_21": {
+   "text": "You helped Erend investigate Ersa's fate and foiled a plot against Meridian.",
+   "basis": "fallback"
+  },
+  "NEW_ACHIEVEMENT_4_14": {
+   "text": "You infiltrated the Eclipse battle camp and crashed their network.",
+   "basis": "fallback"
+  },
+  "NEW_ACHIEVEMENT_4_15": {
+   "text": "You discovered the truth of Zero Dawn.",
+   "basis": "fallback"
+  },
+  "NEW_ACHIEVEMENT_4_16": {
+   "text": "You broke the siege at the All-Mother and went inside the sacred mountain.",
+   "basis": "wiki"
+  },
+  "NEW_ACHIEVEMENT_4_22": {
+   "text": "You aided the escapes of Uthid and the child king Itamen from the Shadow Carja.",
+   "basis": "fallback"
+  },
+  "NEW_ACHIEVEMENT_4_28": {
+   "text": "You successfully assaulted Thunder's Drum.",
+   "basis": "fallback"
+  },
+  "NEW_ACHIEVEMENT_4_29": {
+   "text": "You drove out the threat within the mountain.",
+   "basis": "fallback"
+  }
+ }
+}

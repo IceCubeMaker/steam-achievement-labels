@@ -1,0 +1,102 @@
+{
+ "appid": 1091500,
+ "schema": 1,
+ "model": "claude-haiku-5-5",
+ "generated": 1797992215,
+ "reviewed": false,
+ "ai_review": {
+  "model": "claude-haiku-5-5",
+  "approved": 20,
+  "rejected": 0
+ },
+ "license": "CC BY-SA 4.0",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Cyberpunk_2077 (revision 1392684591)",
+  "https://rpgsite.net/feature/14978-cyberpunk-2077-mission-list-all-main-story-missions-for-20-and-phantom-liberty",
+  "https://www.powerpyx.com/?p=98270",
+  "https://www.gamepressure.com/cyberpunk-2077/act-1/zddf1b",
+  "https://www.gamepressure.com/cyberpunk-2077/act-2/zedf40"
+ ],
+ "steps": {
+  "TheFool": {
+   "text": "You have become a mercenary in Night City, a megacity where gangs and corporations rule.",
+   "basis": "fallback"
+  },
+  "TheLovers": {
+   "text": "You have stolen the Relic.",
+   "basis": "fallback"
+  },
+  "TheWheelOfFortune": {
+   "text": "You have become a mercenary and interrogated Anders Hellman.",
+   "basis": "fallback"
+  },
+  "TheHermit": {
+   "text": "You have become a mercenary, stolen the Relic and found Alt Cunningham.",
+   "basis": "fallback"
+  },
+  "TheHightPriestess": {
+   "text": "You have become a mercenary, stolen the Relic, interrogated Anders Hellman and talked with Hanako Arasaka.",
+   "basis": "fallback"
+  },
+  "QueenOfTheHighway": {
+   "text": "You have become a mercenary, stolen the Relic, interrogated Anders Hellman, found Alt Cunningham and completed Panam's storyline.",
+   "basis": "fallback"
+  },
+  "BushidoAndChill": {
+   "text": "You have become a mercenary, stolen the Relic, interrogated Anders Hellman, found Alt Cunningham, talked with Hanako Arasaka and watched Bushido X.",
+   "basis": "fallback"
+  },
+  "UnderPressure": {
+   "text": "You have become a mercenary, stolen the Relic, interrogated Anders Hellman, found Alt Cunningham, talked with Hanako Arasaka, completed Panam's storyline and completed Judy's storyline.",
+   "basis": "fallback"
+  },
+  "FollowingTheRiver": {
+   "text": "You have become a mercenary, stolen the Relic, interrogated Anders Hellman, found Alt Cunningham, talked with Hanako Arasaka, completed Panam's storyline, watched Bushido X and completed River's storyline.",
+   "basis": "fallback"
+  },
+  "AllThePresidentsMen": {
+   "text": "You have become a mercenary, stolen the Relic, interrogated Anders Hellman, found Alt Cunningham, talked with Hanako Arasaka, completed Panam's storyline, watched Bushido X, completed Judy's storyline and saved President Myers.",
+   "basis": "fallback"
+  },
+  "IHateSpider": {
+   "text": "You have become a mercenary, stolen the Relic, interrogated Anders Hellman, found Alt Cunningham, talked with Hanako Arasaka, completed Panam's storyline, watched Bushido X, completed Judy's storyline, completed River's storyline and defeated the Chimera.",
+   "basis": "fallback"
+  },
+  "TheStar": {
+   "text": "You have become a mercenary, stolen the Relic, interrogated Anders Hellman, found Alt Cunningham, talked with Hanako Arasaka, completed Panam's storyline, watched Bushido X, completed Judy's storyline, completed River's storyline, saved President Myers and left with the Aldecaldos.",
+   "basis": "fallback"
+  },
+  "BornToBeWild": {
+   "text": "You have become a mercenary, stolen the Relic, interrogated Anders Hellman, found Alt Cunningham, talked with Hanako Arasaka, completed Panam's storyline, watched Bushido X, completed Judy's storyline, completed River's storyline, saved President Myers, defeated the Chimera and completed Kerry's storyline.",
+   "basis": "fallback"
+  },
+  "Kingmaker": {
+   "text": "You have become a mercenary, stolen the Relic, interrogated Anders Hellman, found Alt Cunningham, talked with Hanako Arasaka, completed Panam's storyline, watched Bushido X, completed Judy's storyline, completed River's storyline, saved President Myers, defeated the Chimera, left with the Aldecaldos and completed Run This Town.",
+   "basis": "fallback"
+  },
+  "Temperance": {
+   "text": "You have become a mercenary, stolen the Relic, interrogated Anders Hellman, found Alt Cunningham, talked with Hanako Arasaka, completed Panam's storyline, watched Bushido X, completed Judy's storyline, completed River's storyline, saved President Myers, defeated the Chimera, left with the Aldecaldos, completed Kerry's storyline and let Johnny keep your body.",
+   "basis": "fallback"
+  },
+  "KingOfTheWands": {
+   "text": "You have become a mercenary, stolen the Relic, interrogated Anders Hellman, found Alt Cunningham, talked with Hanako Arasaka, completed Panam's storyline, watched Bushido X, completed Judy's storyline, completed River's storyline, saved President Myers, defeated the Chimera, left with the Aldecaldos, completed Kerry's storyline, completed Run This Town and taken Songbird to the stars.",
+   "basis": "fallback"
+  },
+  "TheDevil": {
+   "text": "You have become a mercenary, stolen the Relic, interrogated Anders Hellman, found Alt Cunningham, talked with Hanako Arasaka, completed Panam's storyline, watched Bushido X, completed Judy's storyline, completed River's storyline, saved President Myers, defeated the Chimera, left with the Aldecaldos, completed Kerry's storyline, completed Run This Town, let Johnny keep your body and helped Takemura avenge Saburo.",
+   "basis": "fallback"
+  },
+  "KingOfTheSwords": {
+   "text": "You have become a mercenary, stolen the Relic, interrogated Anders Hellman, found Alt Cunningham, talked with Hanako Arasaka, completed Panam's storyline, watched Bushido X, completed Judy's storyline, completed River's storyline, saved President Myers, defeated the Chimera, left with the Aldecaldos, completed Kerry's storyline, completed Run This Town, let Johnny keep your body, taken Songbird to the stars and taken Songbird home.",
+   "basis": "fallback"
+  },
+  "KingOfThePentacles": {
+   "text": "You have become a mercenary, stolen the Relic, interrogated Anders Hellman, found Alt Cunningham, talked with Hanako Arasaka, completed Panam's storyline, watched Bushido X, completed Judy's storyline, completed River's storyline, saved President Myers, defeated the Chimera, left with the Aldecaldos, completed Kerry's storyline, completed Run This Town, let Johnny keep your body, taken Songbird to the stars, helped Takemura avenge Saburo and refused Songbird's request.",
+   "basis": "fallback"
+  },
+  "KingOfTheCups": {
+   "text": "You have become a mercenary, stolen the Relic, interrogated Anders Hellman, found Alt Cunningham, talked with Hanako Arasaka, completed Panam's storyline, watched Bushido X, completed Judy's storyline, completed River's storyline, saved President Myers, defeated the Chimera, left with the Aldecaldos, completed Kerry's storyline, completed Run This Town, let Johnny keep your body, taken Songbird to the stars, helped Takemura avenge Saburo, taken Songbird home and fulfilled Songbird's request.",
+   "basis": "fallback"
+  }
+ }
+}

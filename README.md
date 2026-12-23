@@ -55,6 +55,44 @@ next story step, and how many players ever reach the end.
 | `completionist` | 100%, post-game, true endings beyond the credits |
 | `other` | none of the above |
 
+## Story so far
+
+`story/<appid>.json` holds, for each story step of a game (its `story`
+achievements that are not `finish`, ordered by share of players), a short
+recap of the story **up to and including that step**, for a returning
+player. A tool shows the recap of the latest story step earned, so it never
+tells what comes next.
+
+```json
+{
+  "appid": 2679460,
+  "schema": 1,
+  "license": "CC BY-SA 4.0",
+  "sources": ["https://en.wikipedia.org/wiki/... (revision 1392080772)", "https://..."],
+  "steps": {
+    "ACHIEVEMENT_1": {"text": "You've made it through ...", "basis": "wiki"}
+  },
+  "model": "claude-haiku-5-5",
+  "generated": 1797990000,
+  "ai_review": {"model": "claude-haiku-5-5", "approved": 9, "rejected": 1},
+  "reviewed": false
+}
+```
+
+- `basis`: `wiki` when a walkthrough or wiki page placed that step in the
+  story; `fallback` when no source could, and the recap then keeps to the
+  places already visited and the events before the previous step.
+- Written by a language model in its own words from the listed sources
+  (`tools/story_sources.py` fetches the Wikipedia plot; walkthroughs and
+  wikis are found per game), then checked by the same model against those
+  sources for anything that happens after the step.
+- **Every published recap is AI-approved**: a separate reviewer model reads
+  all of a game's recaps in order next to its achievements and plot, and
+  approves, revises (removing what may spoil or isn't supported) or rejects
+  each one. Only approved or revised recaps are published (`ai_review` counts
+  them); a rejected step simply has no recap. Not yet reviewed by a person:
+  report a spoiler as an issue and it will be cut.
+
 ## How it is made
 
 1. `tools/collect.py` reads each game's achievements from Steam's public
@@ -83,6 +121,9 @@ an issue or a pull request that edits a `data/<appid>.json` file and sets
 ## Licence
 
 - Data (`data/`, `gold/`): [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/), see `LICENSE-DATA`.
+- Story recaps (`story/`): [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/),
+  since they draw on Wikipedia and fan wikis; credit the sources listed in
+  each file.
 - Code (`tools/`): MIT, see `LICENSE`.
 
 Not affiliated with Valve. Steam and the Steam logo are trademarks of Valve

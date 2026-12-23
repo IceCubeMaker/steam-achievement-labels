@@ -1,0 +1,31 @@
+{
+ "appid": 1726120,
+ "schema": 1,
+ "model": "claude-haiku-5-5",
+ "generated": 1797992082,
+ "reviewed": false,
+ "ai_review": {
+  "model": "claude-haiku-5-5",
+  "approved": 3,
+  "rejected": 0
+ },
+ "license": "CC BY-SA 4.0",
+ "sources": [
+  "https://ggrecon.com/guides/cursed-to-golf-achievements",
+  "https://en.wikipedia.org/wiki/Cursed_to_Golf"
+ ],
+ "steps": {
+  "B01_Boss": {
+   "text": "You are a golfer in Golf Purgatory. You have beaten the Scotsman, the first boss.",
+   "basis": "fallback"
+  },
+  "B02_Boss": {
+   "text": "You have beaten the Explorer boss in Golf Purgatory, after the Scotsman.",
+   "basis": "fallback"
+  },
+  "B03_Boss": {
+   "text": "You have beaten the Forgotten boss, after the Scotsman and the Explorer.",
+   "basis": "fallback"
+  }
+ }
+}

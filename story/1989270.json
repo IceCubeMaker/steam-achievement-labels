@@ -1,0 +1,199 @@
+{
+ "appid": 1989270,
+ "schema": 1,
+ "model": "claude-haiku-5-5",
+ "generated": 1797992087,
+ "reviewed": false,
+ "ai_review": {
+  "model": "claude-haiku-5-5",
+  "approved": 45,
+  "rejected": 0
+ },
+ "license": "CC BY-SA 4.0",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Slay_the_Princess (revision 1390478296)",
+  "https://en.wikipedia.org/wiki/Slay_the_Princess"
+ ],
+ "steps": {
+  "ACH_MIRROR1": {
+   "text": "You have reached the ending called 'The Body', whose one line is 'It's you.' You began as a nameless hero whom a narrator sent into the forest to slay the princess in the cabin basement.",
+   "basis": "fallback"
+  },
+  "ACH_SOULS": {
+   "text": "You have reached 'The Real Slay the Princess Starts Here', a sign that this is the true start of the story. You are still the nameless hero sent by the narrator to slay the princess in the cabin basement.",
+   "basis": "fallback"
+  },
+  "ACH_MIRROR2": {
+   "text": "You have reached the ending 'The Bloat', whose line is 'You've grown.' The narrator's order to slay the princess in the cabin basement is still the starting point of your journey.",
+   "basis": "fallback"
+  },
+  "ACH_MIRROR3": {
+   "text": "You have reached 'The Decay', whose line is 'You've withered.' Your journey began when a narrator sent a nameless hero into the forest to slay the princess.",
+   "basis": "fallback"
+  },
+  "ACH_MIRROR4": {
+   "text": "You have reached 'The Remains', whose line is 'You've unraveled.' You are still the hero who was sent into the forest to slay the princess in the cabin basement.",
+   "basis": "fallback"
+  },
+  "ACH_MIRROR5": {
+   "text": "You have reached 'The Long Quiet', an ending whose line is 'All of this is you.' You began as a nameless hero sent into the forest to slay the princess.",
+   "basis": "fallback"
+  },
+  "ACH_MIRRORQUEST": {
+   "text": "You have reached 'Death of the Author', which means you ran out of questions. You began as a nameless hero sent by a narrator to slay the princess in the cabin basement.",
+   "basis": "fallback"
+  },
+  "ACH_MOUND_WAIT": {
+   "text": "You tried to out-wait your destiny. You are still the nameless hero the narrator sent into the forest to slay the princess.",
+   "basis": "fallback"
+  },
+  "ACH_DAMSEL_FREE": {
+   "text": "You have reached 'Romantic Haze', where your love is said to set you free. You began as a nameless hero whom a narrator sent to slay the princess in the cabin basement.",
+   "basis": "fallback"
+  },
+  "ACH_STRANGER_FINISH": {
+   "text": "You have reached 'The Illusion of Choice', whose line is 'When everything is possible, nothing is.' You started as a nameless hero sent into the forest to slay the princess.",
+   "basis": "fallback"
+  },
+  "ACH_VOID1": {
+   "text": "You have reached 'Denial', which tells you to return to your destined path or face the consequences. You began as a nameless hero sent by a narrator to slay the princess in the cabin basement.",
+   "basis": "fallback"
+  },
+  "ACH_RAZOR_FINAL": {
+   "text": "You have reached 'Water and Steel', where you master yourself and defeat a sharp foe. You are still the nameless hero whom the narrator sent to slay the princess.",
+   "basis": "fallback"
+  },
+  "ACH_TOWER_OBEDIENT": {
+   "text": "You have reached 'Your Obedient Servant', where you pledge loyalty to a higher power. Your path began when a narrator sent you into the forest to slay the princess.",
+   "basis": "fallback"
+  },
+  "ACH_PRISONER_STUCK": {
+   "text": "You have reached 'Prison of the Mind', where you become your own jailer. You began as a nameless hero sent to slay the princess in the cabin basement.",
+   "basis": "fallback"
+  },
+  "ACH_NIGHT_MONOLITH": {
+   "text": "You have reached 'A Monolith of Fear', where you see what hides behind the princess's mask. You began as a nameless hero whom a narrator sent to slay her.",
+   "basis": "fallback"
+  },
+  "ACH_PRISONER_FREE": {
+   "text": "You have reached 'Talking Heads', where you free a prisoner. You are still the hero whom the narrator sent into the forest to slay the princess.",
+   "basis": "fallback"
+  },
+  "ACH_WITCH_SACRIFICE": {
+   "text": "You have reached 'Past Life Gambit', where you hand your power to a suspicious character. You began as a nameless hero sent by a narrator to slay the princess.",
+   "basis": "fallback"
+  },
+  "ACH_GOOD2": {
+   "text": "You have reached 'Past the Point of No Return', where there is no going back now. You began as a nameless hero sent into the forest to slay the princess.",
+   "basis": "fallback"
+  },
+  "ACH_TOWER_SLAY": {
+   "text": "You have reached 'Godkiller', where you slay your better. You began as a nameless hero whom the narrator sent to slay the princess in the cabin basement.",
+   "basis": "fallback"
+  },
+  "ACH_NIGHT_FREE": {
+   "text": "You have reached 'A World of Terror', where you let your terrors loose upon the world. You started as a nameless hero sent by a narrator to slay the princess.",
+   "basis": "fallback"
+  },
+  "ACH_THORN_LEAF": {
+   "text": "You have reached 'Turning Over a New Leaf', where you work through some issues and learn to trust again. You began as a nameless hero sent to slay the princess in the basement.",
+   "basis": "fallback"
+  },
+  "ACH_SPECTRE_HEART": {
+   "text": "You have reached 'Heart-ripper', a reminder that there are worse fates than a broken heart. You began as a nameless hero whom a narrator sent to slay the princess.",
+   "basis": "fallback"
+  },
+  "ACH_WILD_RIFT": {
+   "text": "You have reached 'The Wound', where some tears can never be mended. You started as a nameless hero sent into the forest to slay the princess in the cabin basement.",
+   "basis": "fallback"
+  },
+  "ACH_WILD_FREE": {
+   "text": "You have reached 'A Glimpse of Something Bigger', where you embrace a transformation. You began as a nameless hero sent by a narrator to slay the princess.",
+   "basis": "fallback"
+  },
+  "ACH_GRAY_BURN": {
+   "text": "You have reached 'Burning Down the House', where you burn at the hands of a faded spirit. You began as a nameless hero sent to slay the princess in the cabin basement.",
+   "basis": "fallback"
+  },
+  "ACH_NIGHT_STUCK": {
+   "text": "You have reached 'House of... No... Leave', where you are stuck in a dream with no stair to be seen. You began as a nameless hero sent into the forest to slay the princess.",
+   "basis": "fallback"
+  },
+  "ACH_MIRROR_BREAK": {
+   "text": "You have reached 'I Don't Need Answers', where you break the mirror without asking any questions. You began as a nameless hero sent by a narrator to slay the princess.",
+   "basis": "fallback"
+  },
+  "ACH_PASSENGER": {
+   "text": "You have reached 'The Passenger', where you are taken against your will and witness your enemy's freedom. You began as a nameless hero sent into the forest to slay the princess.",
+   "basis": "fallback"
+  },
+  "ACH_TOWER_WITNESS": {
+   "text": "You have reached 'The End of Something', where you witness your better's ascension. You began as a nameless hero whom the narrator sent to slay the princess.",
+   "basis": "fallback"
+  },
+  "ACH_BEAST_DISSOLVE": {
+   "text": "You have reached 'Dissolving Will', where you free a creature while under extreme duress. You started as a nameless hero sent by a narrator to slay the princess.",
+   "basis": "fallback"
+  },
+  "ACH_WITCH_ATTACK": {
+   "text": "You have reached 'Knives Out and Masks Off', where you directly attack a suspicious character. You began as a nameless hero sent to slay the princess in the cabin basement.",
+   "basis": "fallback"
+  },
+  "ACH_VOID2": {
+   "text": "You have reached 'Anger', where you ask why you have come back. You began as a nameless hero sent into the forest to slay the princess.",
+   "basis": "fallback"
+  },
+  "ACH_GRAY_DROWN": {
+   "text": "You have reached 'And All This Longing...', where you drown at the hands of a faded spirit. You began as a nameless hero whom a narrator sent to slay the princess.",
+   "basis": "fallback"
+  },
+  "ACH_PRISONER_RESTLESS": {
+   "text": "You have reached 'Restless Thoughts', where a voice ruins your happy ending. You began as a nameless hero sent by a narrator to slay the princess.",
+   "basis": "fallback"
+  },
+  "ACH_HAPPY_GAMES": {
+   "text": "You have reached 'Game Night', where you win a game with the help of a manipulative voice. You began as a nameless hero sent into the forest to slay the princess.",
+   "basis": "fallback"
+  },
+  "ACH_HAPPY_SHADOWS": {
+   "text": "You have reached 'Shadows on the Walls', where you work out the identity of a shadowy figure with a questioning voice. You started as a nameless hero sent to slay the princess.",
+   "basis": "fallback"
+  },
+  "ACH_DRAGON_FREE": {
+   "text": "You have reached 'What Once Was One, Then Was Two', a quiet moment shared after really getting to know each other. You began as a nameless hero sent by a narrator to slay the princess.",
+   "basis": "fallback"
+  },
+  "ACH_THORN_TRAP": {
+   "text": "You have reached 'Trust Issues', where you share a thorny prison. You began as a nameless hero whom a narrator sent to slay the princess in the cabin basement.",
+   "basis": "fallback"
+  },
+  "ACH_VOID3": {
+   "text": "You have reached 'Bargaining', where you ask what you can do to make something stop. You began as a nameless hero sent into the forest to slay the princess.",
+   "basis": "fallback"
+  },
+  "ACH_VOID4": {
+   "text": "You have reached 'Depression', where you are told you don't know what you are doing. You began as a nameless hero sent by a narrator to slay the princess.",
+   "basis": "fallback"
+  },
+  "ACH_VOID5": {
+   "text": "You have reached 'Acceptance', with the line 'This is it.' You began as a nameless hero whom a narrator sent to slay the princess in the cabin basement.",
+   "basis": "fallback"
+  },
+  "ACH_WITCH_BETRAY": {
+   "text": "You have reached 'The Scorpion', whose line is 'It was in your nature.' You started as a nameless hero sent into the forest to slay the princess.",
+   "basis": "fallback"
+  },
+  "ACH_HAPPY_SLAY": {
+   "text": "You have reached 'It's Finally Over.', where you kill your happy ending. You began as a nameless hero sent by a narrator to slay the princess in the cabin basement.",
+   "basis": "fallback"
+  },
+  "ACH_HAPPY_FLAMES": {
+   "text": "You have reached 'We Don't Have to Let It Go Out.', where you keep the last torch burning. You began as a nameless hero sent into the forest to slay the princess.",
+   "basis": "fallback"
+  },
+  "ACH_APOTH_THREADS": {
+   "text": "You have reached 'A Goddess Unraveled', where you share your darkest pain and paranoia with a divine being. You began as a nameless hero sent by a narrator to slay the princess.",
+   "basis": "fallback"
+  }
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "appid": 1066780,
+ "schema": 1,
+ "model": "claude-haiku-5-5",
+ "generated": 1797992087,
+ "reviewed": false,
+ "ai_review": {
+  "model": "claude-haiku-5-5",
+  "approved": 3,
+  "rejected": 0
+ },
+ "license": "CC BY-SA 4.0",
+ "sources": [
+  "https://gameplay.tips/guides/6048-transport-fever-2.html",
+  "https://en.wikipedia.org/wiki/Transport_Fever_2"
+ ],
+ "steps": {
+  "ACH_COMPLETE_FIRST_MISSION": {
+   "text": "You have finished the first campaign mission, Mining Miracle, which opens the campaign.",
+   "basis": "wiki"
+  },
+  "ACH_COMPLETE_CAMPAIGN_A": {
+   "text": "You have completed the first era of the campaign, the opening stretch of missions that began with Mining Miracle.",
+   "basis": "wiki"
+  },
+  "ACH_COMPLETE_CAMPAIGN_B": {
+   "text": "You have now completed both the first and second eras of the campaign, after finishing the first era.",
+   "basis": "fallback"
+  }
+ }
+}

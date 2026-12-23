@@ -1,0 +1,43 @@
+{
+ "appid": 607050,
+ "schema": 1,
+ "model": "claude-haiku-5-5",
+ "generated": 1797992155,
+ "reviewed": false,
+ "ai_review": {
+  "model": "claude-haiku-5-5",
+  "approved": 6,
+  "rejected": 0
+ },
+ "license": "CC BY-SA 4.0",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Wargroove (revision 1358423304)",
+  "https://wargroovewiki.com/Solo_Campaign"
+ ],
+ "steps": {
+  "complete_prologue": {
+   "text": "You have seen High Vampire Sigrid's night raid on Cherrystone Castle, the opening blow of the war.",
+   "basis": "wiki"
+  },
+  "complete_act_1": {
+   "text": "Mercia, now queen, faced the first Felheim attacks, and Valder's Legion overwhelmed Cherrystone's defenses and drove her army into retreat.",
+   "basis": "wiki"
+  },
+  "complete_act_2": {
+   "text": "Mercia's party pushed through the Gloomwoods, where they clashed with the Floran tribes.",
+   "basis": "wiki"
+  },
+  "complete_act_3": {
+   "text": "Mercia's party pressed on toward Heavensong, facing new enemies along the way.",
+   "basis": "wiki"
+  },
+  "complete_act_4": {
+   "text": "Mercia's party clashed with the Heavensong border soldiers on the way to Empress Tenri.",
+   "basis": "wiki"
+  },
+  "complete_act_5": {
+   "text": "Mercia's party made their way to the port where the Heavensong fleet was meant to meet them.",
+   "basis": "wiki"
+  }
+ }
+}

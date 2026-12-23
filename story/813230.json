@@ -1,0 +1,22 @@
+{
+ "appid": 813230,
+ "schema": 1,
+ "model": "claude-haiku-5-5",
+ "generated": 1797992082,
+ "reviewed": false,
+ "ai_review": {
+  "model": "claude-haiku-5-5",
+  "approved": 1,
+  "rejected": 0
+ },
+ "license": "CC BY-SA 4.0",
+ "sources": [
+  "https://escapistmagazine.com/animal-well-how-to-leave-the-well-true-ending-guide"
+ ],
+ "steps": {
+  "LEAVE_WELL": {
+   "text": "You have left the well behind and made it out into the wider world.",
+   "basis": "fallback"
+  }
+ }
+}

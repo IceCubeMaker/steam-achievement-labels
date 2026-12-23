@@ -1,0 +1,30 @@
+{
+ "appid": 1155970,
+ "schema": 1,
+ "model": "claude-haiku-5-5",
+ "generated": 1797992082,
+ "reviewed": false,
+ "ai_review": {
+  "model": "claude-haiku-5-5",
+  "approved": 3,
+  "rejected": 0
+ },
+ "license": "CC BY-SA 4.0",
+ "sources": [
+  "https://gameplay.tips/guides/roadwarden-travel-guide-to-the-unnamed-peninsula.html"
+ ],
+ "steps": {
+  "achievement_prologue": {
+   "text": "You have reached the first crossroads, where your journey on the peninsula begins.",
+   "basis": "fallback"
+  },
+  "achievement_crossroads": {
+   "text": "You have reached the four major crossroads of the peninsula. Earlier you reached the first crossroads.",
+   "basis": "fallback"
+  },
+  "achievement_eudociadeal": {
+   "text": "You have taken on a task from the enchantress: carrying the Golem Glove to the city. Earlier you reached the four major crossroads.",
+   "basis": "fallback"
+  }
+ }
+}

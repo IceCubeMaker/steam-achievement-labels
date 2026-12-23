@@ -1,0 +1,101 @@
+{
+ "appid": 546560,
+ "schema": 1,
+ "model": "claude-haiku-5-5",
+ "generated": 1797992199,
+ "reviewed": false,
+ "ai_review": {
+  "model": "claude-haiku-5-5",
+  "approved": 20,
+  "rejected": 0
+ },
+ "license": "CC BY-SA 4.0",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Half-Life:_Alyx (revision 1386596870)",
+  "https://combineoverwiki.net/wiki/Arms_Race",
+  "https://www.pcgamesn.com/half-life-alyx/how-many-chapters-in-half-life-alyx",
+  "https://en.wikipedia.org/wiki/Half-Life:_Alyx"
+ ],
+ "steps": {
+  "TRACK_A1_INTRO_WORLD_2": {
+   "text": "Combine forces arrested you and your father Eli in City 17. You have broken out of the Combine prisoner transport vehicle.",
+   "basis": "wiki"
+  },
+  "TRAINING_LOOT_ZOMBIE": {
+   "text": "Combine forces arrested you and your father Eli in City 17. You have looted a corpse.",
+   "basis": "fallback"
+  },
+  "TRACK_A2_QUARANTINE_ENTRANCE": {
+   "text": "Russell rescued you after the arrest and warned that the Combine planned to move Eli to Nova Prospekt. You have entered the Quarantine Zone, an area of City 17 overrun by alien creatures.",
+   "basis": "wiki"
+  },
+  "TRAINING_BREAK_ITEM_CRATE": {
+   "text": "Russell rescued you and warned that the Combine planned to move Eli to Nova Prospekt. You have broken open a supply crate with your bare hands.",
+   "basis": "fallback"
+  },
+  "TRAINING_FIRST_PISTOL_UPGRADE": {
+   "text": "Russell rescued you, and you have entered the Quarantine Zone. You have installed your first pistol upgrade.",
+   "basis": "fallback"
+  },
+  "TRACK_A2_HIDEOUT": {
+   "text": "Russell rescued you, you entered the Quarantine Zone and broke a supply crate by hand. You have received a tasty treat.",
+   "basis": "fallback"
+  },
+  "TRACK_A2_HEADCRABS_TUNNEL": {
+   "text": "Russell rescued you, you entered the Quarantine Zone, broke a supply crate and installed a pistol upgrade. You have collected the shotgun.",
+   "basis": "fallback"
+  },
+  "TRACK_A2_DRAINAGE": {
+   "text": "Russell rescued you, you entered the Quarantine Zone, broke a supply crate, installed a pistol upgrade and received a tasty treat. You have entered an explosive Xen infestation.",
+   "basis": "fallback"
+  },
+  "TRACK_A2_TRAIN_YARD": {
+   "text": "Combine forces arrested you and Eli, and the prisoner transport train carried him away. You have stopped the train by derailing it.",
+   "basis": "wiki"
+  },
+  "TRACK_A3_STATION_STREET": {
+   "text": "You derailed the prisoner train, and Eli told you the Combine are storing a superweapon in the Vault. You have reached the Northern Star hotel.",
+   "basis": "wiki"
+  },
+  "TRACK_A3_HOTEL_LOBBY_BASEMENT": {
+   "text": "You derailed the prisoner train, and Eli told you the Combine are storing a superweapon in the Vault. You reached the Northern Star hotel and got creative turning its power back on.",
+   "basis": "wiki"
+  },
+  "TRACK_A3_HOTEL_UNDERGROUND_PIT": {
+   "text": "You derailed the prisoner train, and Eli told you about the superweapon in the Vault. You reached the Northern Star hotel. You have escaped the underground pit.",
+   "basis": "fallback"
+  },
+  "TRACK_A3_HOTEL_INTERIOR_ROOFTOP": {
+   "text": "You derailed the prisoner train, and Eli told you about the superweapon in the Vault. You reached the Northern Star hotel and turned its power back on. You have collected the SMG.",
+   "basis": "fallback"
+  },
+  "TRACK_A3_HOTEL_STREET": {
+   "text": "You reached the Northern Star hotel and turned its power back on. You escaped the underground pit. You have shut down a substation.",
+   "basis": "wiki"
+  },
+  "TRACK_A3_C17_PROCESSING_PLANT": {
+   "text": "You reached the Northern Star hotel and turned its power back on. You have defused a roomful of explosive barrels at the Holden Company processing plant.",
+   "basis": "wiki"
+  },
+  "TRACK_A4_C17_ZOO": {
+   "text": "You defused explosive barrels at the Holden processing plant. You have reached the aquatic exhibits.",
+   "basis": "wiki"
+  },
+  "TRACK_A4_C17_TANKER_YARD": {
+   "text": "You defused explosive barrels at the Holden processing plant and reached the aquatic exhibits. You have solved the tanker yard's electrical puzzle and escaped.",
+   "basis": "fallback"
+  },
+  "TRACK_A4_C17_WATER_TOWER": {
+   "text": "You reached the aquatic exhibits. You have started climbing the water tower.",
+   "basis": "fallback"
+  },
+  "TRACK_A4_C17_PARKING_GARAGE": {
+   "text": "You reached the aquatic exhibits and solved the tanker yard's electrical puzzle. You have woken the Strider in the parking garage.",
+   "basis": "wiki"
+  },
+  "TRACK_A5_VAULT": {
+   "text": "You have woken the Strider in the parking garage. You have reached the superweapon inside the Vault.",
+   "basis": "wiki"
+  }
+ }
+}

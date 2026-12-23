@@ -1,0 +1,61 @@
+{
+ "appid": 1158850,
+ "schema": 1,
+ "model": "claude-haiku-5-5",
+ "generated": 1797992087,
+ "reviewed": false,
+ "ai_review": {
+  "model": "claude-haiku-5-5",
+  "approved": 9,
+  "rejected": 0
+ },
+ "license": "CC BY-SA 4.0",
+ "sources": [
+  "https://selphie1999gaming.com/game-guides/the-great-ace-attorney-adventures-chronicles-trail-part-3-vs-auchi-the-great-departure-walkthrough/",
+  "https://selphie1999gaming.com/game-guides/the-great-ace-attorney-adventures-chronicles-case-2-unbreakable-speckled-band-1-3-walkthrough/",
+  "https://selphie1999gaming.com/game-guides/the-great-ace-attorney-adventures-chronicles-case-2-unbreakable-speckled-band-2-3-walkthrough/",
+  "https://selphie1999gaming.com/game-guides/the-great-ace-attorney-adventures-chronicles-case-2-unbreakable-speckled-band-3-3-walkthrough/",
+  "https://selphie1999gaming.com/game-guides/the-great-ace-attorney-adventures-chronicles-case-3-the-runaway-room-1-3-walkthrough/",
+  "https://selphie1999gaming.com/game-guides/the-great-ace-attorney-adventures-chronicles-case-3-the-runaway-room-2-3-walkthrough/",
+  "https://selphie1999gaming.com/game-guides/the-great-ace-attorney-adventures-chronicles-case-3-the-runaway-room-3-3-walkthrough/",
+  "https://selphie1999gaming.com/game-guides/the-great-ace-attorney-adventures-chronicles-case-4-the-clouded-kokoro-1-5-walkthrough/"
+ ],
+ "steps": {
+  "ITEM_002": {
+   "text": "You have reached the end of the first case, The Great Departure. Susato brought Jezaille's Report, which pointed to a poison called curare, and the team exposed a dish swap involving Iyesa Nosa. Kyurio Korekuta joined your side after identifying a koban coin.",
+   "basis": "wiki"
+  },
+  "ITEM_003": {
+   "text": "On the steamship Burya you were charged with Kazuma's death, and you worked the case with Susato. Detective Hosonaga was undercover on the ship, Sherlock Sholmes helped you examine the room, and a runaway ballerina was hidden aboard. You learned that Russian ink had been used to frame you, and Pavlova confessed what happened that night.",
+   "basis": "wiki"
+  },
+  "ITEM_004": {
+   "text": "In London you accepted Stronghart's test and took on Magnus McGilded's defense at the Old Bailey. Your questioning of the witnesses exposed a hidden compartment in the omnibus, and Gina Lestrade's account was challenged. McGilded was found not guilty.",
+   "basis": "wiki"
+  },
+  "ITEM_005": {
+   "text": "You returned to the British Supreme Court, where Stronghart told you McGilded's fate and introduced a new case. Tobias Gregson shared information about the case, and you met the defendant Soseki Natsume in prison. At Sholmes's Suite, Iris Wilson introduced herself.",
+   "basis": "wiki"
+  },
+  "ITEM_006": {
+   "text": "You have completed the fifth case, Fleeting Farewell, of The Great Ace Attorney: Adventures. Before it, you had cleared the Burya case and McGilded's trial in London, and you had started the new case with Gregson and Soseki Natsume.",
+   "basis": "fallback"
+  },
+  "ITEM_007": {
+   "text": "You have completed Susato's Success, the first episode of The Great Ace Attorney 2: Resolve. Before this, you had cleared the Burya case and McGilded's trial, and you had started the case involving Soseki Natsume.",
+   "basis": "fallback"
+  },
+  "ITEM_008": {
+   "text": "You have completed The Key of Knowledge, the second episode of The Great Ace Attorney 2: Resolve. Earlier in the series you had worked through the Burya case and won McGilded's acquittal in London.",
+   "basis": "fallback"
+  },
+  "ITEM_009": {
+   "text": "You have completed The Demasking, the third episode of The Great Ace Attorney 2: Resolve. Earlier in the series you had cleared the Burya murder case and McGilded's trial in London.",
+   "basis": "fallback"
+  },
+  "ITEM_010": {
+   "text": "You have completed The Legendary Pair, the fourth episode of The Great Ace Attorney 2: Resolve. Earlier in the series you had cleared the Burya case and McGilded's trial in London.",
+   "basis": "fallback"
+  }
+ }
+}

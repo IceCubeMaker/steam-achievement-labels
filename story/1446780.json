@@ -1,0 +1,30 @@
+{
+ "appid": 1446780,
+ "schema": 1,
+ "model": "claude-haiku-5-5",
+ "generated": 1797992087,
+ "reviewed": false,
+ "ai_review": {
+  "model": "claude-haiku-5-5",
+  "approved": 3,
+  "rejected": 0
+ },
+ "license": "CC BY-SA 4.0",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Monster_Hunter_Rise"
+ ],
+ "steps": {
+  "GC_Award_N_05": {
+   "text": "A Rampage has struck Kamura, and you have defeated the Wind Serpent Ibushi.",
+   "basis": "wiki"
+  },
+  "GC_Award_N_06": {
+   "text": "You have defeated both Ibushi and Narwa. Narwa had seemed slain, but she consumed Ibushi and returned as Narwa the Allmother, and after Magnamalo attacked her you finally slew her.",
+   "basis": "wiki"
+  },
+  "GC_Award_N_07": {
+   "text": "You earlier beat the Wind Serpent Ibushi, and you have now vanquished the crimson-glowing threat to the village, earning the Fan of Fading Crimson.",
+   "basis": "fallback"
+  }
+ }
+}

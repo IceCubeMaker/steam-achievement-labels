@@ -1,0 +1,134 @@
+{
+ "appid": 527230,
+ "schema": 1,
+ "model": "claude-haiku-5-5",
+ "generated": 1797992122,
+ "reviewed": false,
+ "ai_review": {
+  "model": "claude-haiku-5-5",
+  "approved": 29,
+  "rejected": 0
+ },
+ "license": "CC BY-SA 4.0",
+ "sources": [
+  "https://fortheking.wiki.gg/wiki/For_The_King"
+ ],
+ "steps": {
+  "ACH_STORY_KILL_CULTIST_CAMP": {
+   "text": "The queen has asked you to find King Bronner's murderer and the source of the Chaos spreading through Fahrul. You have defeated the Cultist Camp.",
+   "basis": "fallback"
+  },
+  "ACH_STORY_KILL_MIND_BENDER": {
+   "text": "The queen has asked you to find King Bronner's murderer and the source of the Chaos spreading through Fahrul. You have defeated the Mind Bender.",
+   "basis": "fallback"
+  },
+  "ACH_STORY_CLEAR_FORGOTTEN_CELLAR": {
+   "text": "The queen has asked you to find King Bronner's murderer and the source of the Chaos spreading through Fahrul. You have cleared the Forgotten Cellar.",
+   "basis": "wiki"
+  },
+  "ACH_STORY_CLEAR_LICHS_CRYPT": {
+   "text": "The queen has asked you to find King Bronner's murderer and the source of the Chaos spreading through Fahrul. You have purged the Lich's Crypt.",
+   "basis": "wiki"
+  },
+  "ACH_KILL_SCOURGE_DISCIPLE": {
+   "text": "The queen has asked you to find King Bronner's murderer and the source of the Chaos spreading through Fahrul. You have defeated Disciple.",
+   "basis": "fallback"
+  },
+  "ACH_KILL_SCOURGE_BANDIT_KING": {
+   "text": "The queen has asked you to find King Bronner's murderer and the source of the Chaos spreading through Fahrul. You have defeated the Bandit King.",
+   "basis": "fallback"
+  },
+  "ACH_KILL_SCOURGE_FOUL_PRIESTESS": {
+   "text": "The queen has asked you to find King Bronner's murderer and the source of the Chaos spreading through Fahrul. You have defeated the Foul Priestess.",
+   "basis": "fallback"
+  },
+  "ACH_KILL_SCOURGE_HANGMAN": {
+   "text": "The queen has asked you to find King Bronner's murderer and the source of the Chaos spreading through Fahrul. You have defeated the Hangman.",
+   "basis": "fallback"
+  },
+  "ACH_KILL_SCOURGE_LUCKY": {
+   "text": "The queen has asked you to find King Bronner's murderer and the source of the Chaos spreading through Fahrul. You have defeated Lucky.",
+   "basis": "fallback"
+  },
+  "ACH_KILL_SCOURGE_ROYAL_DROLL": {
+   "text": "The queen has asked you to find King Bronner's murderer and the source of the Chaos spreading through Fahrul. You have defeated the Royal Droll.",
+   "basis": "fallback"
+  },
+  "ACH_KILL_SCOURGE_COAL_HEART": {
+   "text": "The queen has asked you to find King Bronner's murderer and the source of the Chaos spreading through Fahrul. You have defeated Coal Heart.",
+   "basis": "fallback"
+  },
+  "ACH_KILL_SCOURGE_OLD_ONE": {
+   "text": "The queen has asked you to find King Bronner's murderer and the source of the Chaos spreading through Fahrul. You have defeated the Old One.",
+   "basis": "fallback"
+  },
+  "ACH_KILL_SCOURGE_DEIMOS": {
+   "text": "The queen has asked you to find King Bronner's murderer and the source of the Chaos spreading through Fahrul. You have defeated Deimos.",
+   "basis": "fallback"
+  },
+  "ACH_STORY_FROST_INTRO": {
+   "text": "The queen has asked you to find King Bronner's murderer and the source of the Chaos spreading through Fahrul. You have helped Hildebrant retrace his steps.",
+   "basis": "fallback"
+  },
+  "ACH_STORY_JU_JUNGLE": {
+   "text": "The queen has asked you to find King Bronner's murderer and the source of the Chaos spreading through Fahrul. You have reached the first town in Jungle Falls.",
+   "basis": "fallback"
+  },
+  "ACH_STORY_PA_FIND_CABIN": {
+   "text": "The queen has asked you to find King Bronner's murderer and the source of the Chaos spreading through Fahrul. You have found Bradach's Cabin.",
+   "basis": "fallback"
+  },
+  "ACH_STORY_KILL_VEXOR_EASY": {
+   "text": "The queen has asked you to find King Bronner's murderer and the source of the Chaos spreading through Fahrul. You have defeated Vexor on Apprentice difficulty.",
+   "basis": "fallback"
+  },
+  "ACH_KILL_SCOURGE_WITCHDOCTOR": {
+   "text": "The queen has asked you to find King Bronner's murderer and the source of the Chaos spreading through Fahrul. You have defeated the Witchdoctor.",
+   "basis": "fallback"
+  },
+  "ACH_STORY_COMPLETE_ARMORY": {
+   "text": "The queen has asked you to find King Bronner's murderer and the source of the Chaos spreading through Fahrul. You have unlocked the armory.",
+   "basis": "fallback"
+  },
+  "ACH_STORY_FROSTBITE_DRAGON": {
+   "text": "The queen has asked you to find King Bronner's murderer and the source of the Chaos spreading through Fahrul. You have slain the dragon at the top of Frostbite Peak.",
+   "basis": "fallback"
+  },
+  "ACH_STORY_JU_DESERTPATH": {
+   "text": "The queen has asked you to find King Bronner's murderer and the source of the Chaos spreading through Fahrul. You have defeated The Champ.",
+   "basis": "fallback"
+  },
+  "ACH_STORY_JU_COMPLETE": {
+   "text": "The queen has asked you to find King Bronner's murderer and the source of the Chaos spreading through Fahrul. You have finished The Lost Civilization Adventure.",
+   "basis": "fallback"
+  },
+  "ACH_STORY_PA_COMPLETE": {
+   "text": "The queen has asked you to find King Bronner's murderer and the source of the Chaos spreading through Fahrul. You have defeated the Sea King.",
+   "basis": "fallback"
+  },
+  "ACH_STORY_JU_VOLCANOPATH": {
+   "text": "The queen has asked you to find King Bronner's murderer and the source of the Chaos spreading through Fahrul. You have completed the Ashfall Islands questline.",
+   "basis": "fallback"
+  },
+  "ACH_STORY_PA_CLEAR_WATER_TEMPLES": {
+   "text": "The queen has asked you to find King Bronner's murderer and the source of the Chaos spreading through Fahrul. You have purged all 4 Water Temples.",
+   "basis": "fallback"
+  },
+  "ACH_STORY_PA_FIND_SHIP": {
+   "text": "The queen has asked you to find King Bronner's murderer and the source of the Chaos spreading through Fahrul. You have found Captain Greenbeard's Ship.",
+   "basis": "fallback"
+  },
+  "ACH_KILL_SCOURGE_SONGSTRESS": {
+   "text": "The queen has asked you to find King Bronner's murderer and the source of the Chaos spreading through Fahrul. You have defeated the Songstress.",
+   "basis": "fallback"
+  },
+  "ACH_STORY_KILL_VEXOR_NORMAL": {
+   "text": "The queen has asked you to find King Bronner's murderer and the source of the Chaos spreading through Fahrul. You have defeated Vexor on Journeyman difficulty.",
+   "basis": "fallback"
+  },
+  "ACH_STORY_KILL_VEXOR_HARD": {
+   "text": "The queen has asked you to find King Bronner's murderer and the source of the Chaos spreading through Fahrul. You have defeated Vexor on Master difficulty.",
+   "basis": "fallback"
+  }
+ }
+}

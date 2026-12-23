@@ -1,0 +1,67 @@
+{
+ "appid": 2679460,
+ "schema": 1,
+ "model": "claude-haiku-5-5",
+ "generated": 1797992122,
+ "reviewed": false,
+ "ai_review": {
+  "model": "claude-haiku-5-5",
+  "approved": 10,
+  "rejected": 0
+ },
+ "license": "CC BY-SA 4.0",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Metaphor:_ReFantazio (revision 1392080772)",
+  "https://gamerguides.com/metaphor-refantazio/guide/walkthrough/prologue/northern-border-fort-walkthrough",
+  "https://gamerguides.com/metaphor-refantazio/guide/walkthrough/prologue/approaching-the-nord-mines-walkthrough",
+  "https://escapistmagazines.pages.dev/posts/metaphor-refantazio-walkthrough-part-1-intro-grand-cathedral",
+  "https://escapistmagazines.pages.dev/posts/metaphor-refantazio-walkthrough-part-2-martira-kriegante-castle",
+  "https://www.escapistmagazine.com/metaphor-refantazio-walkthrough-part-3-brilehaven-the-charadrius/",
+  "https://gamerguides.com/metaphor-refantazio/guide/walkthrough/virga-island/dragon-temple-walkthrough",
+  "https://gamerguides.com/metaphor-refantazio/guide/walkthrough/altabury-heights/opera-house-walkthrough",
+  "https://escapistmagazines.pages.dev/posts/metaphor-refantazio-walkthrough-part-5-altabury-heights-the-opera-house",
+  "https://www.gamerguides.com/metaphor-refantazio/guide/walkthrough"
+ ],
+ "steps": {
+  "ACHIEVEMENT_3": {
+   "text": "The Resistance sent you to find the mercenary Arvid Grius. At the Northern Border Fort something is wrong and a human has attacked. You have joined forces with Leon Strohl and fought your first boss, the Homo Gorleo.",
+   "basis": "wiki"
+  },
+  "ACHIEVEMENT_4": {
+   "text": "You have come through the Nord Mines. After the fort you met Grius, then in a dream you were taken to Akademia and met More, the author of the novel you carry. You also fought Klinger and Homo Fulquilo in the mines.",
+   "basis": "wiki"
+  },
+  "ACHIEVEMENT_5": {
+   "text": "You have cleared the Regalith Grand Cathedral. In Grand Trad, Louis claimed the throne at the king's funeral as the palace rose into the sky, and Louis killed Grius. Eiselin Hulkenberg, a former Kingsguard, has joined you. You defeated the necromancer Zorba, who seems to have fallen to his death as the Royal Sceptre rose into the palace.",
+   "basis": "wiki"
+  },
+  "ACHIEVEMENT_6": {
+   "text": "You have cleared Kriegante Castle in Martira, beating its time limit and its boss, Homo Jaluzo. You tracked down Heismay Noctule, the rogue knight the party was sent to stop, and he has joined your party. You are competing in the Tournament for the Throne.",
+   "basis": "wiki"
+  },
+  "ACHIEVEMENT_7": {
+   "text": "You have infiltrated the Charadrius, Louis's quarters in Port Brilehaven, on the day of his soiree. You took the formula for the curse, and Junah Cygnus, a nidia performer, revealed herself as a Resistance spy and joined you. Along the way you met Louis's lieutenants, the paripus brothers Fidelio and Basilio Magnus.",
+   "basis": "wiki"
+  },
+  "ACHIEVEMENT_8": {
+   "text": "You have been through the Dragon Temple on Virga Island, sent to retrieve holy relics from the 'pagan' lands with Fidelio and Basilio. Inside the temple's labyrinth you met the mustari priestess Eupha, who was heading toward a sacrifice at the altar, and you agreed to escort her there.",
+   "basis": "wiki"
+  },
+  "ACHIEVEMENT_9": {
+   "text": "You have made it through the Montario Opera House in Altabury Heights. You infiltrated it during Junah's concert with Eupha at your side, found the Rear Entrance Key, and fought Louis on the rooftop.",
+   "basis": "wiki"
+  },
+  "ACHIEVEMENT_15": {
+   "text": "You have infiltrated the Charadrius and stolen the formula for the curse, gaining Junah Cygnus as a Resistance ally. You have also been through the Dragon Temple on Virga Island. You have studied the Prince Archetype.",
+   "basis": "fallback"
+  },
+  "ACHIEVEMENT_10": {
+   "text": "You have traversed the Skybound Avatar. Before that you fought through the Charadrius and the Dragon Temple, and fought Louis on the rooftop of the Montario Opera House.",
+   "basis": "fallback"
+  },
+  "ACHIEVEMENT_42": {
+   "text": "You have fought through the Charadrius, the Dragon Temple and the Montario Opera House, where you met Louis on the rooftop. Your goal is to overcome all trials to defeat Louis.",
+   "basis": "fallback"
+  }
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "appid": 632470,
+ "schema": 1,
+ "model": "claude-haiku-5-5",
+ "generated": 1797992087,
+ "reviewed": false,
+ "ai_review": {
+  "model": "claude-haiku-5-5",
+  "approved": 8,
+  "rejected": 0
+ },
+ "license": "CC BY-SA 4.0",
+ "sources": [
+  "https://www.gry-online.pl/poradniki/disco-elysium/ofiaruj-dolores-dei-figurki/z41e08f"
+ ],
+ "steps": {
+  "ACH_COP_GOOD": {
+   "text": "You have really earned Kim Kitsuragi's trust, making you the goodest of the good cops.",
+   "basis": "fallback"
+  },
+  "ACH_KIM": {
+   "text": "You have recruited Kim Kitsuragi, Precinct 57's finest.",
+   "basis": "fallback"
+  },
+  "ACH_DOLORES": {
+   "text": "You offered a figurine to Dolores Dei, and the figurines did nothing to win her back.",
+   "basis": "wiki"
+  },
+  "ACH_KIM_AFTER_HOURS": {
+   "text": "You have bothered Kim Kitsuragi after hours, though he probably did not mind.",
+   "basis": "fallback"
+  },
+  "ACH_COP_BAD": {
+   "text": "You have hit an all-time low with Kim Kitsuragi and earned the title of baddest of the bad cops.",
+   "basis": "fallback"
+  },
+  "ACH_PLEASURE_WHEEL": {
+   "text": "You have reconstructed a vision from the past, the Wheel of Pleasure and Light.",
+   "basis": "fallback"
+  },
+  "ACH_BADDEST_BROW": {
+   "text": "You have forced Kim Kitsuragi to reveal his secrets.",
+   "basis": "fallback"
+  },
+  "ACH_KIM_JACKET": {
+   "text": "You have got Kim Kitsuragi to wear The Jacket.",
+   "basis": "fallback"
+  }
+ }
+}

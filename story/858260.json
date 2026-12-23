@@ -1,0 +1,34 @@
+{
+ "appid": 858260,
+ "schema": 1,
+ "model": "claude-haiku-5-5",
+ "generated": 1797992087,
+ "reviewed": false,
+ "ai_review": {
+  "model": "claude-haiku-5-5",
+  "approved": 4,
+  "rejected": 0
+ },
+ "license": "CC BY-SA 4.0",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Until_You_Fall"
+ ],
+ "steps": {
+  "ACH_TUTORIAL_STARTED": {
+   "text": "You are a Rune Knight fighting back The Calamity. You have defeated your first opponent.",
+   "basis": "fallback"
+  },
+  "ACH_TUTORIAL_COMPLETE": {
+   "text": "You are a Rune Knight fighting back The Calamity. You have now completed the tutorial and reached Rokar.",
+   "basis": "fallback"
+  },
+  "ACH_SHATTEREDWOODS_BOSS1": {
+   "text": "You are a Rune Knight fighting back The Calamity. You have also defeated your first opponent, and now you have beaten the first boss of the Shattered Woods.",
+   "basis": "fallback"
+  },
+  "ACH_SHATTEREDWOODS_BOSS2": {
+   "text": "You are a Rune Knight fighting back The Calamity. You have now defeated the second boss of the Shattered Woods, the Fallen Guardians.",
+   "basis": "fallback"
+  }
+ }
+}
